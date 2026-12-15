@@ -1,0 +1,199 @@
+# Integral cyclic-coset tomography on the icosahedral group and its spinor double cover
+
+**Robert Aaron Lee Stewart — Prime Framework / String Mathematics**  
+Specialist mathematics preprint M001 · Version 1.0 · 15 December 2026
+
+## Abstract
+
+We determine the complete integral Smith invariants of cyclic-coset incidence on A5 and its binary double cover SL(2,5). On A5, fivefold observations have rank 44 over Q but rank 36 in characteristic two. Combining threefold and fivefold observations produces full rational rank yet retains eight independent order-two cokernel factors. Adding the twofold channel removes all integral obstructions. On the signed double cover, combining odd-order observations leaves a primitive eight-dimensional blind sector, with no torsion in the integral cokernel. A central-pair quotient identity relates this free signed obstruction to the projective binary torsion. We supply structural proofs, a complete reproducible integer reduction certificate for eighteen incidence systems, and the geometric interpretation in the 600-cell. These are finite mathematical results; no physical measurement or novelty priority claim is required.
+
+## 1. Definition and geometric origin
+
+For a finite group G and an order p, let X_p have rows indexed by G and columns indexed by all distinct left cosets of all cyclic subgroups of order p. The column of a coset C is its indicator 1_C. For a set S of orders, X_S is the horizontal concatenation of the X_p, p in S. We study the integral image lattice L_S and the quotient Z^G/L_S. Actual coset-sum observations on a function f form the transpose X_S^T f.
+
+The 120 vertices of the regular 600-cell form the binary icosahedral group 2I, abstractly SL(2,5). Its antipodal quotient is A5. The native nearest-neighbor continuation q_(n+2)=φ q_(n+1)−q_n, where φ=(1+√5)/2, generates the signed great decagons. They are cosets of cyclic order-ten subgroups, projecting to order-five cosets in A5. Thus the 60 by 72 decagon-incidence matrix of the Prime Framework is precisely X_5 on A5. This is the specific point of departure of the paper; the subsequent statements depend only on finite group arithmetic.
+
+An integer matrix of rank r has a Smith form with positive nonzero invariant factors d_1|...|d_r. Its cokernel is Z^(number of rows−r) direct sum the cyclic quotients Z/d_i. The same nonzero factors describe the transpose, with different free dimensions.
+
+## 2. Complete integral classification
+
+**Theorem 1.** For A5 the Smith invariant factors of the restricted transforms are as follows. The entries in the last four columns are multiplicities; zero factors are represented by free cokernel rank.
+
+| Orders S | Columns | 1 | 2 | 6 | Free rank |
+|---|---:|---:|---:|---:|---:|
+| 2 | 450 | 59 | 1 | 0 | 0 |
+| 3 | 200 | 52 | 7 | 1 | 0 |
+| 5 | 72 | 36 | 8 | 0 | 16 |
+| 2,3 | 650 | 60 | 0 | 0 | 0 |
+| 2,5 | 522 | 60 | 0 | 0 | 0 |
+| 3,5 | 272 | 52 | 8 | 0 | 0 |
+| 2,3,5 | 722 | 60 | 0 | 0 | 0 |
+
+**Theorem 2.** For 2I the complete prime-order and full even-lift classifications are:
+
+| Orders S | Columns | 1 | 2 | 3 | 6 | Free rank |
+|---|---:|---:|---:|---:|---:|---:|
+| 2 | 60 | 60 | 0 | 0 | 0 | 60 |
+| 3 | 400 | 111 | 0 | 1 | 0 | 8 |
+| 5 | 144 | 80 | 0 | 0 | 0 | 40 |
+| 2,3 | 460 | 112 | 0 | 0 | 0 | 8 |
+| 2,5 | 204 | 96 | 0 | 0 | 0 | 24 |
+| 3,5 | 544 | 112 | 0 | 0 | 0 | 8 |
+| 2,3,5 | 604 | 112 | 0 | 0 | 0 | 8 |
+| 4 | 450 | 59 | 1 | 0 | 0 | 60 |
+| 6 | 200 | 52 | 7 | 0 | 1 | 60 |
+| 10 | 72 | 36 | 8 | 0 | 0 | 76 |
+| 4,6,10 | 722 | 60 | 0 | 0 | 0 | 60 |
+
+Proof by exact finite certificate: Appendix A regenerates every coset from permutation multiplication or determinant-one matrices over F5, and reduces the integer matrix by elementary unimodular operations. No floating point or numerical tolerance is involved. Every residual either vanishes or has a common integer divisor; after factoring out that divisor the same unit-pivot procedure continues. The recorded traces specify the diagonal factors. An independent SymPy Smith computation agreed on all seven A5 systems, the seven prime-order combinations of 2I, and the four even-lift systems listed above. The appendix is an elementary verification of the claimed integer equivalence, not a reliance on a numerical rank algorithm. Structural explanations for several of the entries follow.
+
+There are no higher invariant factors omitted from these tables. For arbitrary modulus m, with c columns and nonzero factors d_i, the exact synthesis kernel size is m^(c−r) product_i gcd(m,d_i). The observation kernel of the transpose has size m^(number of rows−r) product_i gcd(m,d_i). This follows by applying the invertible integer basis changes modulo m, then counting solutions coordinate by coordinate. In particular the 60-ray order-five synthesis kernel has size m^28 gcd(m,2)^8.
+
+## 3. Twofold channels and integral recovery
+
+**Lemma.** For any connected nonbipartite graph on a finite vertex set V, the lattice generated by e_v+e_w on its edges is the set of integer vectors whose coordinate sum is even.
+
+Proof. Along a path, alternating sums of edge vectors give e_start−e_end for even length and e_start+e_end for odd length. An odd cycle gives 2e_v at one vertex. Connectivity transports this relation to every vertex, using 2(e_v+e_w)−2e_v=2e_w. The path relations then give every e_v−e_w, and these differences together with 2e_v generate the even-sum lattice. The reverse inclusion follows from the sum of each generator being two.
+
+The order-two cosets on A5 form the edges of its involution Cayley graph. The involutions generate A5, since their generated subgroup is nontrivial and normal in the simple group A5. A Klein four subgroup supplies a triangle, so the graph is nonbipartite. Hence its cokernel is Z/2. Adding even a single odd-cardinality coset indicator then generates all of Z^60. This proves the combined 2,3 and 2,5 cases structurally, including the absence of integral torsion.
+
+This lemma also gives a simple universal reconstruction procedure from pair sums and one odd-cardinality sum. It applies to any connected nonbipartite graph and is not confined to the icosahedron; we do not claim priority for the standard unsigned incidence argument.
+
+## 4. The central-pair transfer theorem
+
+Let G be a finite group with central involution z and let H=G/{1,z}. Put U=Z^G. Define the quotient projection π:U→Z^H by adding the two coordinates in each central pair. Let B be the lattice spanned by e_g+e_zg, one per pair. Choose a representative r_h for each h and define d:U→Z^H by d(x)_h=x_(r_h)−x_(zr_h).
+
+**Theorem 3 (central-pair transfer).** For any lattice L⊂U containing B,
+
+Z^H/π(L) ≅ (U/L)/2(U/L).
+
+Proof. The difference map d is surjective with kernel B, so U/L ≅ Z^H/d(L). For every x, π(x)−d(x) has even coordinates. Also π(B)=2Z^H. It follows that π(L)=d(L)+2Z^H: inclusion in each direction follows by replacing π(x) with d(x) modulo 2Z^H, which is already contained in π(L). Taking the quotient gives the claimed isomorphism. Changing pair representatives merely changes signs of coordinates in d and does not alter the result.
+
+In particular, if U/L is free of rank k, the quotient cokernel is exactly (Z/2)^k. More generally, the theorem retains precisely the free generators and even-primary invariant factors modulo two. No claim about a physical spin-statistics law is used.
+
+**Application.** In 2I let L=L_{3,5}. Its Smith certificate shows L is saturated of rank 112. The certificate for L_{2,3,5} also has rank 112, so B⊂L⊗Q and hence B⊂L by saturation. Each odd cyclic subgroup projects isomorphically onto its image in A5, and every cyclic subgroup of order 3 or 5 in A5 has a unique odd-order lift in its cyclic central preimage. Thus π(L) is precisely the combined 3,5 incidence lattice on A5. The central-pair theorem now derives its cokernel (Z/2)^8 from the primitive signed cokernel Z^8, without a separate Smith computation on the quotient. It explains the eight binary obstructions as a central-sign reduction effect.
+
+There is a related observation-space statement. The integral signed blind lattice L^⊥ has rank eight, is primitive, and lies in the central-odd subspace because B⊂L. Since the incidence lattice L is saturated, reduction modulo two gives its full eight-dimensional observation kernel over F2 (Smith form gives this directly). The sign relation becomes equality modulo two, and such functions are lifts of functions on H. Hence the reduction of the signed blind lattice corresponds bijectively to the entire projective 3,5 blind space over F2.
+
+For the even-order lifts, every coset is invariant under z. Its column is the lift of one projective coset indicator, with each entry duplicated. Integral row subtraction deletes one of each duplicate row. Therefore the nonzero Smith factors are identical to those of the corresponding quotient matrix and the free cokernel rank is increased by 60. The same argument works for any family of subgroups containing z.
+
+## 5. Identification of the eight signed blind modes
+
+Use the unit-quaternion realization of 2I in R^4. Let Q be the matrix of its 120 coordinate rows, and Qσ the coordinatewise conjugate under σ(φ)=1−φ. The eight columns of M=[Q Qσ] are linearly independent. For completeness, sign symmetry makes the off-diagonal Gram entries within and between the four-coordinate blocks vanish. Each block has diagonal 30 because its rows are unit and its coordinates have equal squared sums. In the mixed block the sum of coordinatewise products is 1 on each of the 24 rational units and −1/4 on the other 96 units, so its diagonal entries also vanish. Therefore M^T M=30I_8.
+
+For a cyclic subgroup of odd order p>1 with generator u, the sum of its unit quaternions is zero. Indeed (1−u)(1+u+...+u^(p−1))=0 and 1−u is a nonzero, invertible quaternion. Multiplying by any coset representative preserves zero. Golden field conjugation preserves the sum. It follows that X_{3,5}^T M=0. By the exact rank 112 in Theorem 2 these eight columns span the entire real blind sector. They are the original and golden-conjugate spinor coordinate frames of the native geometry. The integral blind lattice is the intersection of this real subspace with Z^120; the real columns themselves are not asserted to be an integral lattice basis.
+
+In characteristic zero the result is compatible with the established representation-theoretic description of finite-group Radon kernels. The character table of A5 has dimensions 1,3,3,4,5; the C5-fixed dimensions are 1,1,1,0,1. Averaging the cyclic subgroup and all its conjugates detects an entire irreducible matrix-coefficient block whenever its fixed subspace is nonzero. This gives rational order-five rank 1+9+9+25=44. Our integral result additionally distinguishes characteristic two and supplies the exact torsion, not merely the characteristic-zero rank.
+
+## 6. Comparative interpretation
+
+The proof exposes distinct channels that a common scalar rank would hide:
+
+* A5, C5 alone: free rank 16 and eight parity factors.
+* A5, C3+C5: no rational blind sector, but eight binary blind modes.
+* 2I, C3+C5: an eight-dimensional signed blind sector in every characteristic, with no nontrivial Smith factor.
+* 2I, C4+C6+C10: all even modes observable, all 60 central-odd modes hidden.
+
+Thus quotienting by the antipode and reducing coefficients are distinct operations; they can combine to transfer an otherwise rationally invisible obstruction into finite characteristic. Adding an independent twofold projective channel removes the quotient obstruction entirely. The theorem is an exact statement about a finite family of linear observations. It does not imply physical wave collapse, quantum measurement, or unlimited memory capacity.
+
+## Appendix A. Complete exact reduction certificate
+
+The following Python 3 script uses only the standard library. It is a formatted equivalent of the executed verifier. For a current matrix, swap an entry ±1 to the first active diagonal position, normalize its sign, clear its column by integral row additions, then clear its row by integral column additions. After the pivot column is cleared, row clearing by column additions affects only the pivot row, so the implementation simply sets those entries to zero. The reduced active rectangle represents the remaining diagonal problem. If all entries of the rectangle have gcd g>1, factor out g and track that factor cumulatively; unimodular operations on the divided matrix are equally valid on the original scaled rectangle. All residual gcds and pivot counts below are exact. The algorithm refuses to certify a residual with gcd one but without a unit entry; it is not a general Smith algorithm.
+
+~~~python
+from itertools import permutations, product
+from math import gcd
+from functools import reduce
+from collections import Counter
+
+def a5():
+    G=[p for p in permutations(range(5))
+       if sum(p[i]>p[j] for i in range(5)
+              for j in range(i+1,5))%2==0]
+    return G,tuple(range(5)),lambda g,h:tuple(g[i] for i in h)
+
+def sl25():
+    G=[(a,b,c,d) for a,b,c,d in product(range(5),repeat=4)
+       if (a*d-b*c)%5==1]
+    def m(g,h):
+        a,b,c,d=g;x,y,z,w=h
+        return ((a*x+b*z)%5,(a*y+b*w)%5,
+                (c*x+d*z)%5,(c*y+d*w)%5)
+    return G,(1,0,0,1),m
+
+def columns(G,e,m,p):
+    groups=set()
+    for g in G:
+        a=e;H=set()
+        for i in range(p):
+            H.add(a);a=m(a,g)
+        if a==e and len(H)==p:groups.add(tuple(sorted(H)))
+    cols=[]
+    for H in sorted(groups):
+        seen=set()
+        for g in G:
+            if g in seen:continue
+            C={m(g,h) for h in H};seen|=C
+            cols.append([int(x in C) for x in G])
+    return cols
+
+def units(A):
+    a=[r[:] for r in A];nr=len(a);nc=len(a[0]);k=0
+    while k<min(nr,nc):
+        p=next(((i,j) for i in range(k,nr)
+               for j in range(k,nc) if abs(a[i][j])==1),None)
+        if p is None:break
+        i,j=p;a[i],a[k]=a[k],a[i]
+        for r in a:r[j],r[k]=r[k],r[j]
+        if a[k][k]<0:a[k]=[-x for x in a[k]]
+        for i in range(k+1,nr):
+            v=a[i][k]
+            if v:a[i]=[x-v*y for x,y in zip(a[i],a[k])]
+        a[k][k+1:]=[0]*(nc-k-1);k+=1
+    return k,[r[k:] for r in a[k:]]
+
+def certify(A):
+    d=[];scale=1;trace=[]
+    while A and A[0]:
+        k,A=units(A);d.extend([scale]*k)
+        g=reduce(gcd,(abs(v) for r in A for v in r),0)
+        trace.append((k,g))
+        if not g:break
+        assert g>=2
+        A=[[v//g for v in r] for r in A];scale*=g
+    return d,trace
+
+expect={
+'A5':{(2,):(59,1,0),(3,):(52,7,1),(5,):(36,8,0),
+      (2,3):(60,0,0),(2,5):(60,0,0),(3,5):(52,8,0),
+      (2,3,5):(60,0,0)},
+'2I':{(2,):(60,0,0),(3,):(111,0,1),(5,):(80,0,0),
+      (2,3):(112,0,0),(2,5):(96,0,0),(3,5):(112,0,0),
+      (2,3,5):(112,0,0),(4,):(59,1,0),(6,):(52,7,1),
+      (10,):(36,8,0),(4,6,10):(60,0,0)}}
+for name,f in [('A5',a5),('2I',sl25)]:
+    G,e,m=f()
+    C={p:columns(G,e,m,p)
+       for p in sorted({p for P in expect[name] for p in P})}
+    for P,(u,t,h) in expect[name].items():
+        cols=sum((C[p] for p in P),[])
+        A=[list(r) for r in zip(*cols)]
+        d,trace=certify(A)
+        target=[1]*u+[2]*t+([3]*h if name=='2I'
+                                  and P==(3,) else [6]*h)
+        assert d==target,(name,P,d,target)
+        print(name,P,len(G),len(cols),len(G)-len(d),
+              dict(Counter(d)),trace)
+~~~
+
+The two independent executed methods agreed. The nontrivial active-block traces (unit pivots, remaining gcd) were A5 order 2: (59,2),(1,0); order 3: (52,2),(7,3),(1,0); order 5: (36,2),(8,0); orders 3,5: (52,2),(8,0). On 2I the order-3 trace was (111,3),(1,0), and the even lifts reproduced the quotient traces. All other systems had only unit pivots and a zero residual. The number of rows, not just the length of the rectangular diagonal, determines free cokernel rank.
+
+## References and novelty positioning
+
+1. J. Ilmavirta, On Radon transforms on finite groups, arXiv:1411.3829 (2014), https://arxiv.org/abs/1411.3829 . The characteristic-zero finite-group Radon framework and injectivity/noninjectivity questions are established. In particular alternating-group injectivity is not claimed as novel here.
+2. P. Sin, Smith normal forms of incidence matrices, arXiv:1401.8210, https://arxiv.org/abs/1401.8210 . Background on integral invariants of incidence matrices.
+3. ATLAS of Finite Group Representations, A5 and 2.A5, https://brauer.maths.qmul.ac.uk/Atlas/alt/A5/A5.html .
+4. Prime Framework, public preprints 001, 013, 014, 017, https://github.com/KromeMint/Published-For-Public-Review . The decagon incidence, native coordinate frames and spinor/projective comparison motivate the restricted systems.
+5. Stewart, Specialist candidate 001, Math repository, commit fd51518d60dc672bad09ae7ff36a3ca8523ce12d. The earlier candidate established the 60 by 72 Smith form; the present paper extends it to the full cyclic family and central-pair relationship.
+
+Targeted literature searches did not locate the exact collection of integral tables and central-pair application in this formulation. This is not an exhaustive priority search. The elementary central-pair quotient identity is presented with proof; it may be an instance of known integral representation-theoretic machinery. The paper claims mathematical correctness subject to reproduction and review, not exclusive novelty. The integer certificates were generated and checked on 15 December 2026. AI-assisted synthesis and verification; not peer reviewed.
