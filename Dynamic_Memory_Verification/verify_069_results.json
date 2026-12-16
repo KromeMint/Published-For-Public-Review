@@ -1,0 +1,62 @@
+[
+  {
+    "modulus": "2",
+    "explicitTicks": 500000,
+    "events": 124,
+    "checks": 1984,
+    "shapeChecks": 1984,
+    "longChecks": 144,
+    "pulseChecks": 1024,
+    "eventMatrixProducts": 2164,
+    "eventMatrixVectorProducts": 496,
+    "retainedMomentScalars": 16
+  },
+  {
+    "modulus": "3",
+    "explicitTicks": 500000,
+    "events": 113,
+    "checks": 1808,
+    "shapeChecks": 1808,
+    "longChecks": 144,
+    "pulseChecks": 1024,
+    "eventMatrixProducts": 2008,
+    "eventMatrixVectorProducts": 452,
+    "retainedMomentScalars": 16
+  },
+  {
+    "modulus": "5",
+    "explicitTicks": 500000,
+    "events": 122,
+    "checks": 1952,
+    "shapeChecks": 1952,
+    "longChecks": 144,
+    "pulseChecks": 1024,
+    "eventMatrixProducts": 2172,
+    "eventMatrixVectorProducts": 488,
+    "retainedMomentScalars": 16
+  },
+  {
+    "modulus": "18446744073709551616",
+    "explicitTicks": 500000,
+    "events": 128,
+    "checks": 2048,
+    "shapeChecks": 2048,
+    "longChecks": 144,
+    "pulseChecks": 1024,
+    "eventMatrixProducts": 2233,
+    "eventMatrixVectorProducts": 512,
+    "retainedMomentScalars": 16
+  },
+  {
+    "modulus": "115792089237316195423570985008687907853269984665640564039457584007913129639747",
+    "explicitTicks": 500000,
+    "events": 126,
+    "checks": 2016,
+    "shapeChecks": 2016,
+    "longChecks": 144,
+    "pulseChecks": 1024,
+    "eventMatrixProducts": 2176,
+    "eventMatrixVectorProducts": 504,
+    "retainedMomentScalars": 16
+  }
+]
