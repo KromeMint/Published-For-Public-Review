@@ -1,0 +1,17 @@
+// Exact Gaussian integer certificates for parity phase and weighted graph recursions.
+const Z=[0n,0n],I=[1n,0n],add=(a,b)=>[a[0]+b[0],a[1]+b[1]],mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],cj=a=>[a[0],-a[1]],sc=(a,b)=>a.map(x=>x*BigInt(b)),eq=(a,b)=>a.every((x,i)=>x===b[i]),check=(x,m)=>{if(!x)throw Error(m)},par=x=>{let a=0;while(x){a^=1;x&=x-1n}return a},bit=i=>1n<<BigInt(i),pow=(a,n)=>{let r=I;for(let j=0;j<n;j++)r=mul(r,a);return r},sum=a=>a.reduce(add,Z);
+function graph(n,edges){let a=Array(n).fill(0n);for(let [i,j] of edges){a[i]^=bit(j);a[j]^=bit(i)}return a}
+function q(a,x,l=0n){let p=par(x&l);for(let i=0;i<a.length;i++)if(x&bit(i))p^=par(a[i]&x&(bit(i)-1n));return p}
+function ax(a,x){let y=0n;for(let i=0;i<a.length;i++)if(x&bit(i))y^=a[i];return y}
+function amp(a,m,x,l){let z=[q(a,x,l)?-1n:1n,0n];for(let s of m)z=mul(z,[4n,par(s&x)?-1n:1n]);return z}
+function table(m){let t=new Map([[0n,I]]);for(let s of m){let z=new Map();for(let [u,v] of t){for(let [w,k] of [[u,[15n,0n]],[u^s,[0n,8n]]])z.set(w,add(z.get(w)||Z,mul(v,k)))}t=z}return t}
+function parityAudit(){let cases=0,max=0;for(let n=1;n<=5;n++){let B=Number(bit(n)),a=graph(n,Array.from({length:n-1},(_,i)=>[i,i+1]));for(let k=0;k<=5;k++){let m=Array.from({length:k},(_,i)=>BigInt(1+((i*i+3*i+n)%(B-1))));let l=BigInt((n+k)%B);let v=Array.from({length:B},(_,x)=>amp(a,m,BigInt(x),l));for(let u=0;u<B;u++){let U=BigInt(u),active=m.filter(s=>par(s&U)),t=table(active),fac=17n**BigInt(k-active.length);max=Math.max(max,t.size);for(let w=0;w<B;w++){let V=BigInt(w),b=sum(v.map((x,i)=>sc(mul(cj(v[i^u]),x),par(V&BigInt(i))?-1:1)));let expect=sc(t.get(V^ax(a,U))||Z,(q(a,U,l)?-1n:1n)*fac*BigInt(B));check(eq(b,expect),"Pauli");cases++}}}}
+let large=[];for(let n of [16,32,64,128]){let masks=Array.from({length:4*n},(_,i)=>bit(i%4)^bit(4+i%4));let t=table(masks);check(t.size===16,"rank");check(eq(sum([...t.values()]),pow([15n,8n],masks.length)),"sum");large.push({n,active:masks.length,entries:t.size,bits:pow([15n,8n],masks.length)[0].toString(2).replace("-","").length})}return {cases,max,large}}
+function weightedAudit(){const w=[15n,8n],d=[17n,0n],edge=(a,b)=>a&&b?w:d;
+function tree(n,edges,l){let adj=Array.from({length:n},()=>[]);for(let [i,j] of edges){adj[i].push(j);adj[j].push(i)}function rec(i,p){let r=[I,par(l&bit(i))?[-1n,0n]:I];for(let j of adj[i])if(j!==p){let s=rec(j,i);r=r.map((x,b)=>mul(x,add(mul(edge(b,0),s[0]),mul(edge(b,1),s[1]))))}return r}return sum(rec(0,-1))}
+function brute(n,edges,l){let s=Z;for(let x=0n;x<bit(n);x++){let r=par(l&x)?[-1n,0n]:I;for(let [i,j] of edges)r=mul(r,edge(!!(x&bit(i)),!!(x&bit(j))));s=add(s,r)}return s}
+let cases=0;for(let n=1;n<=9;n++)for(let j=0;j<4;j++){let e=Array.from({length:n-1},(_,i)=>[i+1,(i*i+3*j)%(i+1)]);for(let l of [0n,1n,bit(n)-1n,BigInt(j)]){check(eq(tree(n,e,l),brute(n,e,l)),"tree");cases++}}
+let large=[];for(let n of [16,32,64,128]){let e=Array.from({length:n-1},(_,i)=>[i,i+1]),a=tree(n,e,0n);check(eq(a,tree(n,e.map(([i,j])=>[n-1-i,n-1-j]),0n)),"reverse");let z=tree(n,e,bit(n)-1n);large.push({n,edges:e.length,numeratorBits:Math.max(...a.map(x=>x.toString(2).replace("-","").length)),signedReadBits:Math.max(...z.map(x=>x.toString(2).replace("-","").length))})}
+let powers=0;for(let j=1;j<=64;j++){let a=pow(w,j),b=17n**BigInt(j);check(!eq(a,[b,0n]),"distinct");powers++}
+return {cases,large,powers}}
+console.log(JSON.stringify({parity:parityAudit(),weighted:weightedAudit()},null,2));
