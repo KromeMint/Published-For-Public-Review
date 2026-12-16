@@ -1,0 +1,10 @@
+// Exact recurrence census on the native H30 comparative module (063).
+const check=(x,m)=>{if(!x)throw Error(m)},gcd=(a,b)=>b?gcd(b,a%b):a,divs=n=>Array.from({length:n},(_,i)=>i+1).filter(d=>n%d===0),D=divs(30);
+const mod=(a,m)=>(a%m+m)%m,shift=(x,d)=>x.map((_,i)=>x[(i+d)%x.length]),norm=(x,m)=>x.map(v=>mod(v-x[0],m)),eq=(a,b)=>a.every((x,i)=>x===b[i]);
+function fixedCount(m,d){return BigInt(m)**BigInt(44*d)*BigInt(gcd(m,30/d))}
+let census=[];
+for(let m of [2,3,5,6,7,10,15,30,256]){let exact=new Map();for(let d of D){let f=fixedCount(m,d),p=f-D.filter(e=>e<d&&d%e===0).reduce((s,e)=>s+exact.get(e),0n);check(p>=0n&&p%BigInt(d)===0n,"orbit count");exact.set(d,p)}check([...exact.values()].reduce((a,b)=>a+b,0n)===BigInt(m)**1320n,"partition");census.push({m,fixedFactors:D.map(d=>gcd(m,30/d)),fullPeriodDeficitBits:(BigInt(m)**1320n-exact.get(30)).toString(2).length})}
+let exhaustive=0,fixedChecks=0,constructed=0,periodChecks=0;
+for(let n of [2,3,5,6,10])for(let m of [2,3,4,5]){if(m**(n-1)>100000)continue;let counts=new Map(divs(n).map(d=>[d,0]));for(let i=0;i<m**(n-1);i++){let x=[0],v=i;for(let j=1;j<n;j++){x.push(v%m);v=Math.floor(v/m)}for(let d of divs(n)){if(eq(norm(shift(x,d),m),x))counts.set(d,counts.get(d)+1);exhaustive++}}for(let d of divs(n)){check(counts.get(d)===m**(d-1)*gcd(m,n/d),"residual fixed count");fixedChecks++}}
+for(let m of [2,3,5,6,7,10,15,30,256])for(let d of D){for(let k=0;k<m;k++)if(mod((30/d)*k,m)===0){let b=Array.from({length:d},(_,i)=>mod(i*i+3*i,m));let z=Array.from({length:30},(_,i)=>mod(b[i%d]+Math.floor(i/d)*k,m));check(eq(norm(shift(z,d),m),norm(z,m)),"native fixed construction");constructed++;let candidates=D.filter(e=>eq(norm(shift(z,e),m),norm(z,m)));let p=candidates[0];check(d%p===0&&candidates.every(e=>e%p===0)&&candidates.length===D.filter(e=>e%p===0).length,"least period");periodChecks++}}
+console.log(JSON.stringify({exhaustive,fixedChecks,constructed,periodChecks,census,binary:D.map(d=>({period:d,fixedExponent:44*d,extra:gcd(2,30/d)}))},null,2));
