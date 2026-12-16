@@ -1,0 +1,16 @@
+// Node.js: exact contact geometry and independent-bank recovery checks.
+const Z=[0,0],I=[1,0],P=[0,1],M=[-1,1],add=(a,b)=>[a[0]+b[0],a[1]+b[1]],neg=a=>[-a[0],-a[1]],mul=(a,b)=>[a[0]*b[0]+a[1]*b[1],a[0]*b[1]+a[1]*b[0]+a[1]*b[1]],sc=(a,n)=>a.map(x=>x*n),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sum=a=>a.reduce(add,Z),dot=(a,b)=>sum(a.map((x,i)=>mul(x,b[i]))),key=JSON.stringify,check=(x,m)=>{if(!x)throw Error(m)},div=(a,n)=>{check(a.every(x=>x%n===0),"division");return sc(a,1/n)};
+const qm=(a,b)=>{let [w,x,y,z]=a,[t,u,v,s]=b;return [dot([w,neg(x),neg(y),neg(z)],b),dot([w,x,y,neg(z)],[u,t,s,v]),dot([w,neg(x),y,z],[v,s,t,u]),dot([w,x,neg(y),z],[s,v,u,t])].map(x=>div(x,2))};
+const conj=q=>[q[0],...q.slice(1).map(neg)],sig=q=>q.map(([a,b])=>[a+b,-b]),cross=(a,b)=>[add(mul(a[1],b[2]),neg(mul(a[2],b[1]))),add(mul(a[2],b[0]),neg(mul(a[0],b[2]))),add(mul(a[0],b[1]),neg(mul(a[1],b[0])))];
+const g=[neg(P),Z,I,M],h=[I,I,I,I],T=q=>qm(qm(g,q),h),A=[Z,Z,sc(I,2),sc(M,2)],B=[Z,sc(I,2),sc(I,2),sc(I,2)];
+function O(q){let v=qm(qm(conj(q),A),q),c=cross(v.slice(1),B.slice(1)),n=dot(c,c);let factor=eq(n,[64,0])?I:eq(n,[128,-64])?P:null;check(factor,"cross");return qm(q,[Z,...c.map(x=>div(mul(x,factor),4))])}
+let anchors=[[[-2,0],Z,Z,Z],[Z,Z,[-2,0],Z]],labels=[],classes=[],cov=0;
+for(let p=0;p<2;p++)for(let d=0;d<2;d++){let q=d?O(anchors[p]):anchors[p],fs=new Set(),ncontact=0;for(let n=0;n<30;n++){labels.push(q);if(eq(q,sig(q))){fs.add(n%5);ncontact++}check(eq(sig(T(q)),qm(qm(sig(g),sig(q)),sig(h))),"conjugate T");check(eq(conj(T(q)),qm(qm(conj(h),conj(q)),conj(g))),"inverse T");cov+=2;q=T(q)}classes.push({p,d,f:[...fs],count:ncontact})}
+const keys=new Set(labels.map(key));check(keys.size===120,"labels");let overlap=labels.filter(q=>keys.has(key(sig(q)))).length,rat=labels.filter(q=>eq(q,sig(q))).length,invfix=labels.filter(q=>eq(q,conj(q))).length,orth=labels.filter(q=>eq(q,sig(q))&&eq(O(q),sig(O(q)))).length;
+check(overlap===24&&rat===24&&invfix===2&&orth===0&&eq(classes.map(x=>x.f[0]),[0,2,0,1])&&classes.every(x=>x.count===6),"contact census");
+const N=240,ix=(bank,p,n,d)=>120*bank+60*p+2*n+d,seed=(mode,k)=>{let a=Array(N).fill(0),bank=k>>1,p=k&1;if(mode==="local")a[ix(bank,p,0,0)]=1;else for(let n=0;n<30;n++)for(let d=0;d<2;d++)a[ix(bank,p,n,d)]=1;return a},shift=(v,a,b)=>{let out=Array(N).fill(0);for(let bank=0;bank<2;bank++)for(let p=0;p<2;p++)for(let n=0;n<30;n++)for(let d=0;d<2;d++){let x=bank?b:a;out[ix(bank,p,(n+(x>>1))%30,d^(x&1))]=v[ix(bank,p,n,d)]}return out},inner=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),same=(a,b)=>a.every((x,i)=>x===b[i]);
+let independent=0,common=0,aliases=0;let vectors=Array.from({length:4},(_,k)=>seed("local",k)),fixed=Array.from({length:4},(_,k)=>seed("uniform",k));
+for(let a=0;a<60;a++)for(let b=0;b<60;b++){for(let v of fixed){check(same(shift(v,a,b),v),"fixed");independent++}let diag=vectors.map(v=>inner(v,shift(v,a,b)));if(diag[0]!==diag[2])aliases++}
+for(let a=0;a<60;a++)for(let b=0;b<60;b++)for(let k=0;k<4;k++)for(let l=0;l<4;l++){let q=inner(shift(vectors[k],a,a),shift(vectors[l],b,b));check(q===(a===b&&k===l?1:0),"Gram");common++}
+check(aliases===118,"independent aliases");
+console.log(JSON.stringify({classes,overlap,rat,invfix,orth,cov,independent,common,aliases,fixedNorms:fixed.map(v=>inner(v,v))},null,2));
