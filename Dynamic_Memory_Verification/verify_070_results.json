@@ -1,0 +1,127 @@
+{
+  "geoChecks": 3600,
+  "hist": [
+    {
+      "1": 30
+    },
+    {
+      "4": 30,
+      "6": 40,
+      "10": 48,
+      "30": 2
+    },
+    {
+      "120": 2,
+      "200": 48,
+      "216": 40,
+      "284": 30
+    }
+  ],
+  "collisionChecks": 28800,
+  "results": [
+    {
+      "modulus": 2,
+      "depth": 2,
+      "independentSymbols": 931,
+      "chartBytes": 931,
+      "checks": 4655,
+      "local": 2823,
+      "writeEvents": 775,
+      "batches": 256,
+      "transport": 16,
+      "scalarWrites": 2530,
+      "maxFanout": 5
+    },
+    {
+      "modulus": 2,
+      "depth": 3,
+      "independentSymbols": 27931,
+      "chartBytes": 27931,
+      "checks": 139655,
+      "local": 2829,
+      "writeEvents": 781,
+      "batches": 256,
+      "transport": 16,
+      "scalarWrites": 2606,
+      "maxFanout": 5
+    },
+    {
+      "modulus": 3,
+      "depth": 2,
+      "independentSymbols": 931,
+      "chartBytes": 931,
+      "checks": 4655,
+      "local": 2825,
+      "writeEvents": 777,
+      "batches": 256,
+      "transport": 16,
+      "scalarWrites": 2572,
+      "maxFanout": 5
+    },
+    {
+      "modulus": 3,
+      "depth": 3,
+      "independentSymbols": 27931,
+      "chartBytes": 27931,
+      "checks": 139655,
+      "local": 2823,
+      "writeEvents": 775,
+      "batches": 256,
+      "transport": 16,
+      "scalarWrites": 2608,
+      "maxFanout": 5
+    },
+    {
+      "modulus": 5,
+      "depth": 2,
+      "independentSymbols": 931,
+      "chartBytes": 931,
+      "checks": 4655,
+      "local": 2827,
+      "writeEvents": 779,
+      "batches": 256,
+      "transport": 16,
+      "scalarWrites": 2541,
+      "maxFanout": 5
+    },
+    {
+      "modulus": 5,
+      "depth": 3,
+      "independentSymbols": 27931,
+      "chartBytes": 27931,
+      "checks": 139655,
+      "local": 2825,
+      "writeEvents": 777,
+      "batches": 256,
+      "transport": 16,
+      "scalarWrites": 2567,
+      "maxFanout": 5
+    },
+    {
+      "modulus": 30,
+      "depth": 2,
+      "independentSymbols": 931,
+      "chartBytes": 931,
+      "checks": 4655,
+      "local": 2823,
+      "writeEvents": 775,
+      "batches": 256,
+      "transport": 16,
+      "scalarWrites": 2583,
+      "maxFanout": 5
+    },
+    {
+      "modulus": 30,
+      "depth": 3,
+      "independentSymbols": 27931,
+      "chartBytes": 27931,
+      "checks": 139655,
+      "local": 2828,
+      "writeEvents": 780,
+      "batches": 256,
+      "transport": 16,
+      "scalarWrites": 2659,
+      "maxFanout": 5
+    }
+  ]
+}
