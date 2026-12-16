@@ -1,0 +1,102 @@
+[
+  {
+    "mod": 2,
+    "n": 931,
+    "banks": 3,
+    "rates": [
+      1,
+      2,
+      3
+    ],
+    "shared": 43,
+    "payloadBytes": 44688,
+    "stampBytes": 11172,
+    "steps": 5530140,
+    "reads": 44120,
+    "updates": 1118,
+    "jumps": 19652,
+    "products": 328426,
+    "contacts": 86,
+    "couplings": 172,
+    "writeEvents": 93,
+    "checks": 134064,
+    "signFailures": 0,
+    "clockFailures": 120,
+    "conflictChecks": 1376
+  },
+  {
+    "mod": 3,
+    "n": 931,
+    "banks": 3,
+    "rates": [
+      1,
+      2,
+      3
+    ],
+    "shared": 43,
+    "payloadBytes": 44688,
+    "stampBytes": 11172,
+    "steps": 5530140,
+    "reads": 44128,
+    "updates": 1126,
+    "jumps": 19660,
+    "products": 328965,
+    "contacts": 86,
+    "couplings": 172,
+    "writeEvents": 93,
+    "checks": 134064,
+    "signFailures": 43,
+    "clockFailures": 120,
+    "conflictChecks": 1376
+  },
+  {
+    "mod": 5,
+    "n": 931,
+    "banks": 3,
+    "rates": [
+      1,
+      2,
+      3
+    ],
+    "shared": 43,
+    "payloadBytes": 44688,
+    "stampBytes": 11172,
+    "steps": 5530140,
+    "reads": 44136,
+    "updates": 1134,
+    "jumps": 19668,
+    "products": 328858,
+    "contacts": 86,
+    "couplings": 172,
+    "writeEvents": 93,
+    "checks": 134064,
+    "signFailures": 43,
+    "clockFailures": 120,
+    "conflictChecks": 1376
+  },
+  {
+    "mod": 30,
+    "n": 931,
+    "banks": 3,
+    "rates": [
+      1,
+      2,
+      3
+    ],
+    "shared": 43,
+    "payloadBytes": 44688,
+    "stampBytes": 11172,
+    "steps": 5530140,
+    "reads": 44129,
+    "updates": 1127,
+    "jumps": 19661,
+    "products": 329332,
+    "contacts": 86,
+    "couplings": 172,
+    "writeEvents": 93,
+    "checks": 134064,
+    "signFailures": 43,
+    "clockFailures": 120,
+    "conflictChecks": 1376
+  }
+]
