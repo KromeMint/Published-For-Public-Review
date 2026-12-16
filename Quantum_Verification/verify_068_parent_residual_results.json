@@ -1,0 +1,647 @@
+{
+  "chartTests": 349184,
+  "small": 144,
+  "maxSmall": 9.3965520359e-8,
+  "results": [
+    {
+      "n": 16,
+      "L": 2,
+      "wordBytes": 32,
+      "stats": [
+        {
+          "bytes": 64,
+          "peak": 805306368,
+          "writes": 79,
+          "zeros": 64,
+          "roundedZeros": 30,
+          "skipped": 64,
+          "products": 66,
+          "blocks": 90,
+          "error": 0
+        },
+        {
+          "bytes": 64,
+          "peak": 805306368,
+          "writes": 127,
+          "zeros": 60,
+          "roundedZeros": 62,
+          "skipped": 60,
+          "products": 38,
+          "blocks": 90,
+          "error": 0
+        },
+        {
+          "bytes": 64,
+          "peak": 432422746,
+          "writes": 404,
+          "zeros": 54,
+          "roundedZeros": 78,
+          "skipped": 54,
+          "products": 28,
+          "blocks": 90,
+          "error": 0
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "L": 3,
+      "wordBytes": 48,
+      "stats": [
+        {
+          "bytes": 256,
+          "peak": 864520074,
+          "writes": 906,
+          "zeros": 256,
+          "roundedZeros": 176,
+          "skipped": 512,
+          "products": 288,
+          "blocks": 450,
+          "error": 0
+        },
+        {
+          "bytes": 256,
+          "peak": 864520074,
+          "writes": 1011,
+          "zeros": 256,
+          "roundedZeros": 232,
+          "skipped": 512,
+          "products": 176,
+          "blocks": 450,
+          "error": 0
+        },
+        {
+          "bytes": 256,
+          "peak": 742145086,
+          "writes": 1913,
+          "zeros": 244,
+          "roundedZeros": 272,
+          "skipped": 488,
+          "products": 120,
+          "blocks": 450,
+          "error": 0
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "L": 4,
+      "wordBytes": 64,
+      "stats": [
+        {
+          "bytes": 1024,
+          "peak": 838860800,
+          "writes": 6953,
+          "zeros": 1024,
+          "roundedZeros": 800,
+          "skipped": 3072,
+          "products": 1056,
+          "blocks": 2160,
+          "error": 0
+        },
+        {
+          "bytes": 1024,
+          "peak": 838860800,
+          "writes": 7291,
+          "zeros": 960,
+          "roundedZeros": 976,
+          "skipped": 2880,
+          "products": 720,
+          "blocks": 2160,
+          "error": 0
+        },
+        {
+          "bytes": 1024,
+          "peak": 763856781,
+          "writes": 71764,
+          "zeros": 808,
+          "roundedZeros": 120,
+          "skipped": 2424,
+          "products": 3744,
+          "blocks": 2160,
+          "error": 4.6241462798e-8
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "L": 5,
+      "wordBytes": 80,
+      "stats": [
+        {
+          "bytes": 4096,
+          "peak": 872008863,
+          "writes": 62880,
+          "zeros": 4096,
+          "roundedZeros": 3280,
+          "skipped": 16384,
+          "products": 4288,
+          "blocks": 10200,
+          "error": 0
+        },
+        {
+          "bytes": 4096,
+          "peak": 872008863,
+          "writes": 63539,
+          "zeros": 4096,
+          "roundedZeros": 3504,
+          "skipped": 16384,
+          "products": 3392,
+          "blocks": 10200,
+          "error": 0
+        },
+        {
+          "bytes": 4096,
+          "peak": 625521840,
+          "writes": 510291,
+          "zeros": 2640,
+          "roundedZeros": 4,
+          "skipped": 10560,
+          "products": 23216,
+          "blocks": 10200,
+          "error": 6.319987547e-9
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "L": 2,
+      "wordBytes": 64,
+      "stats": [
+        {
+          "bytes": 64,
+          "peak": 805306368,
+          "writes": 79,
+          "zeros": 128,
+          "roundedZeros": 62,
+          "skipped": 128,
+          "products": 130,
+          "blocks": 186,
+          "error": 0
+        },
+        {
+          "bytes": 64,
+          "peak": 805306368,
+          "writes": 116,
+          "zeros": 128,
+          "roundedZeros": 122,
+          "skipped": 128,
+          "products": 70,
+          "blocks": 186,
+          "error": 0
+        },
+        {
+          "bytes": 64,
+          "peak": 522009434,
+          "writes": 359,
+          "zeros": 110,
+          "roundedZeros": 182,
+          "skipped": 110,
+          "products": 28,
+          "blocks": 186,
+          "error": 0
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "L": 3,
+      "wordBytes": 96,
+      "stats": [
+        {
+          "bytes": 256,
+          "peak": 751037384,
+          "writes": 794,
+          "zeros": 512,
+          "roundedZeros": 368,
+          "skipped": 1024,
+          "products": 544,
+          "blocks": 930,
+          "error": 0
+        },
+        {
+          "bytes": 256,
+          "peak": 751037384,
+          "writes": 928,
+          "zeros": 496,
+          "roundedZeros": 504,
+          "skipped": 992,
+          "products": 304,
+          "blocks": 930,
+          "error": 0
+        },
+        {
+          "bytes": 256,
+          "peak": 722777596,
+          "writes": 11589,
+          "zeros": 396,
+          "roundedZeros": 420,
+          "skipped": 792,
+          "products": 672,
+          "blocks": 930,
+          "error": 0
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "L": 4,
+      "wordBytes": 128,
+      "stats": [
+        {
+          "bytes": 1024,
+          "peak": 791592282,
+          "writes": 10355,
+          "zeros": 2048,
+          "roundedZeros": 1696,
+          "skipped": 6144,
+          "products": 1824,
+          "blocks": 4464,
+          "error": 0
+        },
+        {
+          "bytes": 1024,
+          "peak": 791592282,
+          "writes": 10693,
+          "zeros": 1984,
+          "roundedZeros": 2000,
+          "skipped": 5952,
+          "products": 1104,
+          "blocks": 4464,
+          "error": 0
+        },
+        {
+          "bytes": 1024,
+          "peak": 747627120,
+          "writes": 176564,
+          "zeros": 1560,
+          "roundedZeros": 72,
+          "skipped": 4680,
+          "products": 8160,
+          "blocks": 4464,
+          "error": 4.7555560209e-8
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "L": 5,
+      "wordBytes": 160,
+      "stats": [
+        {
+          "bytes": 4096,
+          "peak": 866093715,
+          "writes": 68702,
+          "zeros": 8192,
+          "roundedZeros": 7152,
+          "skipped": 32768,
+          "products": 6208,
+          "blocks": 21080,
+          "error": 0
+        },
+        {
+          "bytes": 4096,
+          "peak": 866093715,
+          "writes": 69361,
+          "zeros": 8192,
+          "roundedZeros": 7632,
+          "skipped": 32768,
+          "products": 4288,
+          "blocks": 21080,
+          "error": 0
+        },
+        {
+          "bytes": 4096,
+          "peak": 788061377,
+          "writes": 981857,
+          "zeros": 6576,
+          "roundedZeros": 60,
+          "skipped": 26304,
+          "products": 41040,
+          "blocks": 21080,
+          "error": 2.11418711577e-7
+        }
+      ]
+    },
+    {
+      "n": 64,
+      "L": 2,
+      "wordBytes": 128,
+      "stats": [
+        {
+          "bytes": 64,
+          "peak": 805306368,
+          "writes": 79,
+          "zeros": 256,
+          "roundedZeros": 126,
+          "skipped": 256,
+          "products": 258,
+          "blocks": 378,
+          "error": 0
+        },
+        {
+          "bytes": 64,
+          "peak": 805306368,
+          "writes": 116,
+          "zeros": 256,
+          "roundedZeros": 250,
+          "skipped": 256,
+          "products": 134,
+          "blocks": 378,
+          "error": 0
+        },
+        {
+          "bytes": 64,
+          "peak": 671088640,
+          "writes": 307,
+          "zeros": 234,
+          "roundedZeros": 386,
+          "skipped": 234,
+          "products": 20,
+          "blocks": 378,
+          "error": 0
+        }
+      ]
+    },
+    {
+      "n": 64,
+      "L": 3,
+      "wordBytes": 192,
+      "stats": [
+        {
+          "bytes": 256,
+          "peak": 790212678,
+          "writes": 906,
+          "zeros": 1024,
+          "roundedZeros": 752,
+          "skipped": 2048,
+          "products": 1056,
+          "blocks": 1890,
+          "error": 0
+        },
+        {
+          "bytes": 256,
+          "peak": 790212678,
+          "writes": 1011,
+          "zeros": 1024,
+          "roundedZeros": 1000,
+          "skipped": 2048,
+          "products": 560,
+          "blocks": 1890,
+          "error": 0
+        },
+        {
+          "bytes": 256,
+          "peak": 811780951,
+          "writes": 18924,
+          "zeros": 884,
+          "roundedZeros": 916,
+          "skipped": 1768,
+          "products": 1008,
+          "blocks": 1890,
+          "error": 0
+        }
+      ]
+    },
+    {
+      "n": 64,
+      "L": 4,
+      "wordBytes": 256,
+      "stats": [
+        {
+          "bytes": 1024,
+          "peak": 874942230,
+          "writes": 9216,
+          "zeros": 4096,
+          "roundedZeros": 3488,
+          "skipped": 12288,
+          "products": 3360,
+          "blocks": 9072,
+          "error": 0
+        },
+        {
+          "bytes": 1024,
+          "peak": 874942230,
+          "writes": 9554,
+          "zeros": 4032,
+          "roundedZeros": 4048,
+          "skipped": 12096,
+          "products": 1872,
+          "blocks": 9072,
+          "error": 0
+        },
+        {
+          "bytes": 1024,
+          "peak": 603089097,
+          "writes": 257456,
+          "zeros": 3176,
+          "roundedZeros": 1177,
+          "skipped": 9528,
+          "products": 13053,
+          "blocks": 9072,
+          "error": 2.7243e-14
+        }
+      ]
+    },
+    {
+      "n": 64,
+      "L": 5,
+      "wordBytes": 320,
+      "stats": [
+        {
+          "bytes": 4096,
+          "peak": 846622780,
+          "writes": 65805,
+          "zeros": 16384,
+          "roundedZeros": 14800,
+          "skipped": 65536,
+          "products": 10432,
+          "blocks": 42840,
+          "error": 0
+        },
+        {
+          "bytes": 4096,
+          "peak": 846622780,
+          "writes": 66633,
+          "zeros": 16128,
+          "roundedZeros": 16048,
+          "skipped": 64512,
+          "products": 6464,
+          "blocks": 42840,
+          "error": 0
+        },
+        {
+          "bytes": 4096,
+          "peak": 516867485,
+          "writes": 1962183,
+          "zeros": 12368,
+          "roundedZeros": 507,
+          "skipped": 49472,
+          "products": 83668,
+          "blocks": 42840,
+          "error": 2.60556064987e-7
+        }
+      ]
+    },
+    {
+      "n": 128,
+      "L": 2,
+      "wordBytes": 256,
+      "stats": [
+        {
+          "bytes": 64,
+          "peak": 805306368,
+          "writes": 79,
+          "zeros": 512,
+          "roundedZeros": 254,
+          "skipped": 512,
+          "products": 514,
+          "blocks": 762,
+          "error": 0
+        },
+        {
+          "bytes": 64,
+          "peak": 805306368,
+          "writes": 127,
+          "zeros": 508,
+          "roundedZeros": 510,
+          "skipped": 508,
+          "products": 262,
+          "blocks": 762,
+          "error": 0
+        },
+        {
+          "bytes": 64,
+          "peak": 671088640,
+          "writes": 307,
+          "zeros": 458,
+          "roundedZeros": 802,
+          "skipped": 458,
+          "products": 20,
+          "blocks": 762,
+          "error": 0
+        }
+      ]
+    },
+    {
+      "n": 128,
+      "L": 3,
+      "wordBytes": 384,
+      "stats": [
+        {
+          "bytes": 256,
+          "peak": 751037384,
+          "writes": 794,
+          "zeros": 2048,
+          "roundedZeros": 1520,
+          "skipped": 4096,
+          "products": 2080,
+          "blocks": 3810,
+          "error": 0
+        },
+        {
+          "bytes": 256,
+          "peak": 751037384,
+          "writes": 899,
+          "zeros": 2048,
+          "roundedZeros": 2024,
+          "skipped": 4096,
+          "products": 1072,
+          "blocks": 3810,
+          "error": 0
+        },
+        {
+          "bytes": 256,
+          "peak": 618173640,
+          "writes": 12839,
+          "zeros": 1788,
+          "roundedZeros": 2480,
+          "skipped": 3576,
+          "products": 680,
+          "blocks": 3810,
+          "error": 0
+        }
+      ]
+    },
+    {
+      "n": 128,
+      "L": 4,
+      "wordBytes": 512,
+      "stats": [
+        {
+          "bytes": 1024,
+          "peak": 791592282,
+          "writes": 7930,
+          "zeros": 8192,
+          "roundedZeros": 7080,
+          "skipped": 24576,
+          "products": 6408,
+          "blocks": 18288,
+          "error": 0
+        },
+        {
+          "bytes": 1024,
+          "peak": 791592282,
+          "writes": 8268,
+          "zeros": 8128,
+          "roundedZeros": 8152,
+          "skipped": 24384,
+          "products": 3384,
+          "blocks": 18288,
+          "error": 0
+        },
+        {
+          "bytes": 1024,
+          "peak": 642102920,
+          "writes": 151973,
+          "zeros": 6552,
+          "roundedZeros": 8552,
+          "skipped": 19656,
+          "products": 6912,
+          "blocks": 18288,
+          "error": 0
+        }
+      ]
+    },
+    {
+      "n": 128,
+      "L": 5,
+      "wordBytes": 640,
+      "stats": [
+        {
+          "bytes": 4096,
+          "peak": 908407871,
+          "writes": 69413,
+          "zeros": 32768,
+          "roundedZeros": 30160,
+          "skipped": 131072,
+          "products": 18624,
+          "blocks": 86360,
+          "error": 0
+        },
+        {
+          "bytes": 4096,
+          "peak": 908407871,
+          "writes": 70241,
+          "zeros": 32512,
+          "roundedZeros": 32432,
+          "skipped": 130048,
+          "products": 10560,
+          "blocks": 86360,
+          "error": 0
+        },
+        {
+          "bytes": 4096,
+          "peak": 707235146,
+          "writes": 3642094,
+          "zeros": 25264,
+          "roundedZeros": 1471,
+          "skipped": 101056,
+          "products": 163396,
+          "blocks": 86360,
+          "error": 4.4703483581e-8
+        }
+      ]
+    }
+  ]
+}
