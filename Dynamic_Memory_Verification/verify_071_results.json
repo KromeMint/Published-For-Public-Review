@@ -1,0 +1,80 @@
+{
+  "geometryChecks": 3600,
+  "results": [
+    {
+      "modulus": "2",
+      "epochs": 4,
+      "phaseChecks": 120,
+      "samples": 5280,
+      "corrections": 560,
+      "writeRequests": 720,
+      "edgeUpdates": 296,
+      "cancelledBatches": 120,
+      "fullChecks": 5760,
+      "diamondChecks": 19200,
+      "negative": 4,
+      "zeroGaugeChecks": 24,
+      "maxFanout": 11
+    },
+    {
+      "modulus": "3",
+      "epochs": 4,
+      "phaseChecks": 120,
+      "samples": 5280,
+      "corrections": 812,
+      "writeRequests": 720,
+      "edgeUpdates": 422,
+      "cancelledBatches": 120,
+      "fullChecks": 5760,
+      "diamondChecks": 19200,
+      "negative": 4,
+      "zeroGaugeChecks": 24,
+      "maxFanout": 13
+    },
+    {
+      "modulus": "5",
+      "epochs": 4,
+      "phaseChecks": 120,
+      "samples": 5280,
+      "corrections": 955,
+      "writeRequests": 720,
+      "edgeUpdates": 475,
+      "cancelledBatches": 120,
+      "fullChecks": 5760,
+      "diamondChecks": 19200,
+      "negative": 4,
+      "zeroGaugeChecks": 24,
+      "maxFanout": 13
+    },
+    {
+      "modulus": "30",
+      "epochs": 4,
+      "phaseChecks": 120,
+      "samples": 5280,
+      "corrections": 1162,
+      "writeRequests": 720,
+      "edgeUpdates": 586,
+      "cancelledBatches": 120,
+      "fullChecks": 5760,
+      "diamondChecks": 19200,
+      "negative": 4,
+      "zeroGaugeChecks": 24,
+      "maxFanout": 15
+    },
+    {
+      "modulus": "18446744073709551616",
+      "epochs": 4,
+      "phaseChecks": 120,
+      "samples": 5280,
+      "corrections": 1354,
+      "writeRequests": 720,
+      "edgeUpdates": 600,
+      "cancelledBatches": 120,
+      "fullChecks": 5760,
+      "diamondChecks": 19200,
+      "negative": 4,
+      "zeroGaugeChecks": 24,
+      "maxFanout": 14
+    }
+  ]
+}
