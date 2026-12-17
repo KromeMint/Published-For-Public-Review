@@ -1,0 +1,442 @@
+{
+  "carrier": 120,
+  "axes": 15,
+  "stabilizer": 8,
+  "generators": 32,
+  "edgeChecks": 480,
+  "reverseChecks": 480,
+  "gaugeChecks": 480,
+  "loopChecks": 480,
+  "loopCensus": [
+    {
+      "q": [
+        [
+          -2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "paths": 74
+    },
+    {
+      "q": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "paths": 100
+    },
+    {
+      "q": [
+        [
+          0,
+          0
+        ],
+        [
+          -2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "paths": 51
+    },
+    {
+      "q": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "paths": 51
+    },
+    {
+      "q": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "paths": 51
+    },
+    {
+      "q": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "paths": 51
+    },
+    {
+      "q": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -2,
+          0
+        ]
+      ],
+      "paths": 51
+    },
+    {
+      "q": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "paths": 51
+    }
+  ],
+  "orderSign": "PASS",
+  "frameChecks": 1920,
+  "rows": [
+    {
+      "d": 1,
+      "seed": 101,
+      "trainN": 24,
+      "trainOp": 7,
+      "trainValue": 3,
+      "writes": 17,
+      "redirects": 16,
+      "valueWrites": 21,
+      "seen": {
+        "n": 12,
+        "correct": 8,
+        "base": 0
+      },
+      "unseen": {
+        "n": 4,
+        "correct": 0,
+        "base": 0
+      },
+      "leafCount": 3
+    },
+    {
+      "d": 1,
+      "seed": 103,
+      "trainN": 24,
+      "trainOp": 23,
+      "trainValue": 4,
+      "writes": 1,
+      "redirects": 0,
+      "valueWrites": 20,
+      "seen": {
+        "n": 12,
+        "correct": 12,
+        "base": 0
+      },
+      "unseen": {
+        "n": 4,
+        "correct": 4,
+        "base": 0
+      },
+      "leafCount": 3
+    },
+    {
+      "d": 1,
+      "seed": 107,
+      "trainN": 24,
+      "trainOp": 23,
+      "trainValue": 5,
+      "writes": 1,
+      "redirects": 0,
+      "valueWrites": 19,
+      "seen": {
+        "n": 12,
+        "correct": 12,
+        "base": 0
+      },
+      "unseen": {
+        "n": 4,
+        "correct": 4,
+        "base": 0
+      },
+      "leafCount": 3
+    },
+    {
+      "d": 2,
+      "seed": 101,
+      "trainN": 96,
+      "trainOp": 32,
+      "trainValue": 13,
+      "writes": 64,
+      "redirects": 0,
+      "valueWrites": 83,
+      "seen": {
+        "n": 48,
+        "correct": 32,
+        "base": 4
+      },
+      "unseen": {
+        "n": 16,
+        "correct": 16,
+        "base": 0
+      },
+      "leafCount": 9
+    },
+    {
+      "d": 2,
+      "seed": 103,
+      "trainN": 96,
+      "trainOp": 32,
+      "trainValue": 20,
+      "writes": 64,
+      "redirects": 0,
+      "valueWrites": 76,
+      "seen": {
+        "n": 48,
+        "correct": 12,
+        "base": 4
+      },
+      "unseen": {
+        "n": 16,
+        "correct": 0,
+        "base": 4
+      },
+      "leafCount": 9
+    },
+    {
+      "d": 2,
+      "seed": 107,
+      "trainN": 96,
+      "trainOp": 95,
+      "trainValue": 25,
+      "writes": 1,
+      "redirects": 0,
+      "valueWrites": 71,
+      "seen": {
+        "n": 48,
+        "correct": 48,
+        "base": 0
+      },
+      "unseen": {
+        "n": 16,
+        "correct": 16,
+        "base": 0
+      },
+      "leafCount": 9
+    },
+    {
+      "d": 3,
+      "seed": 101,
+      "trainN": 384,
+      "trainOp": 204,
+      "trainValue": 73,
+      "writes": 180,
+      "redirects": 84,
+      "valueWrites": 311,
+      "seen": {
+        "n": 192,
+        "correct": 32,
+        "base": 5
+      },
+      "unseen": {
+        "n": 64,
+        "correct": 12,
+        "base": 4
+      },
+      "leafCount": 27
+    },
+    {
+      "d": 3,
+      "seed": 103,
+      "trainN": 384,
+      "trainOp": 368,
+      "trainValue": 77,
+      "writes": 16,
+      "redirects": 0,
+      "valueWrites": 307,
+      "seen": {
+        "n": 192,
+        "correct": 48,
+        "base": 2
+      },
+      "unseen": {
+        "n": 64,
+        "correct": 16,
+        "base": 1
+      },
+      "leafCount": 27
+    },
+    {
+      "d": 3,
+      "seed": 107,
+      "trainN": 384,
+      "trainOp": 272,
+      "trainValue": 82,
+      "writes": 112,
+      "redirects": 0,
+      "valueWrites": 302,
+      "seen": {
+        "n": 192,
+        "correct": 36,
+        "base": 12
+      },
+      "unseen": {
+        "n": 64,
+        "correct": 12,
+        "base": 4
+      },
+      "leafCount": 27
+    },
+    {
+      "d": 4,
+      "seed": 101,
+      "trainN": 1536,
+      "trainOp": 1311,
+      "trainValue": 327,
+      "writes": 225,
+      "redirects": 0,
+      "valueWrites": 1209,
+      "seen": {
+        "n": 768,
+        "correct": 680,
+        "base": 36
+      },
+      "unseen": {
+        "n": 256,
+        "correct": 136,
+        "base": 26
+      },
+      "leafCount": 81
+    },
+    {
+      "d": 4,
+      "seed": 103,
+      "trainN": 1536,
+      "trainOp": 943,
+      "trainValue": 273,
+      "writes": 593,
+      "redirects": 475,
+      "valueWrites": 1263,
+      "seen": {
+        "n": 768,
+        "correct": 320,
+        "base": 69
+      },
+      "unseen": {
+        "n": 256,
+        "correct": 4,
+        "base": 19
+      },
+      "leafCount": 81
+    },
+    {
+      "d": 4,
+      "seed": 107,
+      "trainN": 1536,
+      "trainOp": 740,
+      "trainValue": 289,
+      "writes": 796,
+      "redirects": 527,
+      "valueWrites": 1247,
+      "seen": {
+        "n": 768,
+        "correct": 188,
+        "base": 74
+      },
+      "unseen": {
+        "n": 256,
+        "correct": 100,
+        "base": 30
+      },
+      "leafCount": 81
+    }
+  ],
+  "heldPathChecks": 19104,
+  "nestedRedirect": {
+    "writes": 1,
+    "redirects": 1
+  },
+  "scope": "exact labelled quotient connection, recursive operator-valued selector, host reference; not physical IAM clock schedule"
+}
