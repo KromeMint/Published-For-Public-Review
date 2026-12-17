@@ -1,7 +1,7 @@
 # IAM-AI-009 — Native co-resident pentlet computation and causal relational interfaces
 
 Robert Aaron Lee Stewart · Prime Framework / String Mathematics / IAM  
-17 December 2026 · Version 2.3 · Preprint for public review
+17 December 2026 · Version 2.4 · Preprint for public review
 
 **Scope.** This version presents the original native architectural interfaces, drawing on the dated pentlet and co-resident records and public preprint 011 of 15 December. The earlier synthetic integrated learner is preserved as an [editorial reference](verification/editorial/009_Integrated_Host_Reference_v1.md). It was not the original native adaptive architecture. AI-assisted preparation; not peer reviewed.
 
@@ -168,6 +168,54 @@ The fresh independent host audit computes exact golden relative quaternions, all
 | Rational ranks A and K (proof above) | 95 and 25 |
 
 The original Python source is archived for provenance (it imports its historical development modules, not included in this directory). The standalone [exact verifier](verification/native/kernel/verify_kernel.js) and [executed results](verification/native/kernel/kernel_results.json) require no private repository. Run node verification/native/kernel/verify_kernel.js from the AI directory. No adaptive learning, H-theorem, silicon, or physical mass claim is tested here.
+
+## 4C. Native chronological contact: operational return and its limits
+
+The protected-walk projector of §4B is defined on a 120-vertex field. The existing frozen M1 contact operator acts on a different domain: mapped norm-three root populations with retained recursive H3 symbols. The two must not be identified by geometric analogy. In particular, no intertwiner from the M1 payload representation to the protected 25-dimensional walk kernel has been established in the records cited here.
+
+The original 15 December M1 batteries provide a more direct qualification of actual scheduled contacts. In the common oriented cyclic H3 chart, group products correspond to addition of exponents in GF(3). For each chronological contact block with its original eligible rows S, the accumulated linear map updates P_S ← A_S P_S, with A_S the archived block map. The order of these operations is retained; commutation of arbitrary blocks is not assumed.
+
+**Theorem 7 — closed mapped components and finite forward return (frozen schedule).** Suppose the actual eligible contact blocks and root maps are those of the archived 110-event M1 schedule, with no intervening writes. Each connected component of the union co-contact graph is invariant under all blocks. The full forward contact operator decomposes as a direct sum over these components and the independent logical columns. Under the five shared-column pattern matrices and the nonshared identity maps certified in Battery 10, this full operator has exact order four.
+
+**Proof.** Each contact block is supported on a set of mapped root rows joined in the union graph. All its operands and changed outputs therefore belong to a single connected component; no block reads or writes another component. Each block acts independently on the specified common-chart logical columns. A composition of such maps retains the same direct-sum decomposition. The archived exact matrix audit gives P_j^4=I and P_j²≠I for every one of the five shared-column patterns, while each nonshared-column map equals I. The fourth power of the direct sum is the direct sum of these fourth powers, hence identity. Its square is not identity because the shared-column population is nonempty and at least one shared pattern has a nonidentity square. This rules out orders one and two, the only proper divisors of four. ∎
+
+This is a theorem conditional on the archived schedule and matrix certificates, not a new independently executed full-population benchmark. The original record enumerates 1,200 closed components, each containing one mapped root row in each of 216 plates. Five chronological eligibility patterns occur 240 times each. Shared-column symbols number 67,132,800 out of 7,239,715,200 independently retained logical symbols; the remaining 7,172,582,400 have identity boundary action. Within a component, potential contact graph reach is not the same as exact nonzero coefficient influence, owing to cancellation. Across components the frozen schedule alone supplies no connection.
+
+The original packed forward-only qualification exercised one mapped component for each of the five patterns. All 30,165,480 initial logical symbols in the reduced test population returned exactly after four applications of the forward map, with no explicit inverse schedule or intervening writes. The following are historical reported counts:
+
+| Original M1 record | Recorded result |
+|---|---:|
+| Battery 08 mapped partner entries | 10,356,480 |
+| Battery 08 complete component forward/inverse replays | 3 |
+| Battery 08 intermediate logical comparisons, including write checks | 5,661,055,080 |
+| Battery 10 forward-only component patterns | 5 |
+| Battery 10 decoded comparisons at complete-pass boundaries | 120,661,920 |
+| Battery 10 padding checks | 436,320 |
+
+The 110-event map repeated four times is 440 scheduled forward event steps, not a physical elapsed-time period. The sampled packed test does not materialize every full-width component. These records do not demonstrate learning, but do separate actual eligible contact propagation and explicit writes. A write-free return map satisfying P⁴=I cannot by repetition alone yield a persistently changed boundary state after four repetitions. An adaptive mechanism must account for what is retained or changed at a contact, without confusing a transient change along the orbit with a lasting weight update.
+
+### Signed route correspondence is a different operation
+
+The archived Battery 13 considers a source-anchored ordered cycle of three routes and uses a signed projection to distinguish two equal maximum-dot bijections for sum-only seam pairs. Both sign conventions are covariant under the tested common rational proper actions and invariant under source-endpoint reversal. Reciprocity does not select one convention. In the endpoint-preserving case the maximizing correspondence is a nonidentity three-cycle. Reapplying it twice gives a nonidentity map; three such round trips restore all route labels. This is a conditional order-three route-label operation (six crossings per round-trip return), not the order-four M1 contact operator. The archived 414,720 geometric covariance comparisons and 116,640 scalar chart comparisons qualify that distinction within the specified model; they do not force the physical handedness choice or a new chronological gate. Golden coefficient conjugation remains an involution, even where the additional route correspondence is not.
+
+### Literal stations and signed angular return
+
+The original Math record establishes a further necessary distinction. On the specified B/C grid the literal station offsets are multiples of five; intersection with the nine-stride observations requires a displacement divisible by 45. The tested rational-station parent condition excludes all 6,720 nonrational starts for each of the three examined literal return/station modes. All 1,680 rational starts in each mode admit at least one event, but a single assumed +9 parent command would leave the rational section and stall that literal gate without another action.
+
+The alternative common signed angular return is lcm(30,9)=90 strides. Its documented conditional +9 enable uses held interstation ledger access and one coalesced command, not an independently derived local contact. The original 840 trials reported 9,240 commands and 11,880 matching arms but zero simultaneous literal arms. The complete signed H30/helix/B/C recurrence in that reference requires 990 strides. Therefore an angular return alone cannot authorize a literal physical contact or an autonomous weight write.
+
+The moving-prefix record already expresses eligible hosted unit poses x=y d using d in the thirty native pure directions and the covariance T^t(yd)=T^t(y)Ad_(h^-t)(d). Restricting the prefix alphabet to six rational pure units confines products to Q8 and cannot recover the missing four moving phases by merely increasing depth. This is a restriction on that prefix model, not a general prohibition of conjugate seams. No new phase counter, routing gate, or global synchrony assumption is introduced here.
+
+The original architecture identifies the reciprocal channel and protected kernel as structural foundations for learning; the present chronology records constrain how actual contacts may act. They do not yet supply a demonstrated native mapping of a chronological comparative into a persistent adaptive kernel change. The full original adaptive law remains unrecovered. The appropriate publication boundary is the exact architecture, operational contact return, and conditional gate obstruction, rather than a substituted optimizer.
+
+**Source record.** Original dated reports are archived byte-identically in [verification/native/contact_chronology](verification/native/contact_chronology/). Their execution logs and frozen build dependencies are identified in the reports, but the original ZIP packages and full runnable source dependencies were not recovered in this revision. The reported counts are historical, not rerun. The records are:
+
+- [Battery 08](verification/native/contact_chronology/BATTERY_08_MAPPED_ROOT_COMPONENTS.md), development commit 424ded6199087d31cc8c4669648e489154e5747c, blob ac8ed9b30c0617237ef334692e769e850d6b0e90.
+- [Battery 10](verification/native/contact_chronology/BATTERY_10_FORWARD_CONTACT_RETURN.md), development commit 9d6b05ed77a17d744beb7cc16323cb9d6beb81a7, blob fb1035bfefe60f76a6d583627aa956c37189a5c1.
+- [Battery 13](verification/native/contact_chronology/BATTERY_13_SIGNED_SEAM_RETURN.md), development commit 9659880d47a8db4f2fca9336294ea8bed836c1f8, blob f47fcbeccb521fa1eb63509db752e4841c5b6c14.
+- [Literal and conditional return gate](verification/native/contact_chronology/IAM_NATIVE_RETURN_GATE_AND_BC_ENABLE.md), Math revision b549eb7eacbee2ec468ae24bc443cfdb3c6b63a3, blob f06f478a004e6099181dea9151994000e9894a66.
+- [Hosted moving prefix](verification/native/contact_chronology/IAM_HOSTED_PREFIX_MOVING_SEAM.md), same Math revision, blob 4fd8fd824a5c585000bce2806cb6c4b5ef788205.
+- [Historical phase selector reuse gate](verification/native/contact_chronology/IAM_H30_HISTORICAL_PHASE_SELECTOR_REUSE_GATE.md), same Math revision, blob 9d3ffde7c86aa92131e82c417c7aaf52d116a0b8.
 
 ## 5. Co-resident implementation evidence
 
