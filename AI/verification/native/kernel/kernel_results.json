@@ -1,0 +1,15 @@
+{
+  "vertices": 120,
+  "valence": 12,
+  "projectorDenominator": 24,
+  "trace": 25,
+  "modularPrime": 101,
+  "adjacencyRankLowerBound": 95,
+  "projectorRankLowerBound": 25,
+  "annihilationEntries": 14400,
+  "projectorEntries": 14400,
+  "symmetryEntries": 14400,
+  "antipodalEntries": 14400,
+  "phasePairComparisons": 432000,
+  "scope": "original kernel identity and signed phase invariance; no adaptive update tested"
+}
