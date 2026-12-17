@@ -1,7 +1,7 @@
 # IAM-AI-009 — Native co-resident pentlet computation and causal relational interfaces
 
 Robert Aaron Lee Stewart · Prime Framework / String Mathematics / IAM  
-17 December 2026 · Version 2.1 · Preprint for public review
+17 December 2026 · Version 2.2 · Preprint for public review
 
 **Scope.** This version presents the original native architectural interfaces, drawing on the dated pentlet and co-resident records and public preprint 011 of 15 December. The earlier synthetic integrated learner is preserved as an [editorial reference](verification/editorial/009_Integrated_Host_Reference_v1.md). It was not the original native adaptive architecture. AI-assisted preparation; not peer reviewed.
 
@@ -109,6 +109,36 @@ The original audit also supplies an exact obstruction to a constant parent updat
 The December 15 record reports 720 angular-step comparisons, 120 signed half returns, 432,000 parent-gate comparisons, 3,600 constant-displacement obstruction checks and 27,000 two-level word comparisons. These are the original executed conditional-model results, not new runs or a demonstration of a complete training cycle. See [the unchanged dated corpus cascade record](verification/native/recursive/IAM_H30_CORPUS_CASCADE_PROPAGATION_AUDIT.md).
 
 The original architecture identifies reciprocal edge-to-center exchange as a candidate learning channel and the conserved kernel as a candidate weight store. A full signed return, an independent payload closure, and an admissible change to a learning relationship are therefore separate events unless a native coupling theorem identifies them. The half-turn −I is linear on quaternion state; by itself it cannot be presented as a nonlinear activation on that space. Any nonlinear action attributed to the fold requires the additional actual observation or contact semantics. See the [original architectural correspondence](verification/native/Original_Architecture_Learning_Correspondence.md) and the independent-state conditions in AI-008.
+
+## 4.2 Structural reciprocal transport: the original September evidence
+
+The original structural-backpropagation record bearing the date 12 September 2026 (development commit dbb4cc80800555d9d4341b6833242f03e25f8f07) identifies the existing inverse plates as the return channel of a reversible group-action layer. This is earlier architectural evidence, not a newly proposed learning algorithm. The record, its carrier table and both original executable demonstrations are preserved unchanged in [verification/native/structural_return](verification/native/structural_return/structural_backprop.md).
+
+**Theorem 5 — the native inverse supplies the reciprocal channel.** For unit quaternions u,v let the forward contact act as R(x)=uxv on the real quaternion space, with the ordinary Euclidean inner product. Then
+
+$R^{-1}(y)=\bar u y\bar v=R^*(y).$
+
+Here the bar denotes Hamilton quaternion conjugation. Multiplicativity of the quaternion norm gives ||R(x)||=||x||. Polarization gives preservation of the real inner product; hence R is orthogonal and its adjoint equals its inverse. Direct cancellation gives the stated formula. For an ordered sequence R_n...R_1, its inverse and adjoint are R_1^-1...R_n^-1, so the original signed state can be reconstructed from the terminal state and the retained contact sequence. This applies to fixed, invertible contacts; an observation that discards phase or a write that changes an operand requires separate retained information or a recovery theorem. It does not imply an inverse event is chronologically eligible on the physical forward carrier. ∎
+
+For the historical native operation y=wx, the corresponding exact identity is x=bar(w)y for unit w. This is a structural transport identity, independent of a gradient, objective, or training schedule. In the doubled coefficient representation D(q)=2q, the encoded unit product is D(wx)=D(w)D(x)/2. Without accounting for this representation scale, raw multiplication followed by raw conjugate multiplication yields 4D(x), not D(x). The division by two in the encoded product is an exact representation conversion on the unit alphabet, not a normalization by a fitted real magnitude.
+
+The historical demonstrations reported a 15-state inverse replay and two continuous-angle derivative comparisons (approximately 1.3e-9 and 3.3e-10 against finite differences). They are preserved as historical controls, not native adaptive-weight training. The original table-based replay identifies poses using rounded normalized directions; the original quaternion demo's Part A similarly compares directions rather than exact coefficient arrays. Therefore its printed assertion cannot by itself certify coefficient-exact inversion.
+
+For this revision the original table was read directly as signed doubled golden coefficients, with no floating-point pose matching. A separate exact arithmetic check confirmed the following:
+
+| Exact original-table audit | Result |
+|---|---:|
+| Distinct vertices with squared doubled norm exactly 4 | 120/120 |
+| Ordered products in the carrier after encoded scale conversion | 14,400/14,400 |
+| Exact coefficient recovery by inverse unit multiplication | 14,400/14,400 |
+| Raw unscaled round-trip equals four times original encoding | 14,400/14,400 |
+| Reciprocal inner-product comparisons (one selected test vector per ordered pair) | 14,400/14,400 |
+
+The new audit tests existing mathematical evidence, not a new learner. The source uses the ordinary Hamilton multiplication identity and exact golden pairs; the independent proof above covers arbitrary real quaternion operands for unit contacts. [Audit source](verification/native/structural_return/verify_exact_return.js) and [executed result](verification/native/structural_return/exact_return_results.json).
+
+**Conjugations must remain typed.** The September narrative refers to the adjoint, the fold, Galois conjugation and the inverse plates as one architectural correspondence. At the level of mathematical maps, Hamilton conjugation bar(q), coefficient field conjugation σ(φ)=1−φ, and the clock half-return C^15(q)=−q are not identical. On the original 120-entry table, field conjugation and quaternion conjugation differ on 118 entries. For instance, σ(i)=i while bar(i)=−i; C^15(1)=−1 while both conjugations fix 1. Any physical identification of these operations must include the actual chart, seam or realization map establishing that correspondence. No such equivalence is assumed in the proof.
+
+The reciprocal transport result is an important native architectural foundation, but it does not specify what comparative residual is written into a protected recursive weight, which contact authorizes it, or how a subsequent forward history expresses the changed relationship. These are the remaining adaptive-law questions, not an invitation to insert external optimization. The September record itself describes discrete-icosian weights and complete carrier training as a subsequent qualification.
 
 ## 5. Co-resident implementation evidence
 
