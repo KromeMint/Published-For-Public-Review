@@ -1,0 +1,21 @@
+# Selective recursive branch write — 2026-12-13
+
+Continuation of IAM_RECURSIVE_DIAMOND_LOCALITY.md. Fresh local runs of iam_selective_branch_write.py and iam_shared_core_write_check.py, using the unchanged prior native graph audits. Twenty identity-rooted four-tick branching diamonds; left translation and clock covariance extend the geometric result. Arithmetic GF(2) and GF(3), independent additive directed-edge registers as in prior work.
+
+## Branch-local write
+Each of the three rich first-registration branches has eight full routes. For a selected rich branch P, collect edges used by its routes but by NO route of any other first-registration choice (including the three forced choices). There are exactly nine such exclusive edges. On these columns the within-branch path contrast matrix has rank five; adding one selected branch reference path raises rank to six. Select five actual independent relative-path read coordinates after pinning that reference. Solve the six constraints for each unit increment, with all other edges fixed. In all 60 branch cases per field, the computed five unit writes each require exactly ONE distinct exclusive edge, coefficient ±1. No changes to any other branch's full path totals, to any of the six selected initial reference path totals, or to any of the six common core edges. Consequently initial reference contrasts and shared terminal contrasts remain unchanged. The chosen reference and coordinate basis are not canonical; the tested construction selects the first enumerated path and independent contrasts. Arbitrary increments in the five chosen coordinates determine the other within-branch contrasts subject to the fixed core. Inverse write is subtraction.
+
+## Concurrent branch updates
+Stack the five write directions for each rich branch. Their supports are disjoint (15 distinct edges), and the 15 selected read rows times the write matrix transpose equals I_15 in both fields. Thus all fifteen additional suffix coordinates can be updated simultaneously in the additive model, independently, with one edge update per coordinate, preserving the core and all six pinned reference path totals. All 40 root/field schedules checked; disjoint support implies commuting updates. The six shared core edges include three used by forced routes, so a write that touches the core requires its own eligibility and preservation contract. No claim that the common two dimensions can be altered without affecting other routes.
+
+## Executed benchmarks
+All 20 branching endpoints x three rich branches x two fields =120 branch schedules. Tested every possible five-symbol increment per schedule against pseudorandom initial edge labels and verified selected targets, all other route totals, all reference totals, core edge values and inverse restoration. 60*(2^5+3^5)=16,500 exact update trials. Joint identity and disjoint support verified on all 40 root/field schedules, no exhaustive 3^15 joint payload enumeration (linearity certifies all). Output:
+```
+field, exclusive edges, relative rank, pinned rank, writable coordinates, basis write support : cases
+(2, 9, 5, 6, 5, (1, 1, 1, 1, 1)) : 60
+(3, 9, 5, 6, 5, (1, 1, 1, 1, 1)) : 60
+branch/field schedules 120 exhaustive local payload increments 16500 PASS
+field, common edges, common edges used by forced branches, joint selective write rank: Counter({(2, 6, 3, 15): 20, (3, 6, 3, 15): 20})
+joint schedule proofs 40 PASS
+```
+The 15-coordinate proof covers 2^15 or 3^15 possible independent increments per diamond in the stated model; these are alternative states, not new physical bits or trits. Reference execution uses indexed edge updates, not verified chronological gate availability. No assumption of noninterference with ALL other overlapping endpoint diamonds, no physical simultaneous port or hardware capacity claim. Next compute cross-diamond effects on the same resident edge field and find admissible timed schedules, rather than treating independent per-diamond ranks as global independent storage. No original files altered.
