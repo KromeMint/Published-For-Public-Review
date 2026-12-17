@@ -1,209 +1,192 @@
-# IAM-AI-010 — Exact weight closure, balance and matched AI benchmark evidence
+# IAM-AI-010 — Native relational closure and the evidence for co-resident learning
 
-Robert Aaron Lee Stewart · Prime Framework / IAM · 17 December 2026
+Robert Aaron Lee Stewart · Prime Framework / String Mathematics / IAM  
+17 December 2026 · Version 2.0, revised preprint for public review
 
-**Version 1.0 — Preprint for public review.** AI-assisted, not peer reviewed. Final numbered paper of the initial ten-paper AI series. It assembles the recorded training and holonomic benchmarks, supplies standalone mathematical proofs and an independently executed fixed-grid replication, and distinguishes actual arithmetic, modeled execution and hardware evidence. No claim of completed physical AI, general-purpose learning superiority or measured AI energy advantage is made.
-
-
-**Author-directed nativity clarification — 17 December 2026.** The first-order, dense and matrix-free Gauss–Newton, conjugate-gradient and fixed-grid gradient-update fixtures in this paper are historical arithmetic/optimization comparison experiments. None is the defining IAM holonomic training procedure, even when its arithmetic is exact or its model is reversible. In particular, the 500,000-step budget versus 269 solve-based steps and the 28/35/41 fixed-grid update counts must not be presented as benchmarks of the original native learner. They are retained for provenance and external comparison only. The native research concerns ordered signed carrier histories, interacting clock families, recursive geometric weight relationships, co-resident state evolution and closure under the actual native transition law. The publication-stage references in AI-008/009/009A/009B are scoped constructions and do not replace that original mechanism. Its full transition and recursive adaptation specification and corresponding native benchmark have not been recovered and verified in this publication sequence; the native training performance claim remains unqualified here. Exact arithmetic alone does not establish nativity. No new learning law is introduced by this clarification.
+**Scope.** This revision supersedes the earlier benchmark exposition. It is a source-grounded treatment of the native mathematical operations and their measured reference behavior, not a proposed replacement learner. AI-assisted preparation; not peer reviewed. Conventional gradient, Gauss–Newton and conjugate-gradient experiments are historical comparison material only. They are not the IAM holonomic learning rule or a measurement of its training performance.
 
 ## Abstract
 
-The native IAM AI research uses exact golden arithmetic, reversible group actions, signed comparative relationships and causal state adaptation. We distinguish exact closure of the learned weight from small loss, stationary balance from zero residual, inner-solve iterations from total computational work, and native operator identification from vertex-output prediction. A fresh fixed-grid integer reference independently reproduces a historical golden training fixture: the four golden matrix entries close exactly at update indices 28, 35 and 41 for three of five precision grids; the two coarser grids do not close. Positive Gram minors certify identifiability. Historical matched-seed solve comparisons show 269 and 283 outer steps on one small realizable task against a 500,000-step unsuccessful first-order budget; these are host numerical optimization controls, not measured native AI speedups. Historical inner conjugate-gradient scaling and exact rational solve records are preserved with their finite-range limits. Native signed operator inference and recursive holonomy results are presented separately, including negative controls and incomplete retention. The initial publication series is complete as a documented research record, not as a claim that all implementation or benchmark objectives are solved.
+The IAM associates information with the geometric relationships of a signed 600-cell carrier. Its native computational semantics combine phase-directed traversal, exact golden arithmetic, String Mathematics comparatives, reversible transport, and distinguishable registration and holonomy states. We derive the finite String relationship operator on the four 30-state clock loops, show why its identity is relationship-specific, prove that reversible carrier motion alone cannot create a new balance, and distinguish the return of clock geometry from the closure of evolving payload. We give exact phase-confluence and co-moving child-field identities and reproduce the recorded scope of the existing native benchmark results: 57,600 phase-factorization cases; 51,606 child-phase comparisons in the canonical String progression study; and 500,000-tick persistence runs in each of two nested-field alphabets. These are separate finite mathematical and software results. They are not evidence of a fully integrated adaptive learner. The original complete recursive holonomic training law and its matched training-performance record have not been recovered from the accessible material for this revision. No new artificial learning architecture or synthetic training experiment is introduced.
 
-## 1. Native arithmetic and exact closure
+## 1. The native object
 
-Let φ=(1+√5)/2 and ψ=1−φ. Write a golden field element as a+bφ, with rational a,b. Multiplication is
+Let φ=(1+√5)/2 and ψ=1−φ. The golden recursion φ²=φ+1 gives exact coefficient arithmetic
 
-$$(a,b)(c,d)=(ac+bd,ad+bc+bd).$$
+$$(a,b)+(c,d)=(a+c,b+d),\qquad (a,b)(c,d)=(ac+bd,ad+bc+bd).$$
 
-The conjugate embedding σ(a+bφ)=a+bψ=(a+b)−bφ is a field automorphism. Hence N(z)=zσ(z)=a²+ab−b² and N(zw)=N(z)N(w), directly by commutativity and multiplicativity of σ. For z≠0, z^-1=σ(z)/N(z); N(φ)=-1. These are exact identities, independent of floating-point approximations.
+The pair (a,b) represents a+bφ in Q(φ). Its field conjugate has pair (a+b,−b), and its norm is a²+ab−b². Both embeddings obey the golden recursion. These exact identities supply the value arithmetic; they do not by themselves determine the computation's geometry or adaptive rule.
 
-A golden pair has uniquely defined coefficients because φ is irrational. A zero coefficient residual is therefore an exact equality in the field. Define the coefficient loss for the golden linear fixture as
+The carrier G is the binary icosahedral group 2I, the 120 unit quaternions of the regular 600-cell. Its standard coordinate set consists of the eight signed coordinate units, the sixteen points (±1,±1,±1,±1)/2 and the 96 even permutations of (0,±1,±φ,±(φ−1))/2 with independent signs. Quaternion multiplication is Hamilton multiplication, with i²=j²=k²=ijk=−1. Quaternion conjugation is inversion on G; it is distinct from the golden field conjugation.
 
-$$L(W)=\sum_{i,r}\left(A_{ir}^{2}+B_{ir}^{2}\right),\qquad (A_{ir},B_{ir})=(Wx_r-y_r)_i.$$
+With generators a,b of orders five and six respectively, the canonical transport is
 
-This is a Euclidean loss in the two-coefficient chart, not the square of the first real embedding. In particular, L=0 if and only if all predicted golden values equal their targets. It is a defined optimization objective and not a native physical action principle.
+$$C(q)=aqb,\qquad C^p(q)=a^pqb^p.$$
 
-For one output row, multiply a weight pair (a,b) by an input pair (c,d). The coefficient block of the linear observation is
+Since the only nonidentity element of order two among the unit quaternions is −1, b³=−1. Thus C^15(q)=−q and C^30(q)=q. If C^p(q)=q, then q^-1 a^p q=b^-p; the order of this element divides both five and six, hence it is 1. Therefore p is divisible by 30. Each vertex has an orbit of exactly 30 states and the 120 vertices form four disjoint clock orbits for this choice of transport.
 
-$$B(c,d)=\begin{pmatrix}c&d\\d&c+d\end{pmatrix}.$$
+The carrier supplies the relations through which registered states interact. It is not simply an arithmetic unit attached to a conventional model. The native distinction is between a location, a payload carried on that location, and the relationship that is realized when the relevant states meet. A deterministic phase address can encode structural relations without repeatedly storing them, but cannot create new independent variable information without additional state.
 
-Stack the two input blocks for each observation into two rows and stack all observations into a matrix B. If y=Bw* and B has full column rank, L(w)=||B(w−w*)||² vanishes only at w=w*. Proof: zero loss gives B(w−w*)=0; full column rank gives trivial kernel. Consequently a verified zero-loss solution for this fixture is not merely an equivalent prediction on its calibration points; it is the unique coefficient matrix for the given linear model.
+The chronological premise is that activation originates at the center (tick one) and propagates through eligible causal relations. The center is not assumed to be a vertex of G. A global permutation used in a software or RTL control is not automatically the physical chronology of the IAM. All subsequent clock exponents and comparison counts are algebraic indices or reported software events, not unqualified elapsed physical ticks.
 
-## 2. Executed exact golden weight recovery
+## 2. String Mathematics on the carrier
 
-The historical fixture uses eight seeded pairs of input golden values and the target
+The existing Prime Framework compiler bridge defines the native comparison using the String relationship, exact golden value arithmetic, and the generated carrier permutation. This is not the same as applying C to a single scalar-valued quaternion. It is the push-forward of a field over the carrier positions.
 
-$$W_*=\begin{pmatrix}1+\phi&\phi\\-1+2\phi&1\end{pmatrix}.$$
+For a finite String W=(W_0,...,W_(N−1)), with 1≤N≤30, select a clock orbit (q_0,...,q_29) satisfying C(q_k)=q_(k+1 mod 30). Register W_j at q_(-j mod 30). Let E denote the push-forward of the scalar field along C, so (EW)(Cq)=W(q). A single forward carrier route brings W_(j+1) to the location holding W_j for each j from zero through N−2.
 
-Both output rows start at zero. The full-batch coefficient-gradient update uses η=1/40 and coefficient rounding to the nearest multiple of 2^-b, ties to even. For fixed grid D=2^b represent each weight coefficient as integer m/D. Let T=Dw*. The integer recurrence is
+Let M_j be the projector selecting the finite validity domain at lineage depth j. Its length is max(N−j,0). The original bridge implements the tuned comparison
 
-$$m_{k+1}=\operatorname{round}_{\mathrm{even}}\left(m_k-\frac{2B^\top B(m_k-T)}{40}\right).$$
+$$h_r^{(j)}=M_{j+1}(E-rI)M_j.$$
 
-This is exactly the historical Fraction implementation's update under the stated representation: the residual numerator is B(m−T), the exact gradient is 2B^T B(m−T)/D, and multiplying the update by D before rounding yields the displayed recurrence. Integer accumulation is associative, so reversing the row-reduction order leaves the recurrence and entire trajectory invariant; induction proves this at every update. Determinism depends on fixed inputs, update sequence, exact intermediate arithmetic and deterministic rounding. Floating-point calculations can also be reproducible with controlled ordering and implementation; the claim here is independence from the reduction order for this exact recurrence.
+The relationship r is a golden value in the existing String language; it is not a fitted gradient or optimizer state.
 
-The fresh independent BigInt reference derives the Gram matrix from the eight original inputs (Python Random(1) fixture):
+**Theorem 1 — finite comparative propagation.** For every valid child index k, the carrier-derived child is W_(k+1)−rW_k. The valid child has length N−1. Repetition produces the ordinary finite tuned String lineage.
 
-$$B^\top B=\begin{pmatrix}11&-1&1&-1\\-1&10&-1&0\\1&-1&10&4\\-1&0&4&14\end{pmatrix}.$$
+**Proof.** The reverse placement makes the unique predecessor of q_(-k) equal to q_(-(k+1)), hence the routed value at q_(-k) is W_(k+1). The local operation subtracts rW_k. The output projector admits precisely the locations for k=0,...,N−2. This excludes the physical cyclic closing edge even when the parent fills all 30 positions. Reapply the same proof to the shorter child. Disjoint clock orbits have disjoint support, so this operation on four Strings does not mix their payloads. ∎
 
-The leading principal minors are 11,109,1071,13079. Positivity gives positive definiteness by Sylvester's criterion, hence full rank. In particular the exact recovery theorem applies.
+The explicit child boundary is essential: when all 30 input positions are valid, intersection of the input and shifted validity bits alone would admit the wraparound. The existing bridge uses the known child length in addition to checking the two participating validities. A finite mask must not be replaced by a bare cyclic permutation.
 
-| Fractional grid bits | First zero loss (update index) | Exact target after 120 updates | Maximum reduced denominator |
-|---:|---:|---|---:|
-| 8 | Not observed | No | 256 |
-| 12 | Not observed | No | 4,096 |
-| 16 | 28 | Yes | 65,536 |
-| 20 | 35 | Yes | 1,048,576 |
-| 24 | 41 | Yes | 16,777,216 |
+For the untuned difference Δ=E−I on valid adjacent pairs, the degree-n polynomial String W_k=k^n reaches a constant nth child n!. This follows because one difference lowers degree by one and multiplies the leading coefficient by the old degree; induction gives n!. One further difference vanishes. A nontrivial polynomial Root and its identity child are distinct observations.
 
-All five forward/reversed reduction trajectories matched exactly in the new executable. Index zero is the initial state, so index 35 denotes 35 completed updates. The historical 60-update repeat at 20 bits also matched and ended with denominator one. The new reference confirms the historical reported indices and the maximum denominators. Larger precision did not monotonically reduce update count on this fixture. Bounding the denominator is not generally a bound on numerator growth or intermediate resource use; the new reference additionally records maximum grid numerator for each particular run. These are host exact-arithmetic experiments; the rounding step is explicitly a chosen approximation when a coefficient is not on the grid.
+For a tuned geometric String W_k=w_0 r^k, the first valid tuned child is identically zero, since W_(k+1)=rW_k. More generally for W_k=r^k P(k),
 
-This task does not require iterative training to identify the target: exact full-rank linear solving is a legitimate alternative. The purpose of the fixture is to qualify deterministic bounded-grid update and weight closure, not to establish superiority over a direct solve.
+$$(E-rI)W_k=r^{k+1}\Delta P(k).$$
 
-## 3. Balanced ledger and reversible transport
+Induction gives the corresponding higher children on their shrinking domains. This is why the tuned String can retain the geometric common ratio and simultaneously resolve the polynomial comparative lineage.
 
-For a linear ledger Ay=b, the residual is r=b−Ay. The relaxation y_(k+1)=y_k+ηr_k has exact residual recurrence r_(k+1)=(I−ηA)r_k. If the induced norm of I−ηA is at most γ<1, then ||r_k||≤γ^k||r_0|| by induction. A rounded update with error e_k instead satisfies r_(k+1)=(I−ηA)r_k−Ae_k, giving a geometric error-floor bound when ||e_k||≤ε. A finite tolerance halt is not an exact zero-residual certificate. The historical three-by-three golden relaxation fixture uses diagonal 8, bounded off-diagonal golden coefficients, η=1/16, grid 2^24 and tolerance 2^-18. Its coefficient-chart row-sum norm for I−ηA is at most 7/8: the diagonal contributes 1/2 and each of two off-diagonal blocks has absolute row sum at most 3/16. Thus the unrounded recurrence contracts in that norm; rounding introduces the explicit perturbation above. The original executable checks its tolerance, determinism, error and residual monotonicity; it is not a native hardware implementation.
+## 3. Closure belongs to the relationship
 
-For the signed carrier let G=2I be the 120 unit quaternions with Hamilton multiplication. The regular 600-cell coordinates are eight signed units, sixteen half-units and 96 even coordinate permutations of (0,±1,±φ,±(φ−1))/2. Take a,b∈G of orders five and six. C(q)=aqb gives C^p(q)=a^pqb^p; C^15(q)=−q, C^30(q)=q. Left and right unit multiplication preserve Euclidean norm by the quaternion norm identity, and thus preserve inner products by polarization. An orthogonal transport R has adjoint R^*=R^-1. A fixed unit-quaternion layer y=w x reconstructs x=w^-1 y. For a variable-weight perturbation δw, δx,
+The original String carrier bridge specifies multiple comparison families. An identity observation has meaning only relative to the selected family and its domain.
 
-$$\delta y=(\delta w)x+w(\delta x).$$
-
-For the Euclidean quaternion inner product, the corresponding pullbacks of an output cotangent e are e x^-1 times ||x||² when x≠0, equivalently e conjugate(x) for all x, and conjugate(w)e for x. This follows from the real-part identity 〈u,v〉=Re(u conjugate(v)) and cyclic invariance of real parts. Quaternion conjugation/inversion is distinct from golden field conjugation σ. They must not be identified without a separate representation theorem. Inverse replay avoids a full layer-activation tape for reversible layers with unchanged parameters; temporary working state, weights, residuals and inverse operations still cost resources. It is not a proof of zero memory or free arithmetic.
-
-For a differentiable residual r(θ) in R^m, a stationary balance for half mean squared loss L=||r||²/(2m) is J^T r/m=0. This follows by differentiation. Nonzero residual can satisfy balance; stationary does not imply global optimum, minimum, generalization or unique parameters. Gauss–Newton uses the damped system
-
-$$(J^\top J/m+\lambda I)\delta=J^\top r/m,\quad \lambda>0.$$
-
-The same system can be applied without constructing a dense matrix by composing J and J^T with a vector. This is standard numerical mathematics. The relevance to IAM is the research question of implementing transport, exact comparative residuals and solves in co-resident native arithmetic; the numerical experiments below do not themselves implement that physical mechanism.
-
-## 4. Historical matched numerical controls — outer steps
-
-Recorded in the 13 December 2026 training-closure milestone at 0128ab4d742f9be084442d171988572ecd9600cf, with benchmark source revision ad430f464b8f1ae589afc4c922acf1ccac6ab9d7. These use host NumPy floating-point optimization, not holonomic carrier training.
-
-A 19-parameter two-layer tanh fixture uses 40 generated points, a realizable target, common initialization, and target half mean squared loss below 10^-10. The first-order method is full-batch gradient descent (called SGD in the source); the fixed learning-rate sweep is 3,1,0.3,0.1. The best final loss at the unsuccessful 500,000-step cap was from rate 0.3; an overflow warning occurred during the sweep.
-
-| Method | Outer steps/checks reported | Loss |
-|---|---:|---:|
-| First-order full batch | 500,000 cap; target missed | 4.08e-8 |
-| Dense damped Gauss–Newton | 269 | 9.9988e-11 |
-| Matrix-free Gauss–Newton | 283 | 9.88e-11 |
-
-The dense implementation forms a finite-difference Jacobian and solves the unnormalized normal equations, while the matrix-free implementation uses analytic products and normalizes by N. With the same numerical damping values their effective damping differs; they are separate variants at the same target, not identical trajectories. The ratio 500,000/269≈1,858.74 is a comparison to the exhausted first-order budget, not an observed ratio of two successful completion times or physical speed. The source's step/check conventions and cost per step differ. No optimized Adam, L-BFGS or modern training-stack comparison was run in this fixture.
-
-A separate reversible Givens-rotation model uses continuous float angles, synthetic targets and noisy data. At noise 0.01 a loss threshold of 10^-8 did not halt within 400 iterations; gradient-norm tolerance 10^-9 halted at check nine. Both recorded final loss 4.046e-5; the balance-stop gradient norm was 1.628e-11. The intentionally sign-flipped adjoint failed validation. The implementation recomputes layer states using inverse rotations but retains temporary within-layer states; its zero stored-activation counter is not an audit of total memory.
-
-The noise 0.02 matched-seed comparison (seed zero in each method) from the milestone is:
-
-| Parameters | First-order checks | Gauss–Newton checks | Ratio |
-|---:|---:|---:|---:|
-| 8 | 623 | 7 | 89.0 |
-| 16 | 284 | 10 | 28.4 |
-| 24 | 26,445 | 8 | 3,305.6 |
-| 48 | 1,191 | 10 | 119.1 |
-| 64 | 10,069 | 12 | 839.1 |
-| 100 | 31,376 | 11 | 2,852.4 |
-
-These are stopping-check counts on specified seeded problems with a common balance target, not wall-clock speedups. The large variation is important. The first-order method uses one fixed learning rate in this comparison. The data were used to fit the model, not to assess held-out prediction. The noise is supplied in the synthetic teacher, not an analysis of native stochasticity.
-
-## 5. Historical solve scaling and exact residuals
-
-For symmetric positive-definite A on a real n-dimensional space, exact conjugate gradients terminates with zero residual in at most n nonzero iterations. Brief proof: the recurrence maintains pairwise A-conjugate nonzero search directions and residual orthogonality to the span of directions used. These follow by induction from the step α_k=(r_k^T r_k)/(p_k^T A p_k) and recurrence p_(k+1)=r_(k+1)+(r_(k+1)^T r_(k+1)/(r_k^T r_k))p_k. In detail, the current step sets r_(k+1)^T p_k=0 because r_k^T p_k=r_k^T r_k; prior orthogonality is preserved by A-conjugacy. For the next direction, A p_j=(r_j−r_(j+1))/α_j gives conjugacy with j<k since all earlier residuals lie in the previous direction span; for j=k it gives p_k^T A r_(k+1)=−||r_(k+1)||²/α_k, canceled by the recurrence coefficient. Nonzero A-conjugate directions are linearly independent by positive definiteness. After n directions the residual is orthogonal to the whole space and is zero. An exact rational or golden-field implementation of an SPD system obeys the same algebra in its chosen real embedding, provided exact division and sufficient representation are available. Finite-precision rounding can destroy the conjugacy invariants. This is the classical finite-termination property, not a newly asserted IAM theorem.
-
-The 13 December record contains empirical host CG-iterations-per-solve curves:
-
-| Model | Parameter counts | Mean inner iterations per solve | Log-log slope | R² |
-|---|---|---|---:|---:|
-| Shallow MLP | 13,25,49,97,193,385 | 14.3,18.7,24.4,31.7,33.9,43.9 | 0.322 | 0.978 |
-| Three-hidden-layer MLP | 53,169,349,593 | 19.9,38.4,68.3,100.6 | 0.674 | 0.993 |
-
-The slopes are finite-range regressions of log(mean inner iterations) on log(parameter count), not asymptotic complexity exponents. They are based on rounded recorded values. The first harness requests five seeds; the second requests three. Each row's work, dimensions, conditioning, stopping behavior and sample size can vary. No extrapolated LLM training time or new attention scaling result is claimed. The preserved attention source contains exploratory historical claims that are not adopted as measured results here.
-
-A separate exact rational CG fixture constructs normal equations in float64 at initialization and then rationalizes entries on a 10^-14 grid. The recorded completed cases for each damping 10^-3,10^-6,10^-9 are:
-
-| Model | Parameter dimension | Exact iterations | Residual of rationalized system |
-|---|---:|---:|---|
-| MLP | 13 | 13 | 0 |
-| MLP | 25 | 25 | 0 |
-| Attention | 28 | 28 | 0 |
-
-These are solves of particular rationalized systems, not complete attention training. Rationalization changes the original float system; exact zero refers to the rational system, not necessarily the pre-rounding equations. The classical bound requires positive definiteness; rounding must not be assumed to preserve it for arbitrary matrices. Exact arithmetic may require growing numerators and denominators. The recorded source measures some numerator lengths but is not a bounded-width native CG implementation. No inference of a universal sublinear exact-solve law follows.
-
-## 6. Native holonomic prediction evidence — separate from the numerical controls
-
-Native operator learning acts on relationships, not memorized output classes. For contextual operands x_i,x_j∈G and an unknown intervening signed weight w∈G, the operator F(x)=x_i w x_j implies
-
-$$w=x_i^{-1}F(x)x_j^{-1}.$$
-
-For a fixed ordered pair this residual is unique by cancellation. If it disagrees across noiseless observations, that candidate is inconsistent. Six possible ordered distinct position pairs in a three-letter context give at most six residual candidates after the first observation, rather than a search across all 720 labeled pair/factor hypotheses. The intersection-of-constraints rule is exact by induction; the correct candidate remains if the target belongs to the supplied family and labels are consistent. Uniqueness may fail for degenerate data. This is the native ordered-operation principle used in AI-009A.
-
-The existing quotient connection uses the fifteen pure axes [u] of G, with root stabilizer H≈Q8. A section s(x) maps the root axis to x, and an edge g:x→y has signed residual c(g,x)=s(y)^-1 g s(x). Along a chronological path, successive section factors cancel, giving the signed root return as the ordered product of residuals. Opposite orders of noncommuting orthogonal pure returns differ by sign, despite identical projected endpoints. On this return alphabet a context-selected operator h acts on a live operand z by y=hz; feedback recovers h=yz^-1 exactly. AI-009B uses a recursive selector whose selector and payloads have the same adaptive recursive type. The one-context correction proof follows by descending either the selector (to switch to an already-correct alternative) or the current payload, strictly decreasing depth; at the leaf replace the factor with its residual. Thus at most one leaf changes, but other contexts may be affected. This is not a universal convergence proof.
-
-The executed public evidence from the current series is preserved as follows:
-
-| Benchmark | Native/structured result | Comparator or boundary |
+| Relationship applied to adjacent a,b | Identity | Equality certified |
 |---|---|---|
-| Same-stream ordered residual, AI-009A | 172/180; 170/170 after unique identification | Original vertex selector 0/180; different representational capacity |
-| Hidden pair/factor family, AI-009A | 720/720 identified, 23,040/23,040 frozen predictions, 23,040 sign checks | Supplied noiseless family, shared context pool; 2–4 calibration observations in tested pool |
-| Signed return operator weights, AI-009B, seen contexts/new operands | 1,428/3,060 | Vertex-output control 206/3,060 |
-| Signed return operator weights, AI-009B, withheld contexts/new operands | 320/1,020 | Vertex-output control 88/1,020 |
-| Recursive local correction, AI-009B | 6,120/6,120 immediate correction checks; at most one logical leaf write | Not a retention or generalization measure |
-| Historical moving FIFO online learner, AI-003 | 847/1,000 | Categorical control 883/1,000 |
-| Historical complementary banks, AI-006 | 551/1,536 | Single equal-payload radius-1023 control 598/1,536 |
+| b−a | 0 | b=a |
+| a+b | 0 | b=−a |
+| b/a, a≠0 | 1 | b=a |
+| ab | 1 | b=a^-1 |
+| b−ra | 0 | b=ra |
 
-The vertex-output controls do not use the live operand as the operator model does and are not optimized equal-information competitors. AI-009A identifies an explicitly supplied algebraic hypothesis family; an equivalent ordinary symbolic solver can express the same logic. AI-009B does not fully learn contextual selection, and neither depth nor accuracy improves monotonically. These facts are essential to the interpretation. Exact consistency and local correction are meaningful native results, distinct from predictive accuracy. No claim of benchmark superiority over all conventional learning systems is supported.
+Each row follows directly by cancellation or inversion. Multiplicative identity is not additive zero; an inactive location is not a valid identity observation. Ratio is partial when its denominator vanishes, and product reconstruction from an anchor is partial at a zero anchor. The original bridge refuses these inadmissible inversions.
 
-## 7. Resource and performance accounting
+A finite row containing only one term cannot establish a common adjacent relation; all finite lineages can exhaust to a singleton whether or not their underlying continuation terminates. The reference therefore requires at least two valid entries to certify a constant or identity row. A valid finite equality is not automatically a global eigenvector condition on the closed 30-cycle, nor proof of an infinite continuation.
 
-A meaningful common-target comparison must charge actual work per prediction, feedback, phase transport, arithmetic, candidate evaluation, memory and stopping check, plus allocation, error correction and synchronization. The original series establishes logical resource bounds (for example, bounded FIFO credits, generation-safe reuse and recursive leaf counts) under stated interface premises. These are not automatically physical memory savings. For a full ternary depth-d selector, 3^d leaves are retained and a direct evaluation visits 2^d leaves. The inverse-residual operator adds a native product; feedback can require evaluation of alternative branches. A one-leaf write count excludes transport and all read work.
+**Theorem 2 — relational reconstruction.** A valid finite parent is uniquely determined by its first anchor and its entire ordered child row for difference, sum, ratio, product (nonzero required anchors), or tuned comparison (known r). For child values d_k, reconstruct successive parents using respectively b=a+d_k, b=d_k−a, b=d_k a, b=d_k/a, or b=d_k+ra. Induction gives uniqueness and exact recovery on the stated domains. ∎
 
-Three separately qualified evidence layers must not be merged:
+This is a native information relationship: the child is comparative information and the anchor fixes its parent lineage. It does not mean that all parent information has disappeared or that arbitrary data can be compressed losslessly into the Root alone.
 
-- Host floating-point or exact-rational training/solve controls: the counts above, no native physical AI timing.
-- Exact geometric host simulations and scoped M2 software resident tests: state and lifecycle correctness within their interfaces, not a complete physical training implementation.
-- Existing KV260 arithmetic/permutation/CPU silicon qualification and the 3.524 W INA260 sieve measurement: actual reported hardware evidence for those workloads, **not** AI training power, time or throughput.
+The historical regression checks the cubic Root and Terminator, a geometric ratio Root and multiplicative identity, alternating sum and reciprocating product lineages, all four independent clock loops, reconstruction, mixed lengths, full-loop boundary rejection, and wrong-tuning rejection. The φ-power String closes exactly on all 29 valid relations with tuning φ; tuning 1 fails the nontrivial control. These are existing Prime Framework source tests, not an invented AI training benchmark.
 
-AI-010 does not establish joules-to-train, language-model capability, a completed end-to-end physical AI implementation, or a general advantage over optimized modern training baselines. These are outstanding qualifications, not reasons to delay release of the available documented mathematics. The original detailed historical nested-weight implementation remains unlocated; AI-008 and AI-009B are explicitly new mathematical references rather than a reconstruction claimed to be original.
+## 4. The transport/closure distinction
 
-## 8. Reproduction and source provenance
+**Theorem 3 — reversible motion cannot alone manufacture balance.** Extend C(q)=aqb to the real or golden quaternion space. It is invertible with inverse C^-1(q)=a^-1qb^-1. Therefore
 
-The following nine historical benchmark files are copied unchanged from source revision ad430f464b8f1ae589afc4c922acf1ccac6ab9d7 in KromeMint/icosian-lattice-computer/compiler. Their original comments and self-reported conclusions are preserved, but stronger statements in those comments do not supersede the scoped claims of this preprint.
+$$C^p(q)=0\quad\Longleftrightarrow\quad q=0$$
 
-| File in verification/training | Original Git blob |
-|---|---|
-| [llm_golden_bounded_test.py](verification/training/llm_golden_bounded_test.py) | 852448b7cdbcf726e46fcd5fa19a3d80635258ec |
-| [llm_golden_layer_test.py](verification/training/llm_golden_layer_test.py) | d18dd206494d40a8db1c6ad77ec135adc0ddaa93 |
-| [llm_golden_relaxation_test.py](verification/training/llm_golden_relaxation_test.py) | 30eea19457ca190d541256f055548fffdaa1a024 |
-| [relaxation_vs_sgd_steps.py](verification/training/relaxation_vs_sgd_steps.py) | f5e601a16b7586e19e2dc482b332176d3b587a06 |
-| [relaxation_matrixfree.py](verification/training/relaxation_matrixfree.py) | d31ceddc56158b98d3d64fd8e9c754ea4b372340 |
-| [reversible_nonrealizable_halt.py](verification/training/reversible_nonrealizable_halt.py) | 80ea57769aa76afac81540f68dc64f1d473110e1 |
-| [deep_mlp_2nd_order.py](verification/training/deep_mlp_2nd_order.py) | 0963052c94bd20fe506e8e31eb767adc23c71feb |
-| [exact_vs_float_gn_solve.py](verification/training/exact_vs_float_gn_solve.py) | 12085abc864b7faa1588f439e5f942ac7130fd41 |
-| [transformer_block_exponent.py](verification/training/transformer_block_exponent.py) | 0bf955d8bfdd3569bbcb8c5510c69d610cbe8682 |
+for every integral p.
 
-The independently executed fixed-grid reference is [verify_010_golden_grid.js](verification/training/verify_010_golden_grid.js), with [recorded results](verification/training/verify_010_golden_grid_results.json). It uses integer arithmetic and no external packages. Historical NumPy experiments were not rerun for publication; the results in Sections 4–5 are transcribed from the 13 December checkpoint, and the golden grid result in Section 2 was freshly replicated.
+**Proof.** Apply the inverse to either side. Zero maps to zero under a linear quaternion multiplication map. ∎
 
-From the public AI directory:
+This is the necessary negative result already recorded in the original additive-ledger carrier bridge. A transported zero is a persistent certificate, not a new solved state. A nonzero carried ledger cannot be transformed to zero by merely transporting it. The finite String relationship in Section 2 is an explicit interaction of adjacent states and is a different operation from bare transport. Any actual learning claim must similarly specify the native adaptive interaction, its eligible causal conditions, and the readout that certifies its closure. Substituting a conventional solve or externally prescribed gradient update does not satisfy that requirement.
+
+The mathematical fact that C^30=I also does not imply that a changing resident payload returns after 30 steps. The pre-existing canonical-clock String progression record provides the exact distinction.
+
+Let c_j=Δ^jP(0), 0≤j≤d, denote the child coefficients of a polynomial String. Let N shift child index, N(c)_j=c_(j+1), with c_(d+1)=0. The same C acts linearly on every child, so CN=NC. Define the existing joint progression operator T=C(I+N).
+
+**Theorem 4 — clocked String progression.** For every integer k,
+
+$$T^k c_j=C^{k\bmod30}\sum_{r=0}^{d-j}\binom{k}{r}c_{j+r}.$$
+
+**Proof.** Since N^(d+1)=0, the binomial expansion of (I+N)^k truncates. For negative k, the finite alternating series gives the inverse of I+N and the generalized binomial coefficients give its integral powers. Commutation with C factors the joint power. The clock has period 30. ∎
+
+At k=15 the geometric factor is negative identity while the String coefficients undergo Pascal translation; at k=30 the geometric factor is identity while the String coefficients generally continue to change. This is an exact native mechanism for progressive state transformation and inverse reconstruction. It is not a proof that a particular adaptive network weight has converged.
+
+## 5. Causal cuts and independent clock factors
+
+Let L(q)=aq and R(q)=qb. Associativity implies LR=RL; the same claim does not apply to arbitrary left actions or arbitrary right actions.
+
+**Theorem 5 — phase-factor confluence.** From a known seed q, any interleaving containing i left and j right events ends at a^i q b^j. The 30 states indexed by (i mod 5,j mod 6) are distinct.
+
+**Proof.** Move commuting left and right actions past each other to collect their powers. For equality of two resulting states, cancel to obtain q^-1 a^(i−i')q=b^(j'−j). Coprime orders force identity, so the two residues agree. ∎
+
+Thus a completed cut with fixed event counts is independent of the interleaving for these commuting actions. A fixed total event count alone does not specify the state; the distribution between the two actions matters. Noncommuting same-side actions yield different opposite-order products, and therefore require the actual native ordering relation or further qualification.
+
+The existing 15 December asynchronous-phase study records 24 order-five generators, 20 order-six generators and 120 seeds, for 57,600 cases. It verifies the distinct phase grid and signed/full returns, and distinguishes the 480 noncommuting ordered order-five pairs from the 96 commuting ones. This is an exact local factorization study following center-origin activation, not a derivation of the complete center-to-carrier event graph.
+
+The signed quotient-path connection in the earlier IAM research gives another necessary observation. If s(x) carries a root to the quotient state x and g sends x to y, define c(g,x)=s(y)^-1 g s(x). These residuals telescope in chronological order; a root-return word retains the ordered product of residuals. On the unoriented pure-axis quotient the stabilizer is Q8, whose noncommuting pure returns u,v satisfy uv=−vu. Opposite chronological orders may therefore return to the same projected position with opposite signs. Endpoint equality alone is not closure of the complete signed history.
+
+## 6. Co-resident state and nested relational registration
+
+The existing 12 December memory-process separation distinguishes three contracts.
+
+A fixed registered field R(q) remains attached to q under a write-free tick. A moving probe at C^p(q) reads the field at that location. A transit field instead satisfies M'(Cq)=M(q), so a moving probe retains its transported payload. An inter-holonomy transfer G_s between source and destination representations preserves the payload only under the appropriate inverse and decoder, with intertwining relation A_dest G_s=G_s A_source. Signed path history can be a separate observation where a projected endpoint is insufficient. These are distinct state contracts; their names alone do not imply mutually independent physical capacity.
+
+The existing nested vertex-lane construction defines S={u∈G:Re(u)=φ/2}, the twelve nearest relative directions. Each directed nearest edge is uniquely (q,qu), since u=q^-1(qu). An edge field x therefore admits twelve child fields f_u(q)=x(q,qu) indexed by the actual relative direction.
+
+**Theorem 6 — child registration covariance.** Under C(q)=aqb, the directed pair (q,qu) becomes (C(q),C(q)R_b(u)), where R_b(u)=b^-1ub. This preserves the edge domain and gives a bijection of all 1,440 directed edge registrations.
+
+**Proof.** C(qu)=aqub=(aqb)(b^-1ub). Conjugation by b preserves the real part of u and permutes G, hence permutes S. C is a bijection of G. Their joint action is a bijection. ∎
+
+Each relative-direction child can carry a 120-vertex field in the parent edge space. This is a native nested registration mechanism, not the arbitrary ternary tree of the earlier publication-stage selector experiment. It provides a source-grounded mathematical basis for assigning recursive relational information, without identifying such storage with the complete adaptive weight-within-weight law. Twelve child fields in one 1,440-symbol parent use the existing 1,440 independent symbols; geometry does not turn them into additional independent symbols without additional variable state.
+
+The historical study checks covariance for all 480 admissible order-five/order-six clock pairs on all 1,440 locations. One representative clock was then exercised for 500,000 ticks in each of binary and ternary packed fields, simultaneously populating twelve children and distinguishing two selected same-endpoint paths by their first relative directions. That distinction is an observed instance of ancestry-sensitive selection, not a universal full-history code.
+
+## 7. Native benchmark record
+
+The following are the previously executed native mathematical/software cases, with their original scope. They are not measurements of an optimizer or counts converted into AI training speed.
+
+| Existing source experiment | Recorded result | Qualified object |
+|---|---:|---|
+| String carrier bridge | Exact φ closure on 29 adjacent relations; wrong tuning rejected; four loops and finite boundaries tested | Finite carrier-derived relationships |
+| Canonical clock String progression (10 Dec) | 90 trajectories, 51,606 child-phase comparisons | Exact joint clock/payload evolution |
+| Same progression | 1,080 inverse; 1,080 composition; 81,216 lane-range checks | Reversibility and finite coefficient bounds |
+| Asynchronous phase confluence (15 Dec) | 57,600 generator-pair/seed cases | Commuting left/right completed cuts |
+| Nested vertex lanes (13 Dec) | 480 clock pairs × 1,440 locations; 500,000 ticks per alphabet | Native edge/child covariance and software persistence |
+| Nested vertex lanes, each alphabet | 73,440 checks; 2,004 random writes; 501 alias-isolation checks | Retained child registration in the packed parent |
+| Registered and transit fields (12 Dec) | 500,000 ticks; 60,360 checks per read contract | Distinct fixed and transported information |
+| Registered/transit wrong-read control | 18,746 mismatches | Incorrect read convention detected |
+
+The canonical String progression record also compares 1,080 single dense reference matrix ticks with 36 exact full-clock jumps at degrees 2, 8 and 24, using 128-bit-magnitude initial coefficients. All final children matched the direct 1,080-step jump. Recorded three-repeat median host times in milliseconds were 42.246 versus 1.697, 139.330 versus 7.399, and 377.686 versus 46.545 respectively. These are endpoint-only comparisons of two specified Python implementations (24.891×, 18.831×, 8.114×). They exclude matrix initialization and do not establish a free native jump, a physical speed ratio, an optimized baseline, or a task needing every intermediate output.
+
+The nested-field binary model uses 1,440 packed bits; the ternary implementation uses 2,880 bits with two bits per trit. Both explicitly retain all parent payload symbols. Fixed chart tables, phase, and temporary host operations are separate costs. No multiplication of these independent benchmark results is justified to obtain AI capacity or throughput.
+
+The preceding AI-001–007 papers preserve mathematical components, host streaming learning experiments and resident toy-model tests with their stated assumptions. AI-008, AI-009, AI-009A and AI-009B also contain explicitly publication-stage reference constructions; none recovers or substitutes for the original complete recursive holonomic adaptive law. In particular, the original selector's 0/180 result is not a failure of the IAM native learner. The ordered residual controls and their subsequent recursive variant remain evidence only for those supplied finite hypothesis families and their tested contexts. A preprint must not silently promote a newly chosen topology or teacher to part of the original architecture.
+
+## 8. Benchmark standard and remaining scope
+
+A native training benchmark must begin from the actual resident geometric weight state, native comparative/holonomy interaction and permitted causal schedule, rather than choosing a conventional training algorithm and mapping it onto golden arithmetic. It must specify the complete evolving state, including the distinction between registration, transit, signed return and recursive lineage; the actual adaptation operation and the relation it certifies; and the native observation or closure condition. Quantitative measures should follow those mechanisms: valid causal contacts, actual comparative operations, signed closure, independently retained states, correct decoded outputs, and the resources required to produce them. A matched external reference can evaluate the same result without redefining the native operation. Physical performance requires actual implementation timing, power and data movement.
+
+The original full native adaptive transition law, including recursively nested geometric weights, and the matching complete native training benchmark have not been located and verified in the accessible original research during this revision. It would be incorrect to invent a replacement rule merely to fill that publication gap. This preprint therefore establishes native mathematical foundations and existing component evidence, not end-to-end AI training performance, a language-model result, or universal convergence. This limitation is explicit rather than concealed by conventional optimization statistics.
+
+## 9. Original sources and reproduction
+
+The original Prime Framework String carrier bridge, additive-ledger negative control, implementation, regression, golden-language dependencies and generated carrier oracle are preserved byte-for-byte in [verification/native](verification/native/). They originate at KromeMint/prime-framework revision a65aea5c22b612206a6420219cc8fea464816a69:
+
+- [String carrier bridge](verification/native/Compiler/STRING_CARRIER_BRIDGE.md) (blob f2d9563a5d998006fcab21a07ee2236d5dd357e9).
+- [Additive-ledger transport control](verification/native/Compiler/CARRIER_BRIDGE.md) (blob cbeb8120be94a9900dda00cf4ce86fcedbf17029).
+- [Original bridge implementation](verification/native/Compiler/string_carrier_bridge.py), [regression](verification/native/Compiler/test_string_carrier_bridge.py), and [carrier oracle](verification/native/Architecture/Emulation/generated/carrier_oracle.json).
+
+The native mathematical records originate at KromeMint/Math revision 2af3439fe3b3286d40eb21a3892a6e28d2d036d6:
+
+- [Canonical-clock String progression](verification/native/records/IAM_CANONICAL_CLOCK_STRINGS_2026-12-10.md), [original verifier](verification/native/records/IAM_canonical_clock_strings.py), [recorded output](verification/native/records/IAM_canonical_clock_strings_results.txt).
+- [Center-origin correction](verification/native/records/2026-12-15_RND-09A_causal_origin_correction.md) and [asynchronous phase confluence](verification/native/records/2026-12-15_RND-10_asynchronous_phase_confluence.md).
+- [Nested vertex lane persistence](verification/native/records/IAM_NESTED_VERTEX_LANE_PERSISTENCE.md) and [memory-process separation](verification/native/records/IAM_MEMORY_PROCESS_SEPARATION.md).
+
+The historical bridge regression and canonical progression can be invoked from the public AI directory with Python 3 and pytest:
 
 ```sh
-node verification/training/verify_010_golden_grid.js
-cd verification/training
-export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-python3 llm_golden_bounded_test.py
-python3 llm_golden_relaxation_test.py
-# Historical host controls; larger sweeps can be expensive:
-python3 relaxation_vs_sgd_steps.py
-python3 relaxation_matrixfree.py
-python3 reversible_nonrealizable_halt.py
-python3 deep_mlp_2nd_order.py
-python3 exact_vs_float_gn_solve.py
-python3 transformer_block_exponent.py
+python3 -m pytest verification/native/Compiler/test_string_carrier_bridge.py -q
+python3 verification/native/records/IAM_canonical_clock_strings.py
 ```
 
-The historical environment was Python 3.12.16 and NumPy 2.3.5. The exact-vs-float script imports the sibling transformer module; Python's script-directory search permits this colocated layout even though the legacy source prepends a development compiler path. Full sweeps may reach additional rows or stop at runtime budgets; the milestone is the scope of the reported completed rows. The historical same-seed balance and five-grid sweeps can be reconstructed from the functions in the copied scripts. Historical record: [13 December training closure and solve scaling](https://github.com/KromeMint/icosian-lattice-computer/blob/0128ab4d742f9be084442d171988572ecd9600cf/MILESTONES/2026-12-13-AI-training-weight-closure-and-solve-scaling.md). This private development link may not be accessible to public reviewers. The unchanged [public copy of the dated milestone](verification/training/2026-12-13_original_training_milestone.md) (original blob 8df44b18404890a23831b0260fb61aeb514b7919) is included for audit; its relative development-tree links are historical, while the runnable public source links are listed above. Public native experiments: [AI-009A](009A_Ordered_Transport_Residual_Reaudit.md) and [AI-009B](009B_Recursive_Operator_Weights_and_Signed_Holonomy.md), including their standalone sources.
+The original source dependencies are included. These historical runs were not newly rerun in preparing version 2.0; the result counts are explicitly sourced to their original records. Some archived notes describe additional executables and logs from prior sessions that are not included, so those particular recorded experiments are not claimed to be fully independently reproducible from this directory alone.
 
-## 9. Conclusion — initial publication series
+**Historical comparison material.** The earlier benchmark exposition remains in Git history at [version 1.0](https://github.com/KromeMint/Published-For-Public-Review/blob/bd417ffb02cde74d3842db32c804d860b1aa0ba3/AI/010_Exact_Weight_Closure_and_Matched_AI_Benchmarks.md). Its unchanged original numerical training sources, dated milestone and independently executed fixed-grid reference are retained in [verification/training](verification/training/). Those exact arithmetic and conventional numerical comparison fixtures are not native adaptive training evidence; their counts are not headline IAM AI performance measurements. Their preservation is for provenance, not their adoption as the native method.
 
-The ten numbered preprints and two corrective supplements document the native carrier, continuous context, exact causal learning, local geometric interactions, bounded weight closure, resident model lifecycle, recursive adaptive weights, integrated logical interfaces and benchmark evidence. Exact golden weight closure, signed operator residual inference and holonomic relationships are not interchangeable with generic neural predictive readouts; the adverse selector experiment and its corrective audits are retained in their original order. The present benchmark record does not qualify an optimized matched full-system AI comparison or a complete physical implementation. Those remain explicitly open rather than silently treated as accomplishments. No original development files have been altered.
+## 10. Conclusion
+
+Native computation in the existing IAM research is expressed through actual carrier relationships, exact comparative String evolution, signed path information, and the applicable resident-state read contract. The finite operator identity, relational reconstruction, phase confluence, clock/payload distinction and nested registration covariance are proved here and supported by the existing source record. They provide foundations for native learning without substituting a gradient optimizer, an externally imposed universal zero, or a newly invented recursive selector for the original learning mechanism.
+
+This revision completes a source-grounded presentation of these established components. It does not assert completion of the missing full native training specification or matched performance qualification. The original development repositories and original historical verification sources are unchanged.
 
 All rights reserved. Public review does not grant a license for reuse, training, or redistribution.
