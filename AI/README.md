@@ -17,7 +17,7 @@ The AI research series documents the native geometric carrier, continuously evol
 | IAM-AI-006 | [Bounded orientation, golden weight closure and complementary adaptive banks](006_Bounded_Orientation_and_Weight_Closure.md) | Dual-embedding coefficient bounds, finite orientation orbits, additive bank collapse and matched-capacity controls; 79,872 recorded decisions |
 | IAM-AI-007 | [Resident model inheritance, adaptation and bounded child-model lifecycle](007_Resident_AI_and_Child_Model_Lifecycle.md) | Inheritance, isolation, generation safety, resident control and pool recovery; four historical acceptance logs and newly executed standalone reference |
 | IAM-AI-008 | [Native recursive carrier relationships and nested weight-state representation (v2.1)](008_Recursive_Nested_Adaptive_Weights.md) | Original 5×3×2 direction chart, independent parent residuals, group-valued H3 representation and diamond-local comparative writes; adaptive law not recovered |
-| IAM-AI-009 | [Native co-resident pentlet computation and causal relational interfaces (v2.3)](009_Integrated_Continuous_AI_Architecture.md) | Original typed state, reciprocal frames, observation recovery, recursive relationships, separate software/silicon evidence; not a completed adaptive implementation |
+| IAM-AI-009 | [Native co-resident pentlet computation and causal relational interfaces (v2.4)](009_Integrated_Continuous_AI_Architecture.md) | Original typed state, reciprocal frames, observation recovery, recursive relationships, separate software/silicon evidence; not a completed adaptive implementation |
 | IAM-AI-010 | [Native relational closure and the evidence for co-resident learning (v2.0)](010_Exact_Weight_Closure_and_Matched_AI_Benchmarks.md) | Original String carrier bridge, relationship-specific identities, clock/payload distinction, phase confluence and nested registration covariance; historical native benchmarks, not conventional training counts |
 
 ## Archived editorial experiments (not original IAM preprints)
@@ -42,6 +42,8 @@ AI-001–002 are scoped transport/context reference models. AI-003–006 report 
 Six additional original dated recursive research records are copied unchanged in [verification/native/recursive](verification/native/recursive/). The relevant preprints distinguish derived parent aggregates from independent residuals, group-valued memory from arbitrary noncommuting products, and geometric comparatives from an actual chronological adaptive update. No new learner is introduced. Historical source and log links can require access to the original private development repository.
 
 The original 25-dimensional walk kernel is independently qualified in AI-009 (v2.3): exact projector identity, rank 95 of the walk, rank 25 of its kernel, antipodal parity, and covariance across all 30 representative clock phases. Walk-null retention and reciprocal transport alone do not specify adaptation; a kernel-changing eligible contact remains necessary. [Original source and exact verifier](verification/native/kernel/verify_kernel.js).
+
+AI-009 v2.4 additionally restores the original M1 mapped-component and forward-only order-four contact certificates, signed route-label return distinctions and literal B/C gate obstruction. Six original dated reports are archived in [contact chronology](verification/native/contact_chronology/). These historical contact records are not an adaptive learning benchmark, and the M1 contact representation is not identified with the 25-dimensional walk kernel without an explicit bridge.
 
 ## Reproduction
 
