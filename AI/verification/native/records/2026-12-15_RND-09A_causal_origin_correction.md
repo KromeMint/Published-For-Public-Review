@@ -1,0 +1,12 @@
+# RND-09A — Causal origin correction
+2026-12-15. Aaron's correction: "it starts with tick 1 at the center... it doesn't all tick at once".
+
+RND-08 and RND-09 used synchronous recurrences as independent algebraic control models. Their mathematical results do not establish the native IAM arrow of time or its entropy trajectory. Do not treat their global index as a physical simultaneous update.
+
+Native constraint supplied by Aaron: tick 1 at the center, subsequent activation through causal propagation, not universal simultaneous advancement. Do not assume a particular shell census, travel time, edge schedule, or identify the center with one of the 120 vertices. Actual causal dependencies, phase order, and local propagation laws must be established from the architecture.
+
+Model the center event c with tick(c)=1. For each causal dependency u≺v, v cannot occur until u has occurred. If integer ranks are assigned by unit-depth precedence, r(c)=1 and r(v)=1+max_{u immediate predecessor of v}r(u), for reachable events with nonempty predecessor sets. This is a candidate ordering convention, not a derived IAM clock formula. Events with equal rank need not physically occur simultaneously. A causal cut is a downward-closed set of events. Compare distributions at causal cuts rather than advancing every carrier per tick. Track activated and not-yet-activated degrees of freedom separately; not-yet-expressed does not mean statistically random.
+
+If event updates are deterministic, the full configuration including pending causal information determines the next event under a deterministic scheduler. If event order is underdetermined and changes outcomes, isolate that underdetermination rather than introducing a random scheduler. If event maps are invertible on the complete state (including event bookkeeping), complete ensemble entropy is preserved per update. Local/marginal entropy may vary. Reversing an algebraic update is not necessarily a permitted native causal history; causality and entropy monotonicity are separate claims.
+
+Next experiment: extract actual center-to-carrier event dependencies and the local clock/holonomy update rules; propagate one causally enabled event at a time (or commuting independent events without interpreting them as physically simultaneous), and measure entropy conditional on the realized causal past. Test competing admissible event orders for confluence. No native simulation has been performed in this correction.
