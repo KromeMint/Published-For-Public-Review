@@ -1,0 +1,206 @@
+{
+  "stat": {
+    "singleSyndromes": 493,
+    "doubleSyndromes": 114376,
+    "boundedReductionChecks": 311,
+    "packedRoundtripSymbols": 69632,
+    "packedIsolationChecks": 8190,
+    "oneBitCorrected": 5440,
+    "twoBitsSameSymbolCorrected": 10880,
+    "twoBitsDifferentSymbolsRejected": 217600,
+    "invalidReceivedCases": 25121,
+    "rawSingleSymbolCases": 1054,
+    "rawDoubleSymbolCases": 261392,
+    "legacyInvalidZeroWitnesses": 10
+  },
+  "rows": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1
+    ]
+  ],
+  "rowMaxRawSums": [
+    186,
+    186,
+    186,
+    186,
+    186,
+    155,
+    310
+  ],
+  "samplePackedBytes": 43520,
+  "bankCount": 220,
+  "N": 12257136,
+  "raw": 208371312,
+  "packed": 130232070,
+  "bankPacked": 130232124,
+  "aligned96": 147085632,
+  "aligned128": 196114176,
+  "peakDDRBytesPerSecond": 19200000000,
+  "targetTicksPerSecond": 250000,
+  "interval": 30,
+  "layouts": [
+    {
+      "name": "byte symbols",
+      "bytes": 208371312,
+      "scanGBpsAt250k": 1736.4276,
+      "idealMaxTicksAt30": 2764.2960754597543,
+      "minimumIntervalTicksAt250k": 2714,
+      "idealScanMs": 10.8526725
+    },
+    {
+      "name": "85-bit continuous",
+      "bytes": 130232070,
+      "scanGBpsAt250k": 1085.26725,
+      "idealMaxTicksAt30": 4422.873720735607,
+      "minimumIntervalTicksAt250k": 1696,
+      "idealScanMs": 6.7829203125
+    },
+    {
+      "name": "85-bit per-bank",
+      "bytes": 130232124,
+      "scanGBpsAt250k": 1085.2677,
+      "idealMaxTicksAt30": 4422.871886816497,
+      "minimumIntervalTicksAt250k": 1696,
+      "idealScanMs": 6.782923125
+    },
+    {
+      "name": "96-bit aligned",
+      "bytes": 147085632,
+      "scanGBpsAt250k": 1225.7136,
+      "idealMaxTicksAt30": 3916.0861069013185,
+      "minimumIntervalTicksAt250k": 1916,
+      "idealScanMs": 7.66071
+    },
+    {
+      "name": "128-bit aligned",
+      "bytes": 196114176,
+      "scanGBpsAt250k": 1634.2848,
+      "idealMaxTicksAt30": 2937.064580175989,
+      "minimumIntervalTicksAt250k": 2554,
+      "idealScanMs": 10.214279999999999
+    }
+  ],
+  "targetRates": [
+    {
+      "ticks": 1000,
+      "packedScanGBps": 4.341069,
+      "byteScanGBps": 6.9457104
+    },
+    {
+      "ticks": 4000,
+      "packedScanGBps": 17.364276,
+      "byteScanGBps": 27.7828416
+    },
+    {
+      "ticks": 10000,
+      "packedScanGBps": 43.41069,
+      "byteScanGBps": 69.457104
+    },
+    {
+      "ticks": 250000,
+      "packedScanGBps": 1085.26725,
+      "byteScanGBps": 1736.4276
+    }
+  ],
+  "lanes": [
+    {
+      "clockHz": 100000000,
+      "idealPackedWordsPerSecond": 1807058823.5294118,
+      "lanesNeededAt250k": 1022,
+      "idealLanesFedByDDR": 18.070588235294117
+    },
+    {
+      "clockHz": 200000000,
+      "idealPackedWordsPerSecond": 1807058823.5294118,
+      "lanesNeededAt250k": 511,
+      "idealLanesFedByDDR": 9.035294117647059
+    },
+    {
+      "clockHz": 250000000,
+      "idealPackedWordsPerSecond": 1807058823.5294118,
+      "lanesNeededAt250k": 409,
+      "idealLanesFedByDDR": 7.228235294117647
+    }
+  ]
+}
