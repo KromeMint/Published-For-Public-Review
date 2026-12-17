@@ -6,6 +6,8 @@ Robert Aaron Lee Stewart · Prime Framework / IAM · 17 December 2026
 
 > **Publication scope note (17 December 2026):** This is a supporting mathematical reference developed during preparation of the public series. It is not the recovered original IAM holonomic learning law, its native recursive weight representation, or a benchmark of that law. For the existing original carrier-derived String relationships and native state/closure evidence, see [AI-010 v2.0](010_Exact_Weight_Closure_and_Matched_AI_Benchmarks.md). The experiments and proofs below are retained without promoting their chosen topology or update rule to an original architectural requirement.
 
+> **Archive status:** Retained as an editorial experiment, not a principal native IAM preprint. References to the selector and host integration in AI-008/009 refer to their archived v1 versions ([008](verification/editorial/008_Recursive_Selector_Reference_v1.md), [009](verification/editorial/009_Integrated_Host_Reference_v1.md)). The current numbered preprints are source-grounded v2 replacements.
+
 ## 1. Why the original benchmark was insufficient
 
 The author requested a re-audit of the zero-correct synthetic prediction result in AI-009, specifically questioning whether a conventional predictive readout was being tested against a holonomic method. The original public source was fetched at Git blob 881e6c603f15e4a61bbdd5de5532605c5816ace2 and independently rerun during this audit. All five profiles again gave 0/180 correct before feedback.
