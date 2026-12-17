@@ -1,0 +1,5532 @@
+{
+  "configuration": {
+    "ticks": 180,
+    "fast": true,
+    "faults": true,
+    "dense": true,
+    "allDepth": true,
+    "auditEvery": 180,
+    "skipOpening": true,
+    "compareScrub": false
+  },
+  "checked": {
+    "ticks": 180,
+    "mode": "checked",
+    "bench": {
+      "fast": true,
+      "faults": true,
+      "dense": true,
+      "localCommands": 23112,
+      "codecChecks": 34816,
+      "depth3Writes": 17687
+    },
+    "scrubBench": {
+      "originalMs": 0,
+      "optimizedMs": 0,
+      "exactBytes": 0,
+      "faultChecks": 0,
+      "zeroPredicateChecks": 18432
+    },
+    "roll": {
+      "scanned": 73542816,
+      "phaseChecks": 6600,
+      "scheduledDetected": 2540,
+      "accessDetected": 460,
+      "injected": 3000,
+      "corrected": 1500,
+      "rejected": 1500,
+      "maxLatency": 30,
+      "maxScheduledLatency": 30,
+      "latencyHist": [
+        0,
+        236,
+        113,
+        137,
+        122,
+        125,
+        123,
+        117,
+        90,
+        100,
+        118,
+        109,
+        88,
+        91,
+        91,
+        97,
+        99,
+        90,
+        92,
+        98,
+        84,
+        75,
+        77,
+        68,
+        81,
+        68,
+        84,
+        65,
+        90,
+        80,
+        92
+      ],
+      "peakPending": 300,
+      "maxTickScanMs": 360,
+      "minTickScanMs": 267,
+      "maxTickLoopMs": 568,
+      "scanMs": 54366,
+      "perTick": [
+        {
+          "tick": 1,
+          "words": 408556,
+          "scanMs": 302,
+          "pending": 16
+        },
+        {
+          "tick": 2,
+          "words": 408556,
+          "scanMs": 267,
+          "pending": 33
+        },
+        {
+          "tick": 3,
+          "words": 408558,
+          "scanMs": 303,
+          "pending": 47
+        },
+        {
+          "tick": 4,
+          "words": 408556,
+          "scanMs": 288,
+          "pending": 63
+        },
+        {
+          "tick": 5,
+          "words": 408558,
+          "scanMs": 302,
+          "pending": 78
+        },
+        {
+          "tick": 6,
+          "words": 408556,
+          "scanMs": 294,
+          "pending": 93
+        },
+        {
+          "tick": 7,
+          "words": 408556,
+          "scanMs": 287,
+          "pending": 108
+        },
+        {
+          "tick": 8,
+          "words": 408558,
+          "scanMs": 297,
+          "pending": 115
+        },
+        {
+          "tick": 9,
+          "words": 408556,
+          "scanMs": 309,
+          "pending": 129
+        },
+        {
+          "tick": 10,
+          "words": 408558,
+          "scanMs": 302,
+          "pending": 139
+        },
+        {
+          "tick": 11,
+          "words": 408556,
+          "scanMs": 280,
+          "pending": 151
+        },
+        {
+          "tick": 12,
+          "words": 408556,
+          "scanMs": 330,
+          "pending": 163
+        },
+        {
+          "tick": 13,
+          "words": 408558,
+          "scanMs": 295,
+          "pending": 174
+        },
+        {
+          "tick": 14,
+          "words": 408556,
+          "scanMs": 329,
+          "pending": 182
+        },
+        {
+          "tick": 15,
+          "words": 408774,
+          "scanMs": 303,
+          "pending": 183
+        },
+        {
+          "tick": 16,
+          "words": 408556,
+          "scanMs": 323,
+          "pending": 189
+        },
+        {
+          "tick": 17,
+          "words": 408556,
+          "scanMs": 292,
+          "pending": 203
+        },
+        {
+          "tick": 18,
+          "words": 408558,
+          "scanMs": 305,
+          "pending": 211
+        },
+        {
+          "tick": 19,
+          "words": 408556,
+          "scanMs": 280,
+          "pending": 221
+        },
+        {
+          "tick": 20,
+          "words": 408558,
+          "scanMs": 279,
+          "pending": 229
+        },
+        {
+          "tick": 21,
+          "words": 408556,
+          "scanMs": 305,
+          "pending": 231
+        },
+        {
+          "tick": 22,
+          "words": 408556,
+          "scanMs": 277,
+          "pending": 237
+        },
+        {
+          "tick": 23,
+          "words": 408558,
+          "scanMs": 310,
+          "pending": 239
+        },
+        {
+          "tick": 24,
+          "words": 408556,
+          "scanMs": 309,
+          "pending": 244
+        },
+        {
+          "tick": 25,
+          "words": 408558,
+          "scanMs": 297,
+          "pending": 251
+        },
+        {
+          "tick": 26,
+          "words": 408556,
+          "scanMs": 316,
+          "pending": 254
+        },
+        {
+          "tick": 27,
+          "words": 408556,
+          "scanMs": 277,
+          "pending": 261
+        },
+        {
+          "tick": 28,
+          "words": 408558,
+          "scanMs": 287,
+          "pending": 256
+        },
+        {
+          "tick": 29,
+          "words": 408556,
+          "scanMs": 326,
+          "pending": 257
+        },
+        {
+          "tick": 30,
+          "words": 408774,
+          "scanMs": 305,
+          "pending": 262
+        },
+        {
+          "tick": 31,
+          "words": 408556,
+          "scanMs": 305,
+          "pending": 261
+        },
+        {
+          "tick": 32,
+          "words": 408556,
+          "scanMs": 307,
+          "pending": 264
+        },
+        {
+          "tick": 33,
+          "words": 408558,
+          "scanMs": 325,
+          "pending": 254
+        },
+        {
+          "tick": 34,
+          "words": 408556,
+          "scanMs": 304,
+          "pending": 249
+        },
+        {
+          "tick": 35,
+          "words": 408558,
+          "scanMs": 296,
+          "pending": 241
+        },
+        {
+          "tick": 36,
+          "words": 408556,
+          "scanMs": 309,
+          "pending": 249
+        },
+        {
+          "tick": 37,
+          "words": 408556,
+          "scanMs": 313,
+          "pending": 259
+        },
+        {
+          "tick": 38,
+          "words": 408558,
+          "scanMs": 285,
+          "pending": 258
+        },
+        {
+          "tick": 39,
+          "words": 408556,
+          "scanMs": 316,
+          "pending": 255
+        },
+        {
+          "tick": 40,
+          "words": 408558,
+          "scanMs": 301,
+          "pending": 250
+        },
+        {
+          "tick": 41,
+          "words": 408556,
+          "scanMs": 311,
+          "pending": 249
+        },
+        {
+          "tick": 42,
+          "words": 408556,
+          "scanMs": 286,
+          "pending": 255
+        },
+        {
+          "tick": 43,
+          "words": 408558,
+          "scanMs": 295,
+          "pending": 263
+        },
+        {
+          "tick": 44,
+          "words": 408556,
+          "scanMs": 303,
+          "pending": 261
+        },
+        {
+          "tick": 45,
+          "words": 408774,
+          "scanMs": 331,
+          "pending": 253
+        },
+        {
+          "tick": 46,
+          "words": 408556,
+          "scanMs": 301,
+          "pending": 254
+        },
+        {
+          "tick": 47,
+          "words": 408556,
+          "scanMs": 312,
+          "pending": 258
+        },
+        {
+          "tick": 48,
+          "words": 408558,
+          "scanMs": 301,
+          "pending": 260
+        },
+        {
+          "tick": 49,
+          "words": 408556,
+          "scanMs": 310,
+          "pending": 254
+        },
+        {
+          "tick": 50,
+          "words": 408558,
+          "scanMs": 308,
+          "pending": 254
+        },
+        {
+          "tick": 51,
+          "words": 408556,
+          "scanMs": 301,
+          "pending": 251
+        },
+        {
+          "tick": 52,
+          "words": 408556,
+          "scanMs": 303,
+          "pending": 243
+        },
+        {
+          "tick": 53,
+          "words": 408558,
+          "scanMs": 300,
+          "pending": 245
+        },
+        {
+          "tick": 54,
+          "words": 408556,
+          "scanMs": 296,
+          "pending": 243
+        },
+        {
+          "tick": 55,
+          "words": 408558,
+          "scanMs": 309,
+          "pending": 248
+        },
+        {
+          "tick": 56,
+          "words": 408556,
+          "scanMs": 294,
+          "pending": 251
+        },
+        {
+          "tick": 57,
+          "words": 408556,
+          "scanMs": 328,
+          "pending": 252
+        },
+        {
+          "tick": 58,
+          "words": 408558,
+          "scanMs": 313,
+          "pending": 256
+        },
+        {
+          "tick": 59,
+          "words": 408556,
+          "scanMs": 319,
+          "pending": 254
+        },
+        {
+          "tick": 60,
+          "words": 408774,
+          "scanMs": 306,
+          "pending": 260
+        },
+        {
+          "tick": 61,
+          "words": 408556,
+          "scanMs": 357,
+          "pending": 257
+        },
+        {
+          "tick": 62,
+          "words": 408556,
+          "scanMs": 307,
+          "pending": 251
+        },
+        {
+          "tick": 63,
+          "words": 408558,
+          "scanMs": 315,
+          "pending": 251
+        },
+        {
+          "tick": 64,
+          "words": 408556,
+          "scanMs": 329,
+          "pending": 242
+        },
+        {
+          "tick": 65,
+          "words": 408558,
+          "scanMs": 297,
+          "pending": 237
+        },
+        {
+          "tick": 66,
+          "words": 408556,
+          "scanMs": 311,
+          "pending": 247
+        },
+        {
+          "tick": 67,
+          "words": 408556,
+          "scanMs": 297,
+          "pending": 246
+        },
+        {
+          "tick": 68,
+          "words": 408558,
+          "scanMs": 309,
+          "pending": 247
+        },
+        {
+          "tick": 69,
+          "words": 408556,
+          "scanMs": 290,
+          "pending": 240
+        },
+        {
+          "tick": 70,
+          "words": 408558,
+          "scanMs": 280,
+          "pending": 246
+        },
+        {
+          "tick": 71,
+          "words": 408556,
+          "scanMs": 288,
+          "pending": 246
+        },
+        {
+          "tick": 72,
+          "words": 408556,
+          "scanMs": 304,
+          "pending": 247
+        },
+        {
+          "tick": 73,
+          "words": 408558,
+          "scanMs": 292,
+          "pending": 244
+        },
+        {
+          "tick": 74,
+          "words": 408556,
+          "scanMs": 292,
+          "pending": 235
+        },
+        {
+          "tick": 75,
+          "words": 408774,
+          "scanMs": 296,
+          "pending": 234
+        },
+        {
+          "tick": 76,
+          "words": 408556,
+          "scanMs": 282,
+          "pending": 232
+        },
+        {
+          "tick": 77,
+          "words": 408556,
+          "scanMs": 277,
+          "pending": 238
+        },
+        {
+          "tick": 78,
+          "words": 408558,
+          "scanMs": 294,
+          "pending": 235
+        },
+        {
+          "tick": 79,
+          "words": 408556,
+          "scanMs": 297,
+          "pending": 241
+        },
+        {
+          "tick": 80,
+          "words": 408558,
+          "scanMs": 299,
+          "pending": 237
+        },
+        {
+          "tick": 81,
+          "words": 408556,
+          "scanMs": 292,
+          "pending": 237
+        },
+        {
+          "tick": 82,
+          "words": 408556,
+          "scanMs": 295,
+          "pending": 237
+        },
+        {
+          "tick": 83,
+          "words": 408558,
+          "scanMs": 360,
+          "pending": 238
+        },
+        {
+          "tick": 84,
+          "words": 408556,
+          "scanMs": 305,
+          "pending": 242
+        },
+        {
+          "tick": 85,
+          "words": 408558,
+          "scanMs": 307,
+          "pending": 234
+        },
+        {
+          "tick": 86,
+          "words": 408556,
+          "scanMs": 333,
+          "pending": 236
+        },
+        {
+          "tick": 87,
+          "words": 408556,
+          "scanMs": 326,
+          "pending": 240
+        },
+        {
+          "tick": 88,
+          "words": 408558,
+          "scanMs": 305,
+          "pending": 241
+        },
+        {
+          "tick": 89,
+          "words": 408556,
+          "scanMs": 317,
+          "pending": 243
+        },
+        {
+          "tick": 90,
+          "words": 408774,
+          "scanMs": 300,
+          "pending": 249
+        },
+        {
+          "tick": 91,
+          "words": 408556,
+          "scanMs": 291,
+          "pending": 252
+        },
+        {
+          "tick": 92,
+          "words": 408556,
+          "scanMs": 319,
+          "pending": 245
+        },
+        {
+          "tick": 93,
+          "words": 408558,
+          "scanMs": 295,
+          "pending": 243
+        },
+        {
+          "tick": 94,
+          "words": 408556,
+          "scanMs": 311,
+          "pending": 248
+        },
+        {
+          "tick": 95,
+          "words": 408558,
+          "scanMs": 311,
+          "pending": 251
+        },
+        {
+          "tick": 96,
+          "words": 408556,
+          "scanMs": 320,
+          "pending": 249
+        },
+        {
+          "tick": 97,
+          "words": 408556,
+          "scanMs": 325,
+          "pending": 252
+        },
+        {
+          "tick": 98,
+          "words": 408558,
+          "scanMs": 305,
+          "pending": 251
+        },
+        {
+          "tick": 99,
+          "words": 408556,
+          "scanMs": 310,
+          "pending": 249
+        },
+        {
+          "tick": 100,
+          "words": 408558,
+          "scanMs": 297,
+          "pending": 243
+        },
+        {
+          "tick": 101,
+          "words": 408556,
+          "scanMs": 313,
+          "pending": 243
+        },
+        {
+          "tick": 102,
+          "words": 408556,
+          "scanMs": 304,
+          "pending": 247
+        },
+        {
+          "tick": 103,
+          "words": 408558,
+          "scanMs": 298,
+          "pending": 250
+        },
+        {
+          "tick": 104,
+          "words": 408556,
+          "scanMs": 296,
+          "pending": 251
+        },
+        {
+          "tick": 105,
+          "words": 408774,
+          "scanMs": 322,
+          "pending": 262
+        },
+        {
+          "tick": 106,
+          "words": 408556,
+          "scanMs": 293,
+          "pending": 267
+        },
+        {
+          "tick": 107,
+          "words": 408556,
+          "scanMs": 306,
+          "pending": 268
+        },
+        {
+          "tick": 108,
+          "words": 408558,
+          "scanMs": 301,
+          "pending": 270
+        },
+        {
+          "tick": 109,
+          "words": 408556,
+          "scanMs": 322,
+          "pending": 273
+        },
+        {
+          "tick": 110,
+          "words": 408558,
+          "scanMs": 273,
+          "pending": 271
+        },
+        {
+          "tick": 111,
+          "words": 408556,
+          "scanMs": 311,
+          "pending": 271
+        },
+        {
+          "tick": 112,
+          "words": 408556,
+          "scanMs": 306,
+          "pending": 272
+        },
+        {
+          "tick": 113,
+          "words": 408558,
+          "scanMs": 306,
+          "pending": 275
+        },
+        {
+          "tick": 114,
+          "words": 408556,
+          "scanMs": 331,
+          "pending": 272
+        },
+        {
+          "tick": 115,
+          "words": 408558,
+          "scanMs": 294,
+          "pending": 280
+        },
+        {
+          "tick": 116,
+          "words": 408556,
+          "scanMs": 301,
+          "pending": 273
+        },
+        {
+          "tick": 117,
+          "words": 408556,
+          "scanMs": 303,
+          "pending": 269
+        },
+        {
+          "tick": 118,
+          "words": 408558,
+          "scanMs": 295,
+          "pending": 272
+        },
+        {
+          "tick": 119,
+          "words": 408556,
+          "scanMs": 311,
+          "pending": 270
+        },
+        {
+          "tick": 120,
+          "words": 408774,
+          "scanMs": 308,
+          "pending": 266
+        },
+        {
+          "tick": 121,
+          "words": 408556,
+          "scanMs": 295,
+          "pending": 259
+        },
+        {
+          "tick": 122,
+          "words": 408556,
+          "scanMs": 307,
+          "pending": 251
+        },
+        {
+          "tick": 123,
+          "words": 408558,
+          "scanMs": 277,
+          "pending": 252
+        },
+        {
+          "tick": 124,
+          "words": 408556,
+          "scanMs": 309,
+          "pending": 250
+        },
+        {
+          "tick": 125,
+          "words": 408558,
+          "scanMs": 314,
+          "pending": 249
+        },
+        {
+          "tick": 126,
+          "words": 408556,
+          "scanMs": 297,
+          "pending": 256
+        },
+        {
+          "tick": 127,
+          "words": 408556,
+          "scanMs": 305,
+          "pending": 259
+        },
+        {
+          "tick": 128,
+          "words": 408558,
+          "scanMs": 296,
+          "pending": 255
+        },
+        {
+          "tick": 129,
+          "words": 408556,
+          "scanMs": 329,
+          "pending": 256
+        },
+        {
+          "tick": 130,
+          "words": 408558,
+          "scanMs": 286,
+          "pending": 261
+        },
+        {
+          "tick": 131,
+          "words": 408556,
+          "scanMs": 288,
+          "pending": 265
+        },
+        {
+          "tick": 132,
+          "words": 408556,
+          "scanMs": 306,
+          "pending": 262
+        },
+        {
+          "tick": 133,
+          "words": 408558,
+          "scanMs": 298,
+          "pending": 252
+        },
+        {
+          "tick": 134,
+          "words": 408556,
+          "scanMs": 320,
+          "pending": 253
+        },
+        {
+          "tick": 135,
+          "words": 408774,
+          "scanMs": 302,
+          "pending": 255
+        },
+        {
+          "tick": 136,
+          "words": 408556,
+          "scanMs": 310,
+          "pending": 260
+        },
+        {
+          "tick": 137,
+          "words": 408556,
+          "scanMs": 314,
+          "pending": 258
+        },
+        {
+          "tick": 138,
+          "words": 408558,
+          "scanMs": 300,
+          "pending": 254
+        },
+        {
+          "tick": 139,
+          "words": 408556,
+          "scanMs": 295,
+          "pending": 254
+        },
+        {
+          "tick": 140,
+          "words": 408558,
+          "scanMs": 304,
+          "pending": 247
+        },
+        {
+          "tick": 141,
+          "words": 408556,
+          "scanMs": 304,
+          "pending": 248
+        },
+        {
+          "tick": 142,
+          "words": 408556,
+          "scanMs": 333,
+          "pending": 244
+        },
+        {
+          "tick": 143,
+          "words": 408558,
+          "scanMs": 298,
+          "pending": 244
+        },
+        {
+          "tick": 144,
+          "words": 408556,
+          "scanMs": 283,
+          "pending": 246
+        },
+        {
+          "tick": 145,
+          "words": 408558,
+          "scanMs": 289,
+          "pending": 248
+        },
+        {
+          "tick": 146,
+          "words": 408556,
+          "scanMs": 331,
+          "pending": 251
+        },
+        {
+          "tick": 147,
+          "words": 408556,
+          "scanMs": 300,
+          "pending": 248
+        },
+        {
+          "tick": 148,
+          "words": 408558,
+          "scanMs": 270,
+          "pending": 247
+        },
+        {
+          "tick": 149,
+          "words": 408556,
+          "scanMs": 287,
+          "pending": 248
+        },
+        {
+          "tick": 150,
+          "words": 408774,
+          "scanMs": 277,
+          "pending": 243
+        },
+        {
+          "tick": 151,
+          "words": 408556,
+          "scanMs": 297,
+          "pending": 230
+        },
+        {
+          "tick": 152,
+          "words": 408556,
+          "scanMs": 296,
+          "pending": 212
+        },
+        {
+          "tick": 153,
+          "words": 408558,
+          "scanMs": 298,
+          "pending": 202
+        },
+        {
+          "tick": 154,
+          "words": 408556,
+          "scanMs": 283,
+          "pending": 193
+        },
+        {
+          "tick": 155,
+          "words": 408558,
+          "scanMs": 296,
+          "pending": 178
+        },
+        {
+          "tick": 156,
+          "words": 408556,
+          "scanMs": 303,
+          "pending": 169
+        },
+        {
+          "tick": 157,
+          "words": 408556,
+          "scanMs": 297,
+          "pending": 150
+        },
+        {
+          "tick": 158,
+          "words": 408558,
+          "scanMs": 324,
+          "pending": 133
+        },
+        {
+          "tick": 159,
+          "words": 408556,
+          "scanMs": 304,
+          "pending": 124
+        },
+        {
+          "tick": 160,
+          "words": 408558,
+          "scanMs": 302,
+          "pending": 108
+        },
+        {
+          "tick": 161,
+          "words": 408556,
+          "scanMs": 307,
+          "pending": 102
+        },
+        {
+          "tick": 162,
+          "words": 408556,
+          "scanMs": 290,
+          "pending": 95
+        },
+        {
+          "tick": 163,
+          "words": 408558,
+          "scanMs": 282,
+          "pending": 88
+        },
+        {
+          "tick": 164,
+          "words": 408556,
+          "scanMs": 286,
+          "pending": 72
+        },
+        {
+          "tick": 165,
+          "words": 408774,
+          "scanMs": 320,
+          "pending": 60
+        },
+        {
+          "tick": 166,
+          "words": 408556,
+          "scanMs": 287,
+          "pending": 51
+        },
+        {
+          "tick": 167,
+          "words": 408556,
+          "scanMs": 286,
+          "pending": 43
+        },
+        {
+          "tick": 168,
+          "words": 408558,
+          "scanMs": 279,
+          "pending": 38
+        },
+        {
+          "tick": 169,
+          "words": 408556,
+          "scanMs": 276,
+          "pending": 32
+        },
+        {
+          "tick": 170,
+          "words": 408558,
+          "scanMs": 297,
+          "pending": 28
+        },
+        {
+          "tick": 171,
+          "words": 408556,
+          "scanMs": 278,
+          "pending": 24
+        },
+        {
+          "tick": 172,
+          "words": 408556,
+          "scanMs": 305,
+          "pending": 17
+        },
+        {
+          "tick": 173,
+          "words": 408558,
+          "scanMs": 315,
+          "pending": 13
+        },
+        {
+          "tick": 174,
+          "words": 408556,
+          "scanMs": 309,
+          "pending": 9
+        },
+        {
+          "tick": 175,
+          "words": 408558,
+          "scanMs": 274,
+          "pending": 7
+        },
+        {
+          "tick": 176,
+          "words": 408556,
+          "scanMs": 296,
+          "pending": 4
+        },
+        {
+          "tick": 177,
+          "words": 408556,
+          "scanMs": 280,
+          "pending": 3
+        },
+        {
+          "tick": 178,
+          "words": 408558,
+          "scanMs": 302,
+          "pending": 0
+        },
+        {
+          "tick": 179,
+          "words": 408556,
+          "scanMs": 278,
+          "pending": 0
+        },
+        {
+          "tick": 180,
+          "words": 408774,
+          "scanMs": 300,
+          "pending": 0
+        }
+      ],
+      "injectedAccessFixtures": 2,
+      "cleanCoverage": 12257136
+    },
+    "scaleBench": {
+      "openingVectors": 6033096,
+      "bulkChartChecks": 96529536,
+      "bulkParityChecks": 12066192,
+      "referenceDeltaUpdates": 39240,
+      "referencePointReads": 53328,
+      "deepHostsTouched": 216
+    },
+    "timing": {
+      "setupMs": 58838,
+      "loopMs": 118198,
+      "referencePropagationMs": 17999,
+      "fullAuditMs": 29261,
+      "scrubMs": 54378,
+      "eventLoopMs": 16545
+    },
+    "checkpoints": [
+      {
+        "tick": 30,
+        "transactions": 6510,
+        "events": 6480,
+        "seams": 30,
+        "pending": 282,
+        "detected": 338,
+        "coverage": 12257136
+      },
+      {
+        "tick": 60,
+        "transactions": 13020,
+        "events": 12960,
+        "seams": 60,
+        "pending": 280,
+        "detected": 940,
+        "coverage": 24514272
+      },
+      {
+        "tick": 90,
+        "transactions": 19530,
+        "events": 19440,
+        "seams": 90,
+        "pending": 269,
+        "detected": 1551,
+        "coverage": 36771408
+      },
+      {
+        "tick": 120,
+        "transactions": 26040,
+        "events": 25920,
+        "seams": 120,
+        "pending": 286,
+        "detected": 2134,
+        "coverage": 49028544
+      },
+      {
+        "tick": 150,
+        "transactions": 32550,
+        "events": 32400,
+        "seams": 150,
+        "pending": 243,
+        "detected": 2757,
+        "coverage": 61285680
+      },
+      {
+        "tick": 180,
+        "transactions": 39060,
+        "events": 38880,
+        "seams": 180,
+        "pending": 0,
+        "detected": 3000,
+        "coverage": 73542816
+      }
+    ],
+    "roots": 216,
+    "depth1": 0,
+    "depth2": 0,
+    "depth3": 216,
+    "nodes": 6033096,
+    "registered": 25920,
+    "transit": 25920,
+    "oriented": 777600,
+    "momentCoefficients": 96529536,
+    "payload": 98438976,
+    "metadata": 6033096,
+    "actualRetainedBytes": 208371312,
+    "ecc": {
+      "singleSyndromes": 493,
+      "doubleSyndromes": 114376,
+      "scans": 77437453,
+      "corrected": 4504,
+      "rejected": 3621,
+      "trustedRestores": 1500,
+      "transactions": 0,
+      "interruptions": 0,
+      "redo": 0,
+      "repeatedRecovery": 0,
+      "postimageChecks": 0,
+      "preJournalResends": 0,
+      "checkSymbolFaults": 0,
+      "protectedBytes": 205125264,
+      "peakJournalBytes": 0
+    },
+    "assembly": {
+      "transactions": 39060,
+      "interruptions": 32531,
+      "preJournalResends": 6497,
+      "redo": 32531,
+      "repeatRecovery": 39060,
+      "postimageChecks": 7140374,
+      "peakJournalBytes": 731,
+      "scalarBlocks": 82944,
+      "allFieldScans": 73542816,
+      "scalarSingles": 0,
+      "scalarDoubles": 0,
+      "momentSingles": 0,
+      "momentDoubles": 0,
+      "epochRejects": 1346,
+      "journalSingles": 3004,
+      "journalDoubles": 2121,
+      "journalResends": 2121
+    },
+    "oddStats": {
+      "shellPoints": 1200,
+      "residueFibres": 120,
+      "coreFamilies": 5,
+      "geometryChecks": 2400,
+      "chartChecks": 3000,
+      "fullChecks": 1080000,
+      "eventReads": 38880,
+      "eventWrites": 38880,
+      "singles": 0,
+      "doubles": 0,
+      "oracleTransport": 194400000
+    },
+    "signedSeam": {
+      "relativeChecks": 6480,
+      "pairChecks": 2700,
+      "eligible": 180,
+      "ineligible": 2520,
+      "exactScalarChecks": 180,
+      "frameChecks": 720,
+      "lineageChecks": 720,
+      "exchanges": 180,
+      "scalarChecks": 11520,
+      "nontrivialExchanges": 174,
+      "phaseCensus": [
+        36,
+        36,
+        72,
+        36,
+        0
+      ],
+      "wrongBandRejects": 180,
+      "wrongPolarityRejects": 180,
+      "relativeReturnChecks": 144
+    },
+    "seamConfig": {
+      "conf": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bands": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "pol": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "planeGenerators": [
+        [
+          74,
+          79
+        ],
+        [
+          75,
+          78
+        ],
+        [
+          82,
+          87
+        ],
+        [
+          83,
+          86
+        ],
+        [
+          90,
+          95
+        ],
+        [
+          91,
+          94
+        ]
+      ],
+      "selectedHosts": [
+        11,
+        2237,
+        4343,
+        6569,
+        8675,
+        10901
+      ]
+    },
+    "oddPayload": 1080000,
+    "oddBytes": 1836000,
+    "routeCensus": {
+      "30": 540,
+      "90": 36,
+      "180": 36
+    },
+    "counts": {
+      "routeChecks": 25920,
+      "h6Checks": 25920,
+      "rootChecks": 39096,
+      "fieldChecks": 829440,
+      "momentChecks": 27648,
+      "eventChecks": 622080,
+      "collectiveChecks": 6400,
+      "quarterChecks": 1600,
+      "sheetCrossings": 15768,
+      "events": 38880,
+      "localWrites": 38880,
+      "chartUpdates": 131651,
+      "jumps": 281405,
+      "chartReads": 329184,
+      "eagerSteps": 0,
+      "signControls": 18183,
+      "stationaryControls": 0,
+      "routeControls": 10368
+    },
+    "sourceBlobs": {
+      "rtl": "b3dd431d3f6f8cdbee7078b5c7d64dbb19a1e775",
+      "seams": "a89433bdaadffcf6170affbb896b30dd17047127",
+      "perm": "39e0c5bc1967571d83486e7ff22c2bb1db7d44a9",
+      "vertices": "1d095c6cdc2790c1bc85e93f66e400952f2f2291"
+    },
+    "fingerprints": [
+      [
+        44064,
+        670230440,
+        643088444
+      ],
+      [
+        44064,
+        1183393415,
+        590117697
+      ],
+      [
+        1321920,
+        2031354466,
+        4098731082
+      ],
+      [
+        949654,
+        2035980217,
+        3157179545
+      ],
+      [
+        949654,
+        568142053,
+        1518590043
+      ],
+      [
+        949654,
+        1537788346,
+        1643516202
+      ],
+      [
+        949654,
+        3947244749,
+        4069234029
+      ],
+      [
+        949654,
+        1703130500,
+        775563132
+      ],
+      [
+        949654,
+        1235567165,
+        39621825
+      ],
+      [
+        949654,
+        2832077992,
+        2663288030
+      ],
+      [
+        949654,
+        3054058201,
+        2799344119
+      ],
+      [
+        949654,
+        1203340411,
+        3825033773
+      ],
+      [
+        949654,
+        2391425659,
+        3408550697
+      ],
+      [
+        949654,
+        3572329540,
+        2470143596
+      ],
+      [
+        949654,
+        3506468693,
+        3198633331
+      ],
+      [
+        949654,
+        2791587159,
+        3128921035
+      ],
+      [
+        949654,
+        271657058,
+        3262879670
+      ],
+      [
+        949654,
+        1567852875,
+        1271928405
+      ],
+      [
+        949654,
+        15516456,
+        1157632052
+      ],
+      [
+        949654,
+        615043611,
+        2957197945
+      ],
+      [
+        949654,
+        3358299488,
+        632575984
+      ],
+      [
+        949654,
+        2021239469,
+        1646803555
+      ],
+      [
+        949654,
+        2151151508,
+        3350317736
+      ],
+      [
+        949654,
+        1547979626,
+        1835715004
+      ],
+      [
+        949654,
+        1475403047,
+        4264515779
+      ],
+      [
+        949654,
+        1257755564,
+        3265276108
+      ],
+      [
+        949654,
+        3427810410,
+        3188925856
+      ],
+      [
+        949654,
+        329562170,
+        1402753036
+      ],
+      [
+        949654,
+        1289700952,
+        2262731418
+      ],
+      [
+        949654,
+        89678145,
+        1772324719
+      ],
+      [
+        949654,
+        2350401960,
+        1782148384
+      ],
+      [
+        949654,
+        1563517025,
+        1246808395
+      ],
+      [
+        949654,
+        4255747237,
+        1628265769
+      ],
+      [
+        949654,
+        3775727843,
+        871721349
+      ],
+      [
+        949654,
+        2025641474,
+        4049906352
+      ],
+      [
+        949654,
+        1267909519,
+        338784697
+      ],
+      [
+        949654,
+        533008904,
+        2873706570
+      ],
+      [
+        949654,
+        1151825057,
+        4223619415
+      ],
+      [
+        949654,
+        3177393430,
+        4096524024
+      ],
+      [
+        949654,
+        175198661,
+        2179532939
+      ],
+      [
+        949654,
+        3692325117,
+        474172685
+      ],
+      [
+        949654,
+        3689032988,
+        2816988098
+      ],
+      [
+        949654,
+        2654472876,
+        27589754
+      ],
+      [
+        949654,
+        2793116256,
+        2049515340
+      ],
+      [
+        949654,
+        2140395509,
+        3707641525
+      ],
+      [
+        949654,
+        3831261457,
+        3831860233
+      ],
+      [
+        949654,
+        2351846568,
+        2855296718
+      ],
+      [
+        949654,
+        2901646003,
+        3866424951
+      ],
+      [
+        949654,
+        558359119,
+        1071628477
+      ],
+      [
+        949654,
+        3702455655,
+        2323487065
+      ],
+      [
+        949654,
+        2873664084,
+        2975638060
+      ],
+      [
+        949654,
+        1521766587,
+        1226735187
+      ],
+      [
+        949654,
+        1419147182,
+        3757443596
+      ],
+      [
+        949654,
+        1531063361,
+        2907592455
+      ],
+      [
+        949654,
+        3658593547,
+        3206763601
+      ],
+      [
+        949654,
+        1522985191,
+        2656715993
+      ],
+      [
+        949654,
+        4001570235,
+        3146289983
+      ],
+      [
+        949654,
+        1177789748,
+        1153758286
+      ],
+      [
+        949654,
+        218175043,
+        1763833193
+      ],
+      [
+        949654,
+        3406556109,
+        634823143
+      ],
+      [
+        949654,
+        592809880,
+        318047646
+      ],
+      [
+        949654,
+        2170384215,
+        2662664549
+      ],
+      [
+        949654,
+        139121102,
+        3292167898
+      ],
+      [
+        949654,
+        1123169158,
+        143108314
+      ],
+      [
+        949654,
+        2701531117,
+        869094919
+      ],
+      [
+        949654,
+        1808165437,
+        312255407
+      ],
+      [
+        949654,
+        924521420,
+        2152037170
+      ],
+      [
+        949654,
+        3473146334,
+        3522953674
+      ],
+      [
+        949654,
+        1433492096,
+        343090016
+      ],
+      [
+        949654,
+        2690527594,
+        453315972
+      ],
+      [
+        949654,
+        1243116223,
+        3232986911
+      ],
+      [
+        949654,
+        3643310477,
+        541859693
+      ],
+      [
+        949654,
+        2160961590,
+        705073180
+      ],
+      [
+        949654,
+        2369707834,
+        1187228104
+      ],
+      [
+        949654,
+        1266932918,
+        2833867462
+      ],
+      [
+        949654,
+        1958305531,
+        2220754311
+      ],
+      [
+        949654,
+        4027450333,
+        3908759235
+      ],
+      [
+        949654,
+        31600361,
+        1984929889
+      ],
+      [
+        949654,
+        4061277034,
+        1035649140
+      ],
+      [
+        949654,
+        906651550,
+        2479055782
+      ],
+      [
+        949654,
+        247094394,
+        4012655602
+      ],
+      [
+        949654,
+        2663458360,
+        3613626586
+      ],
+      [
+        949654,
+        3005668198,
+        14025224
+      ],
+      [
+        949654,
+        514566217,
+        858099761
+      ],
+      [
+        949654,
+        552364542,
+        381065302
+      ],
+      [
+        949654,
+        2917655690,
+        3819250522
+      ],
+      [
+        949654,
+        805737934,
+        2739712558
+      ],
+      [
+        949654,
+        2129544628,
+        1022274380
+      ],
+      [
+        949654,
+        1636898956,
+        4152885932
+      ],
+      [
+        949654,
+        3756186623,
+        2577777363
+      ],
+      [
+        949654,
+        1660983635,
+        3016474641
+      ],
+      [
+        949654,
+        3003186298,
+        2770504944
+      ],
+      [
+        949654,
+        89351812,
+        1832513534
+      ],
+      [
+        949654,
+        3322034742,
+        203581322
+      ],
+      [
+        949654,
+        2446572131,
+        200618349
+      ],
+      [
+        949654,
+        4089629402,
+        177744670
+      ],
+      [
+        949654,
+        801622035,
+        1146451515
+      ],
+      [
+        949654,
+        900919438,
+        1471353424
+      ],
+      [
+        949654,
+        867064779,
+        3778277691
+      ],
+      [
+        949654,
+        3061489395,
+        2244027409
+      ],
+      [
+        949654,
+        873463245,
+        341599447
+      ],
+      [
+        949654,
+        745442769,
+        1537016975
+      ],
+      [
+        949654,
+        1443598785,
+        2144640789
+      ],
+      [
+        949654,
+        1144738566,
+        1431435632
+      ],
+      [
+        949654,
+        751083036,
+        881470002
+      ],
+      [
+        949654,
+        262335959,
+        1037635471
+      ],
+      [
+        949654,
+        53347638,
+        4195709196
+      ],
+      [
+        949654,
+        2000200828,
+        1038713096
+      ],
+      [
+        949654,
+        3319315934,
+        2652203818
+      ],
+      [
+        949654,
+        2061148644,
+        1498615030
+      ],
+      [
+        949654,
+        789434023,
+        2180078205
+      ],
+      [
+        949654,
+        1297363048,
+        1486420950
+      ],
+      [
+        949654,
+        1728540970,
+        1333563606
+      ],
+      [
+        949654,
+        292426261,
+        4253420117
+      ],
+      [
+        949654,
+        3158262650,
+        3020670918
+      ],
+      [
+        949654,
+        683320536,
+        4219511274
+      ],
+      [
+        949654,
+        3063928769,
+        2036109809
+      ],
+      [
+        949654,
+        1666242094,
+        1444180586
+      ],
+      [
+        949654,
+        3287098932,
+        292856908
+      ],
+      [
+        949654,
+        3927211225,
+        2035045631
+      ],
+      [
+        949654,
+        2788687110,
+        2543559632
+      ],
+      [
+        949654,
+        2884716003,
+        1464959203
+      ],
+      [
+        949654,
+        3363016292,
+        3824635462
+      ],
+      [
+        949654,
+        2413543654,
+        2487033980
+      ],
+      [
+        949654,
+        1693399216,
+        2373599718
+      ],
+      [
+        949654,
+        3756484116,
+        2353547384
+      ],
+      [
+        949654,
+        3495859342,
+        2074079276
+      ],
+      [
+        949654,
+        2941825534,
+        2621020656
+      ],
+      [
+        949654,
+        2447251900,
+        1433734354
+      ],
+      [
+        949654,
+        3793942162,
+        3193079642
+      ],
+      [
+        949654,
+        4143083421,
+        1790123629
+      ],
+      [
+        949654,
+        4010826399,
+        742742297
+      ],
+      [
+        949654,
+        1565873265,
+        3458568657
+      ],
+      [
+        949654,
+        91820709,
+        776950269
+      ],
+      [
+        949654,
+        4123875572,
+        2406187370
+      ],
+      [
+        949654,
+        352938623,
+        2550496903
+      ],
+      [
+        949654,
+        876964292,
+        2953308458
+      ],
+      [
+        949654,
+        388218922,
+        3775954312
+      ],
+      [
+        949654,
+        1827436397,
+        499992929
+      ],
+      [
+        949654,
+        1659395703,
+        1601492031
+      ],
+      [
+        949654,
+        1029709123,
+        1207697891
+      ],
+      [
+        949654,
+        3710689247,
+        2193567343
+      ],
+      [
+        949654,
+        2102978738,
+        3841306642
+      ],
+      [
+        949654,
+        315674565,
+        1425022121
+      ],
+      [
+        949654,
+        1472746001,
+        1122104485
+      ],
+      [
+        949654,
+        4252944552,
+        2651171534
+      ],
+      [
+        949654,
+        34482650,
+        1676495526
+      ],
+      [
+        949654,
+        697896694,
+        1649902894
+      ],
+      [
+        949654,
+        2451696137,
+        46508937
+      ],
+      [
+        949654,
+        3141960298,
+        1913472510
+      ],
+      [
+        949654,
+        1173812027,
+        3479283633
+      ],
+      [
+        949654,
+        2178457346,
+        2295034084
+      ],
+      [
+        949654,
+        2344520890,
+        654286846
+      ],
+      [
+        949654,
+        392470658,
+        801358746
+      ],
+      [
+        949654,
+        164277806,
+        2922046856
+      ],
+      [
+        949654,
+        920016896,
+        862045180
+      ],
+      [
+        949654,
+        3486733487,
+        614380189
+      ],
+      [
+        949654,
+        97282621,
+        986081413
+      ],
+      [
+        949654,
+        120871262,
+        1355707140
+      ],
+      [
+        949654,
+        4075734007,
+        3513112177
+      ],
+      [
+        949654,
+        79055234,
+        787688682
+      ],
+      [
+        949654,
+        3654659095,
+        1331885237
+      ],
+      [
+        949654,
+        1388343602,
+        2273918794
+      ],
+      [
+        949654,
+        1614742781,
+        1693151735
+      ],
+      [
+        949654,
+        3240381262,
+        3339564550
+      ],
+      [
+        949654,
+        4221369813,
+        1552214773
+      ],
+      [
+        949654,
+        1065379719,
+        158070121
+      ],
+      [
+        949654,
+        2355434180,
+        3807033984
+      ],
+      [
+        949654,
+        1023002578,
+        284984226
+      ],
+      [
+        949654,
+        2748912998,
+        3565812156
+      ],
+      [
+        949654,
+        33007546,
+        1850465426
+      ],
+      [
+        949654,
+        3835132882,
+        2645473972
+      ],
+      [
+        949654,
+        1339774648,
+        3915593060
+      ],
+      [
+        949654,
+        1296043960,
+        381962818
+      ],
+      [
+        949654,
+        473440345,
+        213829337
+      ],
+      [
+        949654,
+        3955625998,
+        1163535612
+      ],
+      [
+        949654,
+        3597277673,
+        1562466913
+      ],
+      [
+        949654,
+        3783547537,
+        3148775975
+      ],
+      [
+        949654,
+        1814924320,
+        240109580
+      ],
+      [
+        949654,
+        2613837738,
+        3502188806
+      ],
+      [
+        949654,
+        3180017624,
+        3823844834
+      ],
+      [
+        949654,
+        2847554530,
+        3292878432
+      ],
+      [
+        949654,
+        2358558386,
+        2309678784
+      ],
+      [
+        949654,
+        3204862687,
+        2189506337
+      ],
+      [
+        949654,
+        1148042385,
+        2278409201
+      ],
+      [
+        949654,
+        4122749634,
+        3846139008
+      ],
+      [
+        949654,
+        1847669502,
+        866920658
+      ],
+      [
+        949654,
+        2621823897,
+        1505958751
+      ],
+      [
+        949654,
+        3004850490,
+        10456226
+      ],
+      [
+        949654,
+        3183003494,
+        2968821826
+      ],
+      [
+        949654,
+        3125985432,
+        489081264
+      ],
+      [
+        949654,
+        1394209548,
+        3974450542
+      ],
+      [
+        949654,
+        943321841,
+        2939147137
+      ],
+      [
+        949654,
+        3606636659,
+        754441535
+      ],
+      [
+        949654,
+        1368882569,
+        1112639077
+      ],
+      [
+        949654,
+        1132986891,
+        1398705203
+      ],
+      [
+        949654,
+        581896292,
+        1368083852
+      ],
+      [
+        949654,
+        2597409958,
+        2257916886
+      ],
+      [
+        949654,
+        1893881135,
+        1524844145
+      ],
+      [
+        949654,
+        1814249440,
+        87443210
+      ],
+      [
+        949654,
+        1668051392,
+        419971424
+      ],
+      [
+        949654,
+        4074090342,
+        927962480
+      ],
+      [
+        949654,
+        3051197171,
+        1225234483
+      ],
+      [
+        949654,
+        2942225275,
+        1845736139
+      ],
+      [
+        949654,
+        3198080388,
+        44628722
+      ],
+      [
+        949654,
+        1186099542,
+        2834487840
+      ],
+      [
+        949654,
+        3095104419,
+        1838149577
+      ],
+      [
+        949654,
+        2524883444,
+        91375984
+      ],
+      [
+        949654,
+        3417466753,
+        1272187185
+      ],
+      [
+        949654,
+        3447159817,
+        167887667
+      ],
+      [
+        949654,
+        2307361495,
+        2292024739
+      ],
+      [
+        949654,
+        753804999,
+        3629137621
+      ],
+      [
+        949654,
+        2144103273,
+        3751996879
+      ],
+      [
+        949654,
+        1377753687,
+        2121135687
+      ],
+      [
+        949654,
+        4070551390,
+        2378084786
+      ],
+      [
+        949654,
+        2576760965,
+        2793124319
+      ],
+      [
+        949654,
+        2137818078,
+        3261454654
+      ],
+      [
+        949654,
+        616761492,
+        2661643830
+      ],
+      [
+        949654,
+        32202416,
+        2070622472
+      ],
+      [
+        1836000,
+        1826098333,
+        4203254415
+      ]
+    ],
+    "phase": [
+      [
+        1,
+        39,
+        31,
+        36
+      ],
+      [
+        1,
+        38,
+        27,
+        37
+      ],
+      [
+        1,
+        47,
+        39,
+        44
+      ],
+      [
+        1,
+        46,
+        35,
+        45
+      ],
+      [
+        1,
+        3,
+        39,
+        37
+      ],
+      [
+        1,
+        2,
+        37,
+        39
+      ]
+    ],
+    "rootsFinal": [
+      11,
+      168,
+      325,
+      362,
+      519,
+      676,
+      833,
+      870,
+      1027,
+      1184,
+      1221,
+      1378,
+      1535,
+      1572,
+      1729,
+      1886,
+      1923,
+      2080,
+      2237,
+      2394,
+      2431,
+      2588,
+      2745,
+      2782,
+      2939,
+      3096,
+      3133,
+      3290,
+      3447,
+      3484,
+      3641,
+      3798,
+      3955,
+      3992,
+      4149,
+      4306,
+      4343,
+      4500,
+      4657,
+      4694,
+      4851,
+      5008,
+      5045,
+      5202,
+      5359,
+      5516,
+      5553,
+      5710,
+      5867,
+      5904,
+      6061,
+      6218,
+      6255,
+      6412,
+      6569,
+      6606,
+      6763,
+      6920,
+      7077,
+      7114,
+      7271,
+      7428,
+      7465,
+      7622,
+      7779,
+      7816,
+      7973,
+      8130,
+      8167,
+      8324,
+      8481,
+      8638,
+      8675,
+      8832,
+      8989,
+      9026,
+      9183,
+      9340,
+      9377,
+      9534,
+      9691,
+      9728,
+      9885,
+      10042,
+      10199,
+      10236,
+      10393,
+      10550,
+      10587,
+      10744,
+      10901,
+      10938,
+      11095,
+      11252,
+      11289,
+      11446,
+      11603,
+      11640,
+      11797,
+      11954,
+      12111,
+      12148,
+      12305,
+      12462,
+      12499,
+      12656,
+      12813,
+      12850,
+      13007,
+      13164,
+      13201,
+      13358,
+      13515,
+      13672,
+      13709,
+      13866,
+      14023,
+      14060,
+      14217,
+      14374,
+      14411,
+      14568,
+      14725,
+      14762,
+      14919,
+      15076,
+      15233,
+      15270,
+      15427,
+      15584,
+      15621,
+      15778,
+      15935,
+      15972,
+      16129,
+      16286,
+      16323,
+      16480,
+      16637,
+      16794,
+      16831,
+      16988,
+      17145,
+      17182,
+      17339,
+      17496,
+      17533,
+      17690,
+      17847,
+      17884,
+      18041,
+      18198,
+      18355,
+      18392,
+      18549,
+      18706,
+      18743,
+      18900,
+      19057,
+      19094,
+      19251,
+      19408,
+      19445,
+      19602,
+      19759,
+      19916,
+      19953,
+      20110,
+      20267,
+      20304,
+      20461,
+      20618,
+      20655,
+      20812,
+      20969,
+      21006,
+      21163,
+      21320,
+      21477,
+      21514,
+      21671,
+      21828,
+      21865,
+      22022,
+      22179,
+      22216,
+      22373,
+      22530,
+      22567,
+      22724,
+      22881,
+      23038,
+      23075,
+      23232,
+      23389,
+      23426,
+      23583,
+      23740,
+      23777,
+      23934,
+      24091,
+      24128,
+      24285,
+      24442,
+      24599,
+      24636,
+      24793,
+      24950,
+      24987,
+      25144,
+      25301,
+      25338,
+      25495,
+      25652,
+      25689,
+      25846
+    ]
+  },
+  "resident": {
+    "ticks": 180,
+    "mode": "resident",
+    "bench": {
+      "fast": true,
+      "faults": true,
+      "dense": true,
+      "localCommands": 23112,
+      "codecChecks": 34816,
+      "depth3Writes": 17687
+    },
+    "scrubBench": {
+      "originalMs": 0,
+      "optimizedMs": 0,
+      "exactBytes": 0,
+      "faultChecks": 0,
+      "zeroPredicateChecks": 18432
+    },
+    "roll": {
+      "scanned": 73542816,
+      "phaseChecks": 6600,
+      "scheduledDetected": 2540,
+      "accessDetected": 460,
+      "injected": 3000,
+      "corrected": 1500,
+      "rejected": 1500,
+      "maxLatency": 30,
+      "maxScheduledLatency": 30,
+      "latencyHist": [
+        0,
+        236,
+        113,
+        137,
+        122,
+        125,
+        123,
+        117,
+        90,
+        100,
+        118,
+        109,
+        88,
+        91,
+        91,
+        97,
+        99,
+        90,
+        92,
+        98,
+        84,
+        75,
+        77,
+        68,
+        81,
+        68,
+        84,
+        65,
+        90,
+        80,
+        92
+      ],
+      "peakPending": 300,
+      "maxTickScanMs": 363,
+      "minTickScanMs": 269,
+      "maxTickLoopMs": 443,
+      "scanMs": 54227,
+      "perTick": [
+        {
+          "tick": 1,
+          "words": 408556,
+          "scanMs": 307,
+          "pending": 16
+        },
+        {
+          "tick": 2,
+          "words": 408556,
+          "scanMs": 305,
+          "pending": 33
+        },
+        {
+          "tick": 3,
+          "words": 408558,
+          "scanMs": 320,
+          "pending": 47
+        },
+        {
+          "tick": 4,
+          "words": 408556,
+          "scanMs": 288,
+          "pending": 63
+        },
+        {
+          "tick": 5,
+          "words": 408558,
+          "scanMs": 297,
+          "pending": 78
+        },
+        {
+          "tick": 6,
+          "words": 408556,
+          "scanMs": 314,
+          "pending": 93
+        },
+        {
+          "tick": 7,
+          "words": 408556,
+          "scanMs": 291,
+          "pending": 108
+        },
+        {
+          "tick": 8,
+          "words": 408558,
+          "scanMs": 312,
+          "pending": 115
+        },
+        {
+          "tick": 9,
+          "words": 408556,
+          "scanMs": 288,
+          "pending": 129
+        },
+        {
+          "tick": 10,
+          "words": 408558,
+          "scanMs": 300,
+          "pending": 139
+        },
+        {
+          "tick": 11,
+          "words": 408556,
+          "scanMs": 281,
+          "pending": 151
+        },
+        {
+          "tick": 12,
+          "words": 408556,
+          "scanMs": 297,
+          "pending": 163
+        },
+        {
+          "tick": 13,
+          "words": 408558,
+          "scanMs": 313,
+          "pending": 174
+        },
+        {
+          "tick": 14,
+          "words": 408556,
+          "scanMs": 300,
+          "pending": 182
+        },
+        {
+          "tick": 15,
+          "words": 408774,
+          "scanMs": 334,
+          "pending": 183
+        },
+        {
+          "tick": 16,
+          "words": 408556,
+          "scanMs": 299,
+          "pending": 189
+        },
+        {
+          "tick": 17,
+          "words": 408556,
+          "scanMs": 312,
+          "pending": 203
+        },
+        {
+          "tick": 18,
+          "words": 408558,
+          "scanMs": 304,
+          "pending": 211
+        },
+        {
+          "tick": 19,
+          "words": 408556,
+          "scanMs": 323,
+          "pending": 221
+        },
+        {
+          "tick": 20,
+          "words": 408558,
+          "scanMs": 300,
+          "pending": 229
+        },
+        {
+          "tick": 21,
+          "words": 408556,
+          "scanMs": 290,
+          "pending": 231
+        },
+        {
+          "tick": 22,
+          "words": 408556,
+          "scanMs": 337,
+          "pending": 237
+        },
+        {
+          "tick": 23,
+          "words": 408558,
+          "scanMs": 293,
+          "pending": 239
+        },
+        {
+          "tick": 24,
+          "words": 408556,
+          "scanMs": 307,
+          "pending": 244
+        },
+        {
+          "tick": 25,
+          "words": 408558,
+          "scanMs": 317,
+          "pending": 251
+        },
+        {
+          "tick": 26,
+          "words": 408556,
+          "scanMs": 295,
+          "pending": 254
+        },
+        {
+          "tick": 27,
+          "words": 408556,
+          "scanMs": 299,
+          "pending": 261
+        },
+        {
+          "tick": 28,
+          "words": 408558,
+          "scanMs": 299,
+          "pending": 256
+        },
+        {
+          "tick": 29,
+          "words": 408556,
+          "scanMs": 321,
+          "pending": 257
+        },
+        {
+          "tick": 30,
+          "words": 408774,
+          "scanMs": 294,
+          "pending": 262
+        },
+        {
+          "tick": 31,
+          "words": 408556,
+          "scanMs": 303,
+          "pending": 261
+        },
+        {
+          "tick": 32,
+          "words": 408556,
+          "scanMs": 279,
+          "pending": 264
+        },
+        {
+          "tick": 33,
+          "words": 408558,
+          "scanMs": 307,
+          "pending": 254
+        },
+        {
+          "tick": 34,
+          "words": 408556,
+          "scanMs": 332,
+          "pending": 249
+        },
+        {
+          "tick": 35,
+          "words": 408558,
+          "scanMs": 290,
+          "pending": 241
+        },
+        {
+          "tick": 36,
+          "words": 408556,
+          "scanMs": 296,
+          "pending": 249
+        },
+        {
+          "tick": 37,
+          "words": 408556,
+          "scanMs": 312,
+          "pending": 259
+        },
+        {
+          "tick": 38,
+          "words": 408558,
+          "scanMs": 283,
+          "pending": 258
+        },
+        {
+          "tick": 39,
+          "words": 408556,
+          "scanMs": 275,
+          "pending": 255
+        },
+        {
+          "tick": 40,
+          "words": 408558,
+          "scanMs": 302,
+          "pending": 250
+        },
+        {
+          "tick": 41,
+          "words": 408556,
+          "scanMs": 290,
+          "pending": 249
+        },
+        {
+          "tick": 42,
+          "words": 408556,
+          "scanMs": 313,
+          "pending": 255
+        },
+        {
+          "tick": 43,
+          "words": 408558,
+          "scanMs": 318,
+          "pending": 263
+        },
+        {
+          "tick": 44,
+          "words": 408556,
+          "scanMs": 282,
+          "pending": 261
+        },
+        {
+          "tick": 45,
+          "words": 408774,
+          "scanMs": 288,
+          "pending": 253
+        },
+        {
+          "tick": 46,
+          "words": 408556,
+          "scanMs": 291,
+          "pending": 254
+        },
+        {
+          "tick": 47,
+          "words": 408556,
+          "scanMs": 300,
+          "pending": 258
+        },
+        {
+          "tick": 48,
+          "words": 408558,
+          "scanMs": 300,
+          "pending": 260
+        },
+        {
+          "tick": 49,
+          "words": 408556,
+          "scanMs": 299,
+          "pending": 254
+        },
+        {
+          "tick": 50,
+          "words": 408558,
+          "scanMs": 302,
+          "pending": 254
+        },
+        {
+          "tick": 51,
+          "words": 408556,
+          "scanMs": 363,
+          "pending": 251
+        },
+        {
+          "tick": 52,
+          "words": 408556,
+          "scanMs": 299,
+          "pending": 243
+        },
+        {
+          "tick": 53,
+          "words": 408558,
+          "scanMs": 298,
+          "pending": 245
+        },
+        {
+          "tick": 54,
+          "words": 408556,
+          "scanMs": 293,
+          "pending": 243
+        },
+        {
+          "tick": 55,
+          "words": 408558,
+          "scanMs": 288,
+          "pending": 248
+        },
+        {
+          "tick": 56,
+          "words": 408556,
+          "scanMs": 309,
+          "pending": 251
+        },
+        {
+          "tick": 57,
+          "words": 408556,
+          "scanMs": 300,
+          "pending": 252
+        },
+        {
+          "tick": 58,
+          "words": 408558,
+          "scanMs": 299,
+          "pending": 256
+        },
+        {
+          "tick": 59,
+          "words": 408556,
+          "scanMs": 280,
+          "pending": 254
+        },
+        {
+          "tick": 60,
+          "words": 408774,
+          "scanMs": 287,
+          "pending": 260
+        },
+        {
+          "tick": 61,
+          "words": 408556,
+          "scanMs": 298,
+          "pending": 257
+        },
+        {
+          "tick": 62,
+          "words": 408556,
+          "scanMs": 309,
+          "pending": 251
+        },
+        {
+          "tick": 63,
+          "words": 408558,
+          "scanMs": 274,
+          "pending": 251
+        },
+        {
+          "tick": 64,
+          "words": 408556,
+          "scanMs": 275,
+          "pending": 242
+        },
+        {
+          "tick": 65,
+          "words": 408558,
+          "scanMs": 287,
+          "pending": 237
+        },
+        {
+          "tick": 66,
+          "words": 408556,
+          "scanMs": 292,
+          "pending": 247
+        },
+        {
+          "tick": 67,
+          "words": 408556,
+          "scanMs": 289,
+          "pending": 246
+        },
+        {
+          "tick": 68,
+          "words": 408558,
+          "scanMs": 286,
+          "pending": 247
+        },
+        {
+          "tick": 69,
+          "words": 408556,
+          "scanMs": 295,
+          "pending": 240
+        },
+        {
+          "tick": 70,
+          "words": 408558,
+          "scanMs": 297,
+          "pending": 246
+        },
+        {
+          "tick": 71,
+          "words": 408556,
+          "scanMs": 276,
+          "pending": 246
+        },
+        {
+          "tick": 72,
+          "words": 408556,
+          "scanMs": 292,
+          "pending": 247
+        },
+        {
+          "tick": 73,
+          "words": 408558,
+          "scanMs": 288,
+          "pending": 244
+        },
+        {
+          "tick": 74,
+          "words": 408556,
+          "scanMs": 282,
+          "pending": 235
+        },
+        {
+          "tick": 75,
+          "words": 408774,
+          "scanMs": 294,
+          "pending": 234
+        },
+        {
+          "tick": 76,
+          "words": 408556,
+          "scanMs": 290,
+          "pending": 232
+        },
+        {
+          "tick": 77,
+          "words": 408556,
+          "scanMs": 293,
+          "pending": 238
+        },
+        {
+          "tick": 78,
+          "words": 408558,
+          "scanMs": 280,
+          "pending": 235
+        },
+        {
+          "tick": 79,
+          "words": 408556,
+          "scanMs": 281,
+          "pending": 241
+        },
+        {
+          "tick": 80,
+          "words": 408558,
+          "scanMs": 282,
+          "pending": 237
+        },
+        {
+          "tick": 81,
+          "words": 408556,
+          "scanMs": 285,
+          "pending": 237
+        },
+        {
+          "tick": 82,
+          "words": 408556,
+          "scanMs": 296,
+          "pending": 237
+        },
+        {
+          "tick": 83,
+          "words": 408558,
+          "scanMs": 306,
+          "pending": 238
+        },
+        {
+          "tick": 84,
+          "words": 408556,
+          "scanMs": 296,
+          "pending": 242
+        },
+        {
+          "tick": 85,
+          "words": 408558,
+          "scanMs": 313,
+          "pending": 234
+        },
+        {
+          "tick": 86,
+          "words": 408556,
+          "scanMs": 288,
+          "pending": 236
+        },
+        {
+          "tick": 87,
+          "words": 408556,
+          "scanMs": 311,
+          "pending": 240
+        },
+        {
+          "tick": 88,
+          "words": 408558,
+          "scanMs": 312,
+          "pending": 241
+        },
+        {
+          "tick": 89,
+          "words": 408556,
+          "scanMs": 307,
+          "pending": 243
+        },
+        {
+          "tick": 90,
+          "words": 408774,
+          "scanMs": 338,
+          "pending": 249
+        },
+        {
+          "tick": 91,
+          "words": 408556,
+          "scanMs": 290,
+          "pending": 252
+        },
+        {
+          "tick": 92,
+          "words": 408556,
+          "scanMs": 285,
+          "pending": 245
+        },
+        {
+          "tick": 93,
+          "words": 408558,
+          "scanMs": 324,
+          "pending": 243
+        },
+        {
+          "tick": 94,
+          "words": 408556,
+          "scanMs": 302,
+          "pending": 248
+        },
+        {
+          "tick": 95,
+          "words": 408558,
+          "scanMs": 309,
+          "pending": 251
+        },
+        {
+          "tick": 96,
+          "words": 408556,
+          "scanMs": 309,
+          "pending": 249
+        },
+        {
+          "tick": 97,
+          "words": 408556,
+          "scanMs": 301,
+          "pending": 252
+        },
+        {
+          "tick": 98,
+          "words": 408558,
+          "scanMs": 302,
+          "pending": 251
+        },
+        {
+          "tick": 99,
+          "words": 408556,
+          "scanMs": 291,
+          "pending": 249
+        },
+        {
+          "tick": 100,
+          "words": 408558,
+          "scanMs": 299,
+          "pending": 243
+        },
+        {
+          "tick": 101,
+          "words": 408556,
+          "scanMs": 304,
+          "pending": 243
+        },
+        {
+          "tick": 102,
+          "words": 408556,
+          "scanMs": 304,
+          "pending": 247
+        },
+        {
+          "tick": 103,
+          "words": 408558,
+          "scanMs": 297,
+          "pending": 250
+        },
+        {
+          "tick": 104,
+          "words": 408556,
+          "scanMs": 314,
+          "pending": 251
+        },
+        {
+          "tick": 105,
+          "words": 408774,
+          "scanMs": 318,
+          "pending": 262
+        },
+        {
+          "tick": 106,
+          "words": 408556,
+          "scanMs": 304,
+          "pending": 267
+        },
+        {
+          "tick": 107,
+          "words": 408556,
+          "scanMs": 294,
+          "pending": 268
+        },
+        {
+          "tick": 108,
+          "words": 408558,
+          "scanMs": 319,
+          "pending": 270
+        },
+        {
+          "tick": 109,
+          "words": 408556,
+          "scanMs": 285,
+          "pending": 273
+        },
+        {
+          "tick": 110,
+          "words": 408558,
+          "scanMs": 269,
+          "pending": 271
+        },
+        {
+          "tick": 111,
+          "words": 408556,
+          "scanMs": 280,
+          "pending": 271
+        },
+        {
+          "tick": 112,
+          "words": 408556,
+          "scanMs": 302,
+          "pending": 272
+        },
+        {
+          "tick": 113,
+          "words": 408558,
+          "scanMs": 300,
+          "pending": 275
+        },
+        {
+          "tick": 114,
+          "words": 408556,
+          "scanMs": 310,
+          "pending": 272
+        },
+        {
+          "tick": 115,
+          "words": 408558,
+          "scanMs": 303,
+          "pending": 280
+        },
+        {
+          "tick": 116,
+          "words": 408556,
+          "scanMs": 288,
+          "pending": 273
+        },
+        {
+          "tick": 117,
+          "words": 408556,
+          "scanMs": 292,
+          "pending": 269
+        },
+        {
+          "tick": 118,
+          "words": 408558,
+          "scanMs": 275,
+          "pending": 272
+        },
+        {
+          "tick": 119,
+          "words": 408556,
+          "scanMs": 318,
+          "pending": 270
+        },
+        {
+          "tick": 120,
+          "words": 408774,
+          "scanMs": 310,
+          "pending": 266
+        },
+        {
+          "tick": 121,
+          "words": 408556,
+          "scanMs": 289,
+          "pending": 259
+        },
+        {
+          "tick": 122,
+          "words": 408556,
+          "scanMs": 303,
+          "pending": 251
+        },
+        {
+          "tick": 123,
+          "words": 408558,
+          "scanMs": 314,
+          "pending": 252
+        },
+        {
+          "tick": 124,
+          "words": 408556,
+          "scanMs": 283,
+          "pending": 250
+        },
+        {
+          "tick": 125,
+          "words": 408558,
+          "scanMs": 285,
+          "pending": 249
+        },
+        {
+          "tick": 126,
+          "words": 408556,
+          "scanMs": 300,
+          "pending": 256
+        },
+        {
+          "tick": 127,
+          "words": 408556,
+          "scanMs": 308,
+          "pending": 259
+        },
+        {
+          "tick": 128,
+          "words": 408558,
+          "scanMs": 305,
+          "pending": 255
+        },
+        {
+          "tick": 129,
+          "words": 408556,
+          "scanMs": 311,
+          "pending": 256
+        },
+        {
+          "tick": 130,
+          "words": 408558,
+          "scanMs": 303,
+          "pending": 261
+        },
+        {
+          "tick": 131,
+          "words": 408556,
+          "scanMs": 319,
+          "pending": 265
+        },
+        {
+          "tick": 132,
+          "words": 408556,
+          "scanMs": 320,
+          "pending": 262
+        },
+        {
+          "tick": 133,
+          "words": 408558,
+          "scanMs": 275,
+          "pending": 252
+        },
+        {
+          "tick": 134,
+          "words": 408556,
+          "scanMs": 287,
+          "pending": 253
+        },
+        {
+          "tick": 135,
+          "words": 408774,
+          "scanMs": 291,
+          "pending": 255
+        },
+        {
+          "tick": 136,
+          "words": 408556,
+          "scanMs": 298,
+          "pending": 260
+        },
+        {
+          "tick": 137,
+          "words": 408556,
+          "scanMs": 296,
+          "pending": 258
+        },
+        {
+          "tick": 138,
+          "words": 408558,
+          "scanMs": 296,
+          "pending": 254
+        },
+        {
+          "tick": 139,
+          "words": 408556,
+          "scanMs": 322,
+          "pending": 254
+        },
+        {
+          "tick": 140,
+          "words": 408558,
+          "scanMs": 298,
+          "pending": 247
+        },
+        {
+          "tick": 141,
+          "words": 408556,
+          "scanMs": 311,
+          "pending": 248
+        },
+        {
+          "tick": 142,
+          "words": 408556,
+          "scanMs": 278,
+          "pending": 244
+        },
+        {
+          "tick": 143,
+          "words": 408558,
+          "scanMs": 298,
+          "pending": 244
+        },
+        {
+          "tick": 144,
+          "words": 408556,
+          "scanMs": 286,
+          "pending": 246
+        },
+        {
+          "tick": 145,
+          "words": 408558,
+          "scanMs": 302,
+          "pending": 248
+        },
+        {
+          "tick": 146,
+          "words": 408556,
+          "scanMs": 290,
+          "pending": 251
+        },
+        {
+          "tick": 147,
+          "words": 408556,
+          "scanMs": 301,
+          "pending": 248
+        },
+        {
+          "tick": 148,
+          "words": 408558,
+          "scanMs": 323,
+          "pending": 247
+        },
+        {
+          "tick": 149,
+          "words": 408556,
+          "scanMs": 297,
+          "pending": 248
+        },
+        {
+          "tick": 150,
+          "words": 408774,
+          "scanMs": 316,
+          "pending": 243
+        },
+        {
+          "tick": 151,
+          "words": 408556,
+          "scanMs": 302,
+          "pending": 230
+        },
+        {
+          "tick": 152,
+          "words": 408556,
+          "scanMs": 321,
+          "pending": 212
+        },
+        {
+          "tick": 153,
+          "words": 408558,
+          "scanMs": 277,
+          "pending": 202
+        },
+        {
+          "tick": 154,
+          "words": 408556,
+          "scanMs": 306,
+          "pending": 193
+        },
+        {
+          "tick": 155,
+          "words": 408558,
+          "scanMs": 297,
+          "pending": 178
+        },
+        {
+          "tick": 156,
+          "words": 408556,
+          "scanMs": 331,
+          "pending": 169
+        },
+        {
+          "tick": 157,
+          "words": 408556,
+          "scanMs": 335,
+          "pending": 150
+        },
+        {
+          "tick": 158,
+          "words": 408558,
+          "scanMs": 309,
+          "pending": 133
+        },
+        {
+          "tick": 159,
+          "words": 408556,
+          "scanMs": 325,
+          "pending": 124
+        },
+        {
+          "tick": 160,
+          "words": 408558,
+          "scanMs": 326,
+          "pending": 108
+        },
+        {
+          "tick": 161,
+          "words": 408556,
+          "scanMs": 293,
+          "pending": 102
+        },
+        {
+          "tick": 162,
+          "words": 408556,
+          "scanMs": 282,
+          "pending": 95
+        },
+        {
+          "tick": 163,
+          "words": 408558,
+          "scanMs": 332,
+          "pending": 88
+        },
+        {
+          "tick": 164,
+          "words": 408556,
+          "scanMs": 315,
+          "pending": 72
+        },
+        {
+          "tick": 165,
+          "words": 408774,
+          "scanMs": 314,
+          "pending": 60
+        },
+        {
+          "tick": 166,
+          "words": 408556,
+          "scanMs": 315,
+          "pending": 51
+        },
+        {
+          "tick": 167,
+          "words": 408556,
+          "scanMs": 319,
+          "pending": 43
+        },
+        {
+          "tick": 168,
+          "words": 408558,
+          "scanMs": 333,
+          "pending": 38
+        },
+        {
+          "tick": 169,
+          "words": 408556,
+          "scanMs": 320,
+          "pending": 32
+        },
+        {
+          "tick": 170,
+          "words": 408558,
+          "scanMs": 287,
+          "pending": 28
+        },
+        {
+          "tick": 171,
+          "words": 408556,
+          "scanMs": 315,
+          "pending": 24
+        },
+        {
+          "tick": 172,
+          "words": 408556,
+          "scanMs": 324,
+          "pending": 17
+        },
+        {
+          "tick": 173,
+          "words": 408558,
+          "scanMs": 310,
+          "pending": 13
+        },
+        {
+          "tick": 174,
+          "words": 408556,
+          "scanMs": 298,
+          "pending": 9
+        },
+        {
+          "tick": 175,
+          "words": 408558,
+          "scanMs": 316,
+          "pending": 7
+        },
+        {
+          "tick": 176,
+          "words": 408556,
+          "scanMs": 288,
+          "pending": 4
+        },
+        {
+          "tick": 177,
+          "words": 408556,
+          "scanMs": 293,
+          "pending": 3
+        },
+        {
+          "tick": 178,
+          "words": 408558,
+          "scanMs": 304,
+          "pending": 0
+        },
+        {
+          "tick": 179,
+          "words": 408556,
+          "scanMs": 298,
+          "pending": 0
+        },
+        {
+          "tick": 180,
+          "words": 408774,
+          "scanMs": 312,
+          "pending": 0
+        }
+      ],
+      "injectedAccessFixtures": 2,
+      "cleanCoverage": 12257136
+    },
+    "scaleBench": {
+      "openingVectors": 6033096,
+      "bulkChartChecks": 0,
+      "bulkParityChecks": 0,
+      "referenceDeltaUpdates": 0,
+      "referencePointReads": 0,
+      "deepHostsTouched": 216
+    },
+    "timing": {
+      "setupMs": 58623,
+      "loopMs": 68443,
+      "referencePropagationMs": 0,
+      "fullAuditMs": 0,
+      "scrubMs": 54234,
+      "eventLoopMs": 14192
+    },
+    "checkpoints": [
+      {
+        "tick": 30,
+        "transactions": 6510,
+        "events": 6480,
+        "seams": 30,
+        "pending": 282,
+        "detected": 338,
+        "coverage": 12257136
+      },
+      {
+        "tick": 60,
+        "transactions": 13020,
+        "events": 12960,
+        "seams": 60,
+        "pending": 280,
+        "detected": 940,
+        "coverage": 24514272
+      },
+      {
+        "tick": 90,
+        "transactions": 19530,
+        "events": 19440,
+        "seams": 90,
+        "pending": 269,
+        "detected": 1551,
+        "coverage": 36771408
+      },
+      {
+        "tick": 120,
+        "transactions": 26040,
+        "events": 25920,
+        "seams": 120,
+        "pending": 286,
+        "detected": 2134,
+        "coverage": 49028544
+      },
+      {
+        "tick": 150,
+        "transactions": 32550,
+        "events": 32400,
+        "seams": 150,
+        "pending": 243,
+        "detected": 2757,
+        "coverage": 61285680
+      },
+      {
+        "tick": 180,
+        "transactions": 39060,
+        "events": 38880,
+        "seams": 180,
+        "pending": 0,
+        "detected": 3000,
+        "coverage": 73542816
+      }
+    ],
+    "roots": 216,
+    "depth1": 0,
+    "depth2": 0,
+    "depth3": 216,
+    "nodes": 6033096,
+    "registered": 25920,
+    "transit": 25920,
+    "oriented": 777600,
+    "momentCoefficients": 96529536,
+    "payload": 98438976,
+    "metadata": 6033096,
+    "actualRetainedBytes": 208371312,
+    "ecc": {
+      "singleSyndromes": 493,
+      "doubleSyndromes": 114376,
+      "scans": 76548891,
+      "corrected": 4504,
+      "rejected": 3621,
+      "trustedRestores": 1500,
+      "transactions": 0,
+      "interruptions": 0,
+      "redo": 0,
+      "repeatedRecovery": 0,
+      "postimageChecks": 0,
+      "preJournalResends": 0,
+      "checkSymbolFaults": 0,
+      "protectedBytes": 205125264,
+      "peakJournalBytes": 0
+    },
+    "assembly": {
+      "transactions": 39060,
+      "interruptions": 32531,
+      "preJournalResends": 6497,
+      "redo": 32531,
+      "repeatRecovery": 39060,
+      "postimageChecks": 7140374,
+      "peakJournalBytes": 731,
+      "scalarBlocks": 82944,
+      "allFieldScans": 73542816,
+      "scalarSingles": 0,
+      "scalarDoubles": 0,
+      "momentSingles": 0,
+      "momentDoubles": 0,
+      "epochRejects": 1346,
+      "journalSingles": 3004,
+      "journalDoubles": 2121,
+      "journalResends": 2121
+    },
+    "oddStats": {
+      "shellPoints": 1200,
+      "residueFibres": 120,
+      "coreFamilies": 5,
+      "geometryChecks": 2400,
+      "chartChecks": 3000,
+      "fullChecks": 0,
+      "eventReads": 38880,
+      "eventWrites": 38880,
+      "singles": 0,
+      "doubles": 0,
+      "oracleTransport": 0
+    },
+    "signedSeam": {
+      "relativeChecks": 6480,
+      "pairChecks": 2700,
+      "eligible": 180,
+      "ineligible": 2520,
+      "exactScalarChecks": 180,
+      "frameChecks": 720,
+      "lineageChecks": 720,
+      "exchanges": 180,
+      "scalarChecks": 0,
+      "nontrivialExchanges": 174,
+      "phaseCensus": [
+        36,
+        36,
+        72,
+        36,
+        0
+      ],
+      "wrongBandRejects": 180,
+      "wrongPolarityRejects": 180,
+      "relativeReturnChecks": 144
+    },
+    "seamConfig": {
+      "conf": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "bands": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "pol": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "planeGenerators": [
+        [
+          74,
+          79
+        ],
+        [
+          75,
+          78
+        ],
+        [
+          82,
+          87
+        ],
+        [
+          83,
+          86
+        ],
+        [
+          90,
+          95
+        ],
+        [
+          91,
+          94
+        ]
+      ],
+      "selectedHosts": [
+        11,
+        2237,
+        4343,
+        6569,
+        8675,
+        10901
+      ]
+    },
+    "oddPayload": 1080000,
+    "oddBytes": 1836000,
+    "routeCensus": {
+      "30": 540,
+      "90": 36,
+      "180": 36
+    },
+    "counts": {
+      "routeChecks": 25920,
+      "h6Checks": 25920,
+      "rootChecks": 38880,
+      "fieldChecks": 0,
+      "momentChecks": 0,
+      "eventChecks": 0,
+      "collectiveChecks": 0,
+      "quarterChecks": 1600,
+      "sheetCrossings": 15768,
+      "events": 38880,
+      "localWrites": 38880,
+      "chartUpdates": 131651,
+      "jumps": 272565,
+      "chartReads": 312583,
+      "eagerSteps": 0,
+      "signControls": 18183,
+      "stationaryControls": 0,
+      "routeControls": 10368
+    },
+    "sourceBlobs": {
+      "rtl": "b3dd431d3f6f8cdbee7078b5c7d64dbb19a1e775",
+      "seams": "a89433bdaadffcf6170affbb896b30dd17047127",
+      "perm": "39e0c5bc1967571d83486e7ff22c2bb1db7d44a9",
+      "vertices": "1d095c6cdc2790c1bc85e93f66e400952f2f2291"
+    },
+    "fingerprints": [
+      [
+        44064,
+        670230440,
+        643088444
+      ],
+      [
+        44064,
+        1183393415,
+        590117697
+      ],
+      [
+        1321920,
+        2031354466,
+        4098731082
+      ],
+      [
+        949654,
+        2035980217,
+        3157179545
+      ],
+      [
+        949654,
+        568142053,
+        1518590043
+      ],
+      [
+        949654,
+        1537788346,
+        1643516202
+      ],
+      [
+        949654,
+        3947244749,
+        4069234029
+      ],
+      [
+        949654,
+        1703130500,
+        775563132
+      ],
+      [
+        949654,
+        1235567165,
+        39621825
+      ],
+      [
+        949654,
+        2832077992,
+        2663288030
+      ],
+      [
+        949654,
+        3054058201,
+        2799344119
+      ],
+      [
+        949654,
+        1203340411,
+        3825033773
+      ],
+      [
+        949654,
+        2391425659,
+        3408550697
+      ],
+      [
+        949654,
+        3572329540,
+        2470143596
+      ],
+      [
+        949654,
+        3506468693,
+        3198633331
+      ],
+      [
+        949654,
+        2791587159,
+        3128921035
+      ],
+      [
+        949654,
+        271657058,
+        3262879670
+      ],
+      [
+        949654,
+        1567852875,
+        1271928405
+      ],
+      [
+        949654,
+        15516456,
+        1157632052
+      ],
+      [
+        949654,
+        615043611,
+        2957197945
+      ],
+      [
+        949654,
+        3358299488,
+        632575984
+      ],
+      [
+        949654,
+        2021239469,
+        1646803555
+      ],
+      [
+        949654,
+        2151151508,
+        3350317736
+      ],
+      [
+        949654,
+        1547979626,
+        1835715004
+      ],
+      [
+        949654,
+        1475403047,
+        4264515779
+      ],
+      [
+        949654,
+        1257755564,
+        3265276108
+      ],
+      [
+        949654,
+        3427810410,
+        3188925856
+      ],
+      [
+        949654,
+        329562170,
+        1402753036
+      ],
+      [
+        949654,
+        1289700952,
+        2262731418
+      ],
+      [
+        949654,
+        89678145,
+        1772324719
+      ],
+      [
+        949654,
+        2350401960,
+        1782148384
+      ],
+      [
+        949654,
+        1563517025,
+        1246808395
+      ],
+      [
+        949654,
+        4255747237,
+        1628265769
+      ],
+      [
+        949654,
+        3775727843,
+        871721349
+      ],
+      [
+        949654,
+        2025641474,
+        4049906352
+      ],
+      [
+        949654,
+        1267909519,
+        338784697
+      ],
+      [
+        949654,
+        533008904,
+        2873706570
+      ],
+      [
+        949654,
+        1151825057,
+        4223619415
+      ],
+      [
+        949654,
+        3177393430,
+        4096524024
+      ],
+      [
+        949654,
+        175198661,
+        2179532939
+      ],
+      [
+        949654,
+        3692325117,
+        474172685
+      ],
+      [
+        949654,
+        3689032988,
+        2816988098
+      ],
+      [
+        949654,
+        2654472876,
+        27589754
+      ],
+      [
+        949654,
+        2793116256,
+        2049515340
+      ],
+      [
+        949654,
+        2140395509,
+        3707641525
+      ],
+      [
+        949654,
+        3831261457,
+        3831860233
+      ],
+      [
+        949654,
+        2351846568,
+        2855296718
+      ],
+      [
+        949654,
+        2901646003,
+        3866424951
+      ],
+      [
+        949654,
+        558359119,
+        1071628477
+      ],
+      [
+        949654,
+        3702455655,
+        2323487065
+      ],
+      [
+        949654,
+        2873664084,
+        2975638060
+      ],
+      [
+        949654,
+        1521766587,
+        1226735187
+      ],
+      [
+        949654,
+        1419147182,
+        3757443596
+      ],
+      [
+        949654,
+        1531063361,
+        2907592455
+      ],
+      [
+        949654,
+        3658593547,
+        3206763601
+      ],
+      [
+        949654,
+        1522985191,
+        2656715993
+      ],
+      [
+        949654,
+        4001570235,
+        3146289983
+      ],
+      [
+        949654,
+        1177789748,
+        1153758286
+      ],
+      [
+        949654,
+        218175043,
+        1763833193
+      ],
+      [
+        949654,
+        3406556109,
+        634823143
+      ],
+      [
+        949654,
+        592809880,
+        318047646
+      ],
+      [
+        949654,
+        2170384215,
+        2662664549
+      ],
+      [
+        949654,
+        139121102,
+        3292167898
+      ],
+      [
+        949654,
+        1123169158,
+        143108314
+      ],
+      [
+        949654,
+        2701531117,
+        869094919
+      ],
+      [
+        949654,
+        1808165437,
+        312255407
+      ],
+      [
+        949654,
+        924521420,
+        2152037170
+      ],
+      [
+        949654,
+        3473146334,
+        3522953674
+      ],
+      [
+        949654,
+        1433492096,
+        343090016
+      ],
+      [
+        949654,
+        2690527594,
+        453315972
+      ],
+      [
+        949654,
+        1243116223,
+        3232986911
+      ],
+      [
+        949654,
+        3643310477,
+        541859693
+      ],
+      [
+        949654,
+        2160961590,
+        705073180
+      ],
+      [
+        949654,
+        2369707834,
+        1187228104
+      ],
+      [
+        949654,
+        1266932918,
+        2833867462
+      ],
+      [
+        949654,
+        1958305531,
+        2220754311
+      ],
+      [
+        949654,
+        4027450333,
+        3908759235
+      ],
+      [
+        949654,
+        31600361,
+        1984929889
+      ],
+      [
+        949654,
+        4061277034,
+        1035649140
+      ],
+      [
+        949654,
+        906651550,
+        2479055782
+      ],
+      [
+        949654,
+        247094394,
+        4012655602
+      ],
+      [
+        949654,
+        2663458360,
+        3613626586
+      ],
+      [
+        949654,
+        3005668198,
+        14025224
+      ],
+      [
+        949654,
+        514566217,
+        858099761
+      ],
+      [
+        949654,
+        552364542,
+        381065302
+      ],
+      [
+        949654,
+        2917655690,
+        3819250522
+      ],
+      [
+        949654,
+        805737934,
+        2739712558
+      ],
+      [
+        949654,
+        2129544628,
+        1022274380
+      ],
+      [
+        949654,
+        1636898956,
+        4152885932
+      ],
+      [
+        949654,
+        3756186623,
+        2577777363
+      ],
+      [
+        949654,
+        1660983635,
+        3016474641
+      ],
+      [
+        949654,
+        3003186298,
+        2770504944
+      ],
+      [
+        949654,
+        89351812,
+        1832513534
+      ],
+      [
+        949654,
+        3322034742,
+        203581322
+      ],
+      [
+        949654,
+        2446572131,
+        200618349
+      ],
+      [
+        949654,
+        4089629402,
+        177744670
+      ],
+      [
+        949654,
+        801622035,
+        1146451515
+      ],
+      [
+        949654,
+        900919438,
+        1471353424
+      ],
+      [
+        949654,
+        867064779,
+        3778277691
+      ],
+      [
+        949654,
+        3061489395,
+        2244027409
+      ],
+      [
+        949654,
+        873463245,
+        341599447
+      ],
+      [
+        949654,
+        745442769,
+        1537016975
+      ],
+      [
+        949654,
+        1443598785,
+        2144640789
+      ],
+      [
+        949654,
+        1144738566,
+        1431435632
+      ],
+      [
+        949654,
+        751083036,
+        881470002
+      ],
+      [
+        949654,
+        262335959,
+        1037635471
+      ],
+      [
+        949654,
+        53347638,
+        4195709196
+      ],
+      [
+        949654,
+        2000200828,
+        1038713096
+      ],
+      [
+        949654,
+        3319315934,
+        2652203818
+      ],
+      [
+        949654,
+        2061148644,
+        1498615030
+      ],
+      [
+        949654,
+        789434023,
+        2180078205
+      ],
+      [
+        949654,
+        1297363048,
+        1486420950
+      ],
+      [
+        949654,
+        1728540970,
+        1333563606
+      ],
+      [
+        949654,
+        292426261,
+        4253420117
+      ],
+      [
+        949654,
+        3158262650,
+        3020670918
+      ],
+      [
+        949654,
+        683320536,
+        4219511274
+      ],
+      [
+        949654,
+        3063928769,
+        2036109809
+      ],
+      [
+        949654,
+        1666242094,
+        1444180586
+      ],
+      [
+        949654,
+        3287098932,
+        292856908
+      ],
+      [
+        949654,
+        3927211225,
+        2035045631
+      ],
+      [
+        949654,
+        2788687110,
+        2543559632
+      ],
+      [
+        949654,
+        2884716003,
+        1464959203
+      ],
+      [
+        949654,
+        3363016292,
+        3824635462
+      ],
+      [
+        949654,
+        2413543654,
+        2487033980
+      ],
+      [
+        949654,
+        1693399216,
+        2373599718
+      ],
+      [
+        949654,
+        3756484116,
+        2353547384
+      ],
+      [
+        949654,
+        3495859342,
+        2074079276
+      ],
+      [
+        949654,
+        2941825534,
+        2621020656
+      ],
+      [
+        949654,
+        2447251900,
+        1433734354
+      ],
+      [
+        949654,
+        3793942162,
+        3193079642
+      ],
+      [
+        949654,
+        4143083421,
+        1790123629
+      ],
+      [
+        949654,
+        4010826399,
+        742742297
+      ],
+      [
+        949654,
+        1565873265,
+        3458568657
+      ],
+      [
+        949654,
+        91820709,
+        776950269
+      ],
+      [
+        949654,
+        4123875572,
+        2406187370
+      ],
+      [
+        949654,
+        352938623,
+        2550496903
+      ],
+      [
+        949654,
+        876964292,
+        2953308458
+      ],
+      [
+        949654,
+        388218922,
+        3775954312
+      ],
+      [
+        949654,
+        1827436397,
+        499992929
+      ],
+      [
+        949654,
+        1659395703,
+        1601492031
+      ],
+      [
+        949654,
+        1029709123,
+        1207697891
+      ],
+      [
+        949654,
+        3710689247,
+        2193567343
+      ],
+      [
+        949654,
+        2102978738,
+        3841306642
+      ],
+      [
+        949654,
+        315674565,
+        1425022121
+      ],
+      [
+        949654,
+        1472746001,
+        1122104485
+      ],
+      [
+        949654,
+        4252944552,
+        2651171534
+      ],
+      [
+        949654,
+        34482650,
+        1676495526
+      ],
+      [
+        949654,
+        697896694,
+        1649902894
+      ],
+      [
+        949654,
+        2451696137,
+        46508937
+      ],
+      [
+        949654,
+        3141960298,
+        1913472510
+      ],
+      [
+        949654,
+        1173812027,
+        3479283633
+      ],
+      [
+        949654,
+        2178457346,
+        2295034084
+      ],
+      [
+        949654,
+        2344520890,
+        654286846
+      ],
+      [
+        949654,
+        392470658,
+        801358746
+      ],
+      [
+        949654,
+        164277806,
+        2922046856
+      ],
+      [
+        949654,
+        920016896,
+        862045180
+      ],
+      [
+        949654,
+        3486733487,
+        614380189
+      ],
+      [
+        949654,
+        97282621,
+        986081413
+      ],
+      [
+        949654,
+        120871262,
+        1355707140
+      ],
+      [
+        949654,
+        4075734007,
+        3513112177
+      ],
+      [
+        949654,
+        79055234,
+        787688682
+      ],
+      [
+        949654,
+        3654659095,
+        1331885237
+      ],
+      [
+        949654,
+        1388343602,
+        2273918794
+      ],
+      [
+        949654,
+        1614742781,
+        1693151735
+      ],
+      [
+        949654,
+        3240381262,
+        3339564550
+      ],
+      [
+        949654,
+        4221369813,
+        1552214773
+      ],
+      [
+        949654,
+        1065379719,
+        158070121
+      ],
+      [
+        949654,
+        2355434180,
+        3807033984
+      ],
+      [
+        949654,
+        1023002578,
+        284984226
+      ],
+      [
+        949654,
+        2748912998,
+        3565812156
+      ],
+      [
+        949654,
+        33007546,
+        1850465426
+      ],
+      [
+        949654,
+        3835132882,
+        2645473972
+      ],
+      [
+        949654,
+        1339774648,
+        3915593060
+      ],
+      [
+        949654,
+        1296043960,
+        381962818
+      ],
+      [
+        949654,
+        473440345,
+        213829337
+      ],
+      [
+        949654,
+        3955625998,
+        1163535612
+      ],
+      [
+        949654,
+        3597277673,
+        1562466913
+      ],
+      [
+        949654,
+        3783547537,
+        3148775975
+      ],
+      [
+        949654,
+        1814924320,
+        240109580
+      ],
+      [
+        949654,
+        2613837738,
+        3502188806
+      ],
+      [
+        949654,
+        3180017624,
+        3823844834
+      ],
+      [
+        949654,
+        2847554530,
+        3292878432
+      ],
+      [
+        949654,
+        2358558386,
+        2309678784
+      ],
+      [
+        949654,
+        3204862687,
+        2189506337
+      ],
+      [
+        949654,
+        1148042385,
+        2278409201
+      ],
+      [
+        949654,
+        4122749634,
+        3846139008
+      ],
+      [
+        949654,
+        1847669502,
+        866920658
+      ],
+      [
+        949654,
+        2621823897,
+        1505958751
+      ],
+      [
+        949654,
+        3004850490,
+        10456226
+      ],
+      [
+        949654,
+        3183003494,
+        2968821826
+      ],
+      [
+        949654,
+        3125985432,
+        489081264
+      ],
+      [
+        949654,
+        1394209548,
+        3974450542
+      ],
+      [
+        949654,
+        943321841,
+        2939147137
+      ],
+      [
+        949654,
+        3606636659,
+        754441535
+      ],
+      [
+        949654,
+        1368882569,
+        1112639077
+      ],
+      [
+        949654,
+        1132986891,
+        1398705203
+      ],
+      [
+        949654,
+        581896292,
+        1368083852
+      ],
+      [
+        949654,
+        2597409958,
+        2257916886
+      ],
+      [
+        949654,
+        1893881135,
+        1524844145
+      ],
+      [
+        949654,
+        1814249440,
+        87443210
+      ],
+      [
+        949654,
+        1668051392,
+        419971424
+      ],
+      [
+        949654,
+        4074090342,
+        927962480
+      ],
+      [
+        949654,
+        3051197171,
+        1225234483
+      ],
+      [
+        949654,
+        2942225275,
+        1845736139
+      ],
+      [
+        949654,
+        3198080388,
+        44628722
+      ],
+      [
+        949654,
+        1186099542,
+        2834487840
+      ],
+      [
+        949654,
+        3095104419,
+        1838149577
+      ],
+      [
+        949654,
+        2524883444,
+        91375984
+      ],
+      [
+        949654,
+        3417466753,
+        1272187185
+      ],
+      [
+        949654,
+        3447159817,
+        167887667
+      ],
+      [
+        949654,
+        2307361495,
+        2292024739
+      ],
+      [
+        949654,
+        753804999,
+        3629137621
+      ],
+      [
+        949654,
+        2144103273,
+        3751996879
+      ],
+      [
+        949654,
+        1377753687,
+        2121135687
+      ],
+      [
+        949654,
+        4070551390,
+        2378084786
+      ],
+      [
+        949654,
+        2576760965,
+        2793124319
+      ],
+      [
+        949654,
+        2137818078,
+        3261454654
+      ],
+      [
+        949654,
+        616761492,
+        2661643830
+      ],
+      [
+        949654,
+        32202416,
+        2070622472
+      ],
+      [
+        1836000,
+        1826098333,
+        4203254415
+      ]
+    ],
+    "phase": [
+      [
+        1,
+        39,
+        31,
+        36
+      ],
+      [
+        1,
+        38,
+        27,
+        37
+      ],
+      [
+        1,
+        47,
+        39,
+        44
+      ],
+      [
+        1,
+        46,
+        35,
+        45
+      ],
+      [
+        1,
+        3,
+        39,
+        37
+      ],
+      [
+        1,
+        2,
+        37,
+        39
+      ]
+    ],
+    "rootsFinal": [
+      11,
+      168,
+      325,
+      362,
+      519,
+      676,
+      833,
+      870,
+      1027,
+      1184,
+      1221,
+      1378,
+      1535,
+      1572,
+      1729,
+      1886,
+      1923,
+      2080,
+      2237,
+      2394,
+      2431,
+      2588,
+      2745,
+      2782,
+      2939,
+      3096,
+      3133,
+      3290,
+      3447,
+      3484,
+      3641,
+      3798,
+      3955,
+      3992,
+      4149,
+      4306,
+      4343,
+      4500,
+      4657,
+      4694,
+      4851,
+      5008,
+      5045,
+      5202,
+      5359,
+      5516,
+      5553,
+      5710,
+      5867,
+      5904,
+      6061,
+      6218,
+      6255,
+      6412,
+      6569,
+      6606,
+      6763,
+      6920,
+      7077,
+      7114,
+      7271,
+      7428,
+      7465,
+      7622,
+      7779,
+      7816,
+      7973,
+      8130,
+      8167,
+      8324,
+      8481,
+      8638,
+      8675,
+      8832,
+      8989,
+      9026,
+      9183,
+      9340,
+      9377,
+      9534,
+      9691,
+      9728,
+      9885,
+      10042,
+      10199,
+      10236,
+      10393,
+      10550,
+      10587,
+      10744,
+      10901,
+      10938,
+      11095,
+      11252,
+      11289,
+      11446,
+      11603,
+      11640,
+      11797,
+      11954,
+      12111,
+      12148,
+      12305,
+      12462,
+      12499,
+      12656,
+      12813,
+      12850,
+      13007,
+      13164,
+      13201,
+      13358,
+      13515,
+      13672,
+      13709,
+      13866,
+      14023,
+      14060,
+      14217,
+      14374,
+      14411,
+      14568,
+      14725,
+      14762,
+      14919,
+      15076,
+      15233,
+      15270,
+      15427,
+      15584,
+      15621,
+      15778,
+      15935,
+      15972,
+      16129,
+      16286,
+      16323,
+      16480,
+      16637,
+      16794,
+      16831,
+      16988,
+      17145,
+      17182,
+      17339,
+      17496,
+      17533,
+      17690,
+      17847,
+      17884,
+      18041,
+      18198,
+      18355,
+      18392,
+      18549,
+      18706,
+      18743,
+      18900,
+      19057,
+      19094,
+      19251,
+      19408,
+      19445,
+      19602,
+      19759,
+      19916,
+      19953,
+      20110,
+      20267,
+      20304,
+      20461,
+      20618,
+      20655,
+      20812,
+      20969,
+      21006,
+      21163,
+      21320,
+      21477,
+      21514,
+      21671,
+      21828,
+      21865,
+      22022,
+      22179,
+      22216,
+      22373,
+      22530,
+      22567,
+      22724,
+      22881,
+      23038,
+      23075,
+      23232,
+      23389,
+      23426,
+      23583,
+      23740,
+      23777,
+      23934,
+      24091,
+      24128,
+      24285,
+      24442,
+      24599,
+      24636,
+      24793,
+      24950,
+      24987,
+      25144,
+      25301,
+      25338,
+      25495,
+      25652,
+      25689,
+      25846
+    ]
+  },
+  "meanDetectionTicks": 13.612666666666666,
+  "matchedBanks": 220,
+  "coveredBytes": 208371312,
+  "comparison": "Exact checked chart audit; two noncryptographic rolling fingerprints per bank and exact root/clock labels across separate runs."
+}
