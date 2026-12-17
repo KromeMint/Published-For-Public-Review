@@ -1,0 +1,5 @@
+trained OR base 1176 generation 2 cursor 5 epochs 3 updates 3 truth (0, 1, 1, 1) PASS
+trained XOR base 1200 generation 3 cursor 10 epochs 10 updates 20 truth (0, 1, 1, 0) PASS
+trained NAND base 1176 generation 4 cursor 10 epochs 6 updates 12 truth (1, 1, 1, 0) PASS
+three co-resident models AND XOR NAND; released OR slot reused; stale handle rejected PASS
+PASS models created 4 peak live 3 resident parameter copies 39 comparisons 532 arithmetic commands 2909 copy commands 230 training updates 35 contact updates 60357813120 FRAME 0 5500038 7404 STATS 0 0 144552 commands 4499 seconds 8.198725790000026
