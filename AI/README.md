@@ -17,8 +17,9 @@ The AI research series documents the native geometric carrier, continuously evol
 | IAM-AI-006 | [Bounded orientation, golden weight closure and complementary adaptive banks](006_Bounded_Orientation_and_Weight_Closure.md) | Dual-embedding coefficient bounds, finite orientation orbits, additive bank collapse and matched-capacity controls; 79,872 recorded decisions |
 | IAM-AI-007 | [Resident model inheritance, adaptation and bounded child-model lifecycle](007_Resident_AI_and_Child_Model_Lifecycle.md) | Inheritance, isolation, generation safety, resident control and pool recovery; four historical acceptance logs and newly executed standalone reference |
 | IAM-AI-008 | [Recursive nested adaptive weights and contextual geometric selection](008_Recursive_Nested_Adaptive_Weights.md) | New finite-depth recursive selector-weight construction; closure, one-leaf correction, phase consistency and interference control; 72,600 logical leaf-state checks |
+| IAM-AI-009 | [Continuous AI architecture: causal interfaces, recursive adaptation and resident lifecycle](009_Integrated_Continuous_AI_Architecture.md) | New exact host integration reference; 2,700 feature checks, 720 cross-schedule output comparisons, 34,560 leaf-state comparisons, and stale-generation feedback rejection; adverse predictive result preserved |
 
-The verification files are original pinned copies from the development research, not rewritten reproductions. Publication-date proofs have been assembled from the recorded constructions. The historical executable results have not been independently rerun as part of this release. AI-007 and AI-008 additionally contain newly executed standalone mathematical references, distinct from historical backend tests.
+The verification files are original pinned copies from the development research, not rewritten reproductions. Publication-date proofs have been assembled from the recorded constructions. The historical executable results have not been independently rerun as part of this release. AI-007 through AI-009 additionally contain newly executed standalone mathematical references, distinct from historical backend tests.
 
 ## Planned publication sequence
 
@@ -26,7 +27,6 @@ Titles and numbering below are working editorial assignments, not claims of comp
 
 | ID | Subject | Required content before release |
 |---|---|---|
-| 009 | Integrated continuous AI architecture | Verified interfaces, memory/compute co-residency, full resource and latency accounting, open implementation gaps |
 | 010 | Matched AI benchmarks | Reproducible workloads, held-out data, optimized reference models, measured versus modeled costs; no extrapolation presented as measurement |
 
 Recursive weight-within-weight research is an explicit author-directed publication requirement as of 17 December 2026. AI-008 supplies a new finite-depth mathematical reference and executed checks, not a recovered historical nested-weight implementation or resident backend integration. The original detailed mechanism was not located in accessible records; a later paper or revision may supplement the lineage. The distinction from additive bank stacking remains essential.
@@ -54,9 +54,11 @@ python3 verification/iam_stream_complement_v16.py
 node verification/resident/verify_007_reference.js
 # AI-008 independent mathematical reference:
 node verification/verify_008_nested_weights.js
+# AI-009 exact host integration reference:
+node verification/verify_009_integrated_reference.js
 ```
 
-AI-001 through AI-004 use the Python standard library; AI-005 and AI-006 additionally require NumPy. The listed streaming programs and AI-007/008 mathematical references need no development repository. AI-007's original resident backend fixtures additionally require the private frozen M2 checkpoint, which is not included in this release. The papers identify the source revisions and distinguish previous results from new mathematical exposition. None of these releases is a silicon AI benchmark or a claim of language-model capability.
+AI-001 through AI-004 use the Python standard library; AI-005 and AI-006 additionally require NumPy. The listed streaming programs and AI-007/008/009 mathematical references need no development repository. AI-007's original resident backend fixtures additionally require the private frozen M2 checkpoint, which is not included in this release. The papers identify the source revisions and distinguish previous results from new mathematical exposition. None of these releases is a silicon AI benchmark or a claim of language-model capability.
 
 ## Review and rights
 
