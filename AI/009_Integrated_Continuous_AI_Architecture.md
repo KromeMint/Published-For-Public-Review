@@ -1,7 +1,7 @@
 # IAM-AI-009 — Native co-resident pentlet computation and causal relational interfaces
 
 Robert Aaron Lee Stewart · Prime Framework / String Mathematics / IAM  
-17 December 2026 · Version 2.0 · Preprint for public review
+17 December 2026 · Version 2.1 · Preprint for public review
 
 **Scope.** This version presents the original native architectural interfaces, drawing on the dated pentlet and co-resident records and public preprint 011 of 15 December. The earlier synthetic integrated learner is preserved as an [editorial reference](verification/editorial/009_Integrated_Host_Reference_v1.md). It was not the original native adaptive architecture. AI-assisted preparation; not peer reviewed.
 
@@ -97,6 +97,18 @@ $$T^k c_j=C^{k\bmod30}\sum_{r=0}^{d-j}\binom{k}{r}c_{j+r}.$$
 **Proof.** The binomial formula applies because C and N commute; nilpotence truncates the series and C^30=I reduces its carrier exponent. ∎
 
 In particular at thirty ticks the binomial evolution may remain nontrivial even though the carrier returns. Conversely invertible transport alone cannot send a nonzero state to zero, by injectivity. These two statements delimit the learning claim: an adaptive change must arise from the actual specified comparative/contact operation, not from the mere existence of a periodic clock. The original center-origin chronology, orthogonal coupling and reciprocal scalar seam must govern such an operation; they are not replaced here by an external scheduler or global optimizer.
+
+## 4.1 Original scale-link and return-conditioned recursive contact
+
+The original corpus defines a scale-link S=M L(h), with h of order six and M multiplication by the central scalar φ. The December 15 corpus-cascade audit identifies a compatible angular realization in the canonical clock C=L(a)R(b), choosing h=b and inverting the angular chart. For a scalar band value r and unit pose q the chosen angular/scalar model is (r,q)↦(φr,hq). Its k-fold iteration is (φ^k r,h^k q), since the scalar action commutes with the unit left action. Thus S³ has signed antipodal angular action and scalar multiplier φ³; S⁶ has angular identity and scalar multiplier φ⁶=5+8φ. Angular return is not restoration of scale.
+
+Under inversion of the unit angular coordinate, left multiplication by h becomes right multiplication by h^-1. For the canonical H30 clock C⁵(q)=q b^-1, because a⁵=1 and b⁵=b^-1. Therefore in that chart the angular part of one chosen scale-link step agrees exactly with C⁵. Three steps give C¹⁵=−I and six give C³⁰=I. This is an angular correspondence under the stated generator and chart, not proof that one physical scale-link event takes five chronological ticks.
+
+The original audit also supplies an exact obstruction to a constant parent update: if each child clock event advances its parent by a fixed power C^k, then one full thirty-event child return advances that parent by C^(30k)=I. It cannot advance the parent by exactly one nonidentity C. The audited return-conditioned alternative advances the parent only when the child reaches its signed starting anchor, not its antipode. On a full 30-state child orbit that rule advances the parent once per winding. By induction on levels, a chain of such counters enumerates 30^d distinct phase words before full joint return. This is a theorem about the stated conditional model. The actual physical directed seam establishing that eligibility was explicitly left open in the original record; a clock count or geometrical similarity does not prove it.
+
+The December 15 record reports 720 angular-step comparisons, 120 signed half returns, 432,000 parent-gate comparisons, 3,600 constant-displacement obstruction checks and 27,000 two-level word comparisons. These are the original executed conditional-model results, not new runs or a demonstration of a complete training cycle. See [the unchanged dated corpus cascade record](verification/native/recursive/IAM_H30_CORPUS_CASCADE_PROPAGATION_AUDIT.md).
+
+The original architecture identifies reciprocal edge-to-center exchange as a candidate learning channel and the conserved kernel as a candidate weight store. A full signed return, an independent payload closure, and an admissible change to a learning relationship are therefore separate events unless a native coupling theorem identifies them. The half-turn −I is linear on quaternion state; by itself it cannot be presented as a nonlinear activation on that space. Any nonlinear action attributed to the fold requires the additional actual observation or contact semantics. See the [original architectural correspondence](verification/native/Original_Architecture_Learning_Correspondence.md) and the independent-state conditions in AI-008.
 
 ## 5. Co-resident implementation evidence
 
