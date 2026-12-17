@@ -11,6 +11,7 @@ The AI research series documents the native geometric carrier, continuously evol
 |---|---|---|
 | IAM-AI-001 | [Continuous causal computation on the 600-cell carrier](001_Continuous_Causal_Computation.md) | Exact signed closure, causal factorization, bounded transport; 120,000 recorded output comparisons |
 | IAM-AI-002 | [Exact moving-frame rolling context on the 600-cell](002_Moving_Frame_Rolling_Context.md) | Exact comparative recovery and phase consistency; 40,960 recorded stage events and 3,600 forward phase comparisons |
+| IAM-AI-003 | [Causally versioned online learning on the moving IAM carrier](003_Causally_Versioned_Online_Learning.md) | Exact phase-aligned scoring and update equivariance, feedback confluence and bounded queue; 40,120 recorded feature checks |
 
 The verification files are original pinned copies from the development research, not rewritten reproductions. Publication-date proofs have been assembled from the recorded constructions. The historical executable results have not been independently rerun as part of this release.
 
@@ -20,7 +21,6 @@ Titles and numbering below are working editorial assignments, not claims of comp
 
 | ID | Subject | Required content before release |
 |---|---|---|
-| 003 | Causally versioned online learning | Feedback order, phase-aware scoring and update invariants, timing-dependent negative control |
 | 004 | Distributed local geometric learning | Local score contributions, feedback transport, bounded weights, matched categorical and suffix baselines |
 | 005 | Native interaction features and operator learning | Noncommutative product and conjugation features, two-sided operator identification, sparse baselines |
 | 006 | Bounded orientation and weight closure | Norm preservation, finite orbits, update guarantees and adverse accuracy comparisons |
@@ -38,9 +38,10 @@ Run from this directory using Python 3:
 ```sh
 python3 verification/iam_stream_fifo_v02.py
 python3 verification/iam_stream_context_v03.py
+python3 verification/iam_stream_integrated_v07.py
 ```
 
-No third-party package or development repository is required for these two verification programs. The papers identify the source revisions and distinguish previous results from new mathematical exposition. Neither first release is a silicon AI benchmark or a claim of language-model capability.
+No third-party package or development repository is required for these verification programs. The papers identify the source revisions and distinguish previous results from new mathematical exposition. None of these releases is a silicon AI benchmark or a claim of language-model capability.
 
 ## Review and rights
 
