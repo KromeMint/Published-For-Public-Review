@@ -1,0 +1,47 @@
+# IAM AI — public-review preprint series
+
+Robert Aaron Lee Stewart · Prime Framework / IAM  
+Series inaugurated 17 December 2026.
+
+The AI research series documents the native geometric carrier, continuously evolving contextual state, learning and model lifecycle of the IAM. Each numbered preprint is independently readable: definitions, premises, explicit proofs, executable evidence where available, accounting, negative controls and scope boundaries. The series is separate from the physics corpus and from general compute milestones. Publication order follows mathematical dependencies, not necessarily original discovery dates.
+
+## Released
+
+| ID | Preprint | Evidence |
+|---|---|---|
+| IAM-AI-001 | [Continuous causal computation on the 600-cell carrier](001_Continuous_Causal_Computation.md) | Exact signed closure, causal factorization, bounded transport; 120,000 recorded output comparisons |
+| IAM-AI-002 | [Exact moving-frame rolling context on the 600-cell](002_Moving_Frame_Rolling_Context.md) | Exact comparative recovery and phase consistency; 40,960 recorded stage events and 3,600 forward phase comparisons |
+
+The verification files are original pinned copies from the development research, not rewritten reproductions. Publication-date proofs have been assembled from the recorded constructions. The historical executable results have not been independently rerun as part of this release.
+
+## Planned publication sequence
+
+Titles and numbering below are working editorial assignments, not claims of completed papers. Publish each only after its mathematical claims and evidence are checked against the development history.
+
+| ID | Subject | Required content before release |
+|---|---|---|
+| 003 | Causally versioned online learning | Feedback order, phase-aware scoring and update invariants, timing-dependent negative control |
+| 004 | Distributed local geometric learning | Local score contributions, feedback transport, bounded weights, matched categorical and suffix baselines |
+| 005 | Native interaction features and operator learning | Noncommutative product and conjugation features, two-sided operator identification, sparse baselines |
+| 006 | Bounded orientation and weight closure | Norm preservation, finite orbits, update guarantees and adverse accuracy comparisons |
+| 007 | Resident AI models and child-model lifecycle | Exact inheritance, learning, isolation, reclamation; distinguish host management from native arithmetic |
+| 008 | Recursive contextual compute and adaptive activation | Resource bounds, gating, recursive model composition and falsification controls |
+| 009 | Integrated continuous AI architecture | Verified interfaces, memory/compute co-residency, full resource and latency accounting, open implementation gaps |
+| 010 | Matched AI benchmarks | Reproducible workloads, held-out data, optimized reference models, measured versus modeled costs; no extrapolation presented as measurement |
+
+New papers may be inserted or divided as evidence demands. Earlier work and negative results are to be preserved, not overwritten to fit the publication narrative.
+
+## Reproduction
+
+Run from this directory using Python 3:
+
+```sh
+python3 verification/iam_stream_fifo_v02.py
+python3 verification/iam_stream_context_v03.py
+```
+
+No third-party package or development repository is required for these two verification programs. The papers identify the source revisions and distinguish previous results from new mathematical exposition. Neither first release is a silicon AI benchmark or a claim of language-model capability.
+
+## Review and rights
+
+All papers are preprints for public review, not peer-reviewed results. AI-assisted preparation is disclosed. Prior source dates and Git identifiers document the recorded lineage; they do not themselves establish priority over all external literature. All rights reserved; public visibility is not a grant of permission to reuse or train on the material. No original development repository has been changed in making this release.
