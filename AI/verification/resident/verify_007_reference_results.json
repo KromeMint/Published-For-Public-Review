@@ -1,0 +1,34 @@
+{
+  "OR": {
+    "w": [
+      1,
+      1,
+      2,
+      0
+    ],
+    "epoch": 3,
+    "updates": 3
+  },
+  "XOR": {
+    "w": [
+      1,
+      1,
+      -3,
+      0
+    ],
+    "epoch": 10,
+    "updates": 20
+  },
+  "NAND": {
+    "w": [
+      -1,
+      -1,
+      -2,
+      3
+    ],
+    "epoch": 6,
+    "updates": 12
+  },
+  "tests": "truth tables, inheritance, no-op, isolation, stale handle, exhaustion, retry, cleanup PASS",
+  "scope": "independent integer reference; not M2 backend"
+}
