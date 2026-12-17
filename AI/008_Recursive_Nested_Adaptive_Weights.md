@@ -1,158 +1,147 @@
-# IAM-AI-008 — Recursive nested adaptive weights and contextual geometric selection
+# IAM-AI-008 — Native recursive carrier relationships and nested weight-state representation
 
-Robert Aaron Lee Stewart · Prime Framework / IAM · 17 December 2026
+Robert Aaron Lee Stewart · Prime Framework / String Mathematics / IAM  
+17 December 2026 · Version 2.0 · Preprint for public review
 
-**Version 1.0 — Preprint for public review.** AI-assisted, not peer reviewed. A new, explicitly scoped mathematical construction and executable reference, with historical research context. The original earlier nested-weight implementation has not been located in the accessible development records. This construction is not represented as a recovery of that implementation or as physical IAM integration.
-
-> **Publication scope note (17 December 2026):** This is a supporting mathematical reference developed during preparation of the public series. It is not the recovered original IAM holonomic learning law, its native recursive weight representation, or a benchmark of that law. For the existing original carrier-derived String relationships and native state/closure evidence, see [AI-010 v2.0](010_Exact_Weight_Closure_and_Matched_AI_Benchmarks.md). The experiments and proofs below are retained without promoting their chosen topology or update rule to an original architectural requirement.
+**Scope.** This replacement draws on the original December 13–15 mathematical development and the public architecture preprint 011. It establishes the geometric and information-theoretic substrate for nested adaptive weights. It does not assert a completed learning law. The earlier publication-stage ternary selector is not an IAM architectural definition; it is preserved separately as an [editorial experiment](verification/editorial/008_Recursive_Selector_Reference_v1.md). AI-assisted preparation; not peer reviewed.
 
 ## Abstract
 
-A recursively nested weight is defined here as an adaptive geometric value whose evaluation is controlled by another adaptive weight of the same recursive type. This differs from stacking network layers, summing weight banks or copying a child model. We formulate a finite-depth ternary structure of recursively evaluated selector and payload weights on the binary icosahedral carrier. Exact golden comparison chooses an active payload; corrective feedback can adapt the selector itself through its own internal weights. We prove closure, phase equivariance, termination, a one-leaf correction bound for a single context, and a concrete nonadditive interaction witness. We give explicit exponential storage and evaluation bounds, a counterexample to preservation of previously corrected contexts, and a versioned-feedback specification. A new independent exact reference executed at depths one through five verifies 14,400 group products, 600 phase inversions, 1,000 paired prediction/correction contexts and 72,600 corresponding logical leaf-state comparisons. This is a foundational recursive-weight construction, not evidence of generalization, sublinear convergence, physical memory gain or a recovered historical implementation.
+Native recursive information is expressed through ordered relative directions on the signed 600-cell, not through arbitrary stacked output selectors. Thirty signed pure unit directions form five six-direction families, each containing three antipodal axes. A recursive lineage is a sequence of these directions, not a new geometric vertex at every endpoint. We prove exact phase covariance of the ordered lineage, a division-free hierarchical coordinate transform, independent parent/child state recovery and local write support. The same residual representation applies multiplicatively to a common cyclic H3 chart. Existing diamond-locality records establish a shared two-dimensional terminal core and fifteen selectively writable relative coordinates in a four-tick branching diamond. Reported native software records distinguish independently retained payload, geometric routing and the candidate contact schedule. These results specify constraints that a native nested weight mechanism must satisfy; they do not recover the original complete adaptive evolution of those weights.
 
-## 1. Research lineage and scope
+## 1. Exact geometry and recursive lineage
 
-The author explicitly requested weights inside nested weights, rather than ordinary multilayer networks, as part of the public AI series. Prior IAM work establishes related ingredients: exact golden weight recovery and solve scaling (13 December 2026 milestone); phase-aligned adaptation, bounded orientation updates and complementary weight banks (15 December streaming research); resident child-model inheritance and resource lifecycle. Earlier work also addresses recursively structured memory, which is distinct from recursive weight evaluation.
+Let φ=(1+√5)/2, φ²=φ+1. The pair (a,b) represents a+bφ and has product
 
-The 15 December v0.16 complementary-bank result proves that two independently moving weights combined by phase-aligned addition are equivalent to their effective sum. Induction extends this result to any finite hierarchy of sums. The v0.17 experiment differentiates feedback histories and conditional activation: on 4,608 recurring-rule stimulus positions, one wider weight bank obtained 1,841 correct predictions, fast/slow banks 1,162, and binary-cue gated banks 1,527. In the first 32 positions of returning blocks, the counts were respectively 36, 72 and 144 out of 384. The cue explicitly identified the current rule, unlike the other controls; total accuracy was lower for the split banks despite better early return performance. This is related contextual selection, not recursive weight-within-weight learning.
+$$(a,b)(c,d)=(ac+bd,ad+bc+bd).$$
 
-The accessible commit and code searches and prior-conversation retrieval did not locate the original detailed recursive nested-weight definition or a corresponding historical executable. Therefore the present construction is labeled publication-stage work, developed from already established native arithmetic and operator ingredients. It must not replace an earlier mechanism if recovered. The historical lineage remains open to supplementation; the explicit author-directed recursive requirement is not marked complete for physical integration.
+The binary icosahedral group G=2I consists of the 120 unit Hamilton quaternions of the 600-cell: eight signed coordinate units, sixteen signed half-units and 96 even coordinate permutations of (0,±1,±φ,±(φ−1))/2. Quaternion conjugation gives inverse on this group. The thirty pure units form U={u∈G:Re(u)=0}. Their perpendicular axis triples comprise five disjoint six-element families, each conjugate to {±i,±j,±k}, as enumerated in the original architecture research.
 
-## 2. Native carrier and exact comparison
+For a base q∈G and ordered directions u_1,...,u_d∈U, define
 
-Let φ=(1+√5)/2 and ψ=1−φ; both satisfy t²=t+1. Represent golden integers A+Bφ by pairs (A,B), using componentwise addition and multiplication
+$$q_0=q,\quad q_j=q_{j-1}u_j.$$
 
-$$(A,B)(D,E)=(AD+BE,AE+BD+BE).$$
+**Theorem 1 — lineage and covariance.** There are 30^d distinct full ordered histories for each base q. For common transport C(x)=axb with unit a,b∈G, the relative directions transform by u_j↦b^-1u_jb.
 
-Hamilton quaternions obey i²=j²=k²=ijk=−1, ij=k, jk=i, ki=j, with reversed products negated. Let G=2I be the established binary icosahedral group of 120 unit quaternions: eight signed coordinate units, sixteen points (±1,±1,±1,±1)/2, and 96 even coordinate permutations of (0,±1,±φ,±(φ−1))/2 with independent signs. The verifier constructs this set explicitly and checks closure for every ordered pair. Quaternion coordinates are stored as integer golden numerator pairs divided by two.
+**Proof.** The full ordered history recovers u_j=q_(j−1)^-1 q_j, proving injectivity. Moreover
 
-Let a,b∈G have orders five and six, respectively, and define C(q)=aqb. By associativity and inversion C^p(q)=a^pqb^p for integral p. The unique nonidentity quaternion of order two is −1, since (q−1)(q+1)=0 in the quaternion division algebra implies q=±1. Thus b³=−1, C^15(q)=−q and C^30(q)=q. Left and right unit multiplication are real-linear isometries. By polarization their common-phase inner products satisfy
+$$(a q_{j-1} b)^{-1}(a q_j b)=b^{-1}u_j b.$$
 
-$$\langle C^p(x),C^p(y)\rangle=\langle x,y\rangle.$$
+Conjugation preserves pure unit quaternions and their antipodal relation. Thus the transformed history uses the same direction alphabet, with its actual relative directions permuted. ∎
 
-The inner product is the sum of four coordinate products. Its numerator is a golden pair with common denominator four. For A+Bφ, put u=2A+B and v=B. Its sign is the sign of u+v√5; if u=0 use sign(v), if v=0 or signs agree use sign(u), and otherwise use sign(u) times sign(u²−5v²). Irrationality excludes nonzero exact cancellation in the latter case. This supplies the exact comparative used below, including ties.
+The original prefix census is:
 
-Each leaf is a signed unit vertex, so every stored numerator coefficient has absolute value at most two. The same bound holds in every carrier phase because C permutes G. Also the two embedding norms are one: apply golden conjugation to the exact norm identity. There is no normalization or floating-point ranking in the construction.
+| Depth | Ordered words per base | Distinct endpoints | Endpoint multiplicity : population |
+|---:|---:|---:|---|
+| 1 | 30 | 30 | 1:30 |
+| 2 | 900 | 120 | 4:30, 6:40, 10:48, 30:2 |
+| 3 | 27,000 | 120 | 120:2, 200:48, 216:40, 284:30 |
 
-## 3. Definition — a weight containing recursively adaptive weights
+Endpoint equality is not full lineage equality. Independent values associated with coincident endpoint histories require independent retained information or a proved equivalent encoding. No extra physical vertices are created by the count.
 
-The depth-zero weight space is W₀=G. For d≥1 define
+## 2. The native 5×3×2 child chart
 
-$$W_d=W_{d-1}\times W_{d-1}\times W_{d-1}.$$
+Index the pure directions by family i∈{0,...,4}, axis j∈{0,1,2}, sign k∈{0,1}. The partition is geometric; anchor order and omitted coordinates are explicit chart conventions. Let x_ijk be values in any additive abelian group. Define
 
-An element W=(g,l,r) contains a **selector weight** g and two **payload weights** l,r, all of the same recursively defined lower-depth type. This is an ordered triple, not the sum of its children. The letters l and r denote the two payload choices, not physical carrier chirality.
+$$A_{ij}=x_{ij0}+x_{ij1},\quad F_i=\sum_j A_{ij},\quad S=\sum_i F_i.$$
 
-Let a context be x=(x₁,...,x_d)∈G^d. The effective quaternion weight is recursively evaluated:
+Retain S, four F_i, two A_ij per family, and one x_ij0 per axis: exactly 1+4+10+15=30 coordinates.
 
-$$E_0(w;())=w.$$
+**Theorem 2 — exact child transform.** This representation is bijective with the thirty independently variable child values over any additive abelian group.
 
-For d≥1 put x'=(x₂,...,x_d), compute s=〈E_(d−1)(g;x'),x₁〉, and set
+**Proof.** Reconstruct the omitted family by F_4=S−Σ_(i=0)^3 F_i, each omitted axis by A_i2=F_i−A_i0−A_i1, and each omitted sign by x_ij1=A_ij−x_ij0. These formulas recompute the original retained coordinates exactly. They use no division and so remain valid over residue rings, including characteristics 2, 3 and 5. ∎
 
-$$E_d(W;x)=\begin{cases}E_{d-1}(l;x')&s\ge0,\\E_{d-1}(r;x')&s<0.\end{cases}$$
+An isolated child increment changes S, its family if retained, its axis total if retained, and its sign anchor if retained. Thus at most four chart coordinates change. The exact support census is 1 direction touching one coordinate, 7 touching two, 14 touching three and 8 touching four. This is a logical write-support bound, not measured physical latency.
 
-The nonnegative tie is part of the definition. The selector is itself an evaluated recursive weight and can change its internal state through learning. A caller may consume the resulting quaternion as a feature, an operator factor or a score weight; those larger interfaces require separate qualification. This paper tests the emitted quaternion itself.
+A flat chart of 29 anchor differences and the sum fails when 30c=0 for a nonzero scalar c: adding c to all children is invisible to that chart. The native hierarchical codec avoids this loss. The earlier prefix record also gives a valid flat alternative (sum, anchor, 28 differences) with a less local anchor update.
 
-The full ternary topology is a design choice for this reference, not a claim that the IAM geometry forces branching factor three. It uses native unit quaternion values, signed comparatives and exact transport; the reference stores the topology in ordinary host objects. It does not claim an independently allocated geometric path for each node or use physical memory expansion as a premise.
+## 3. Independent parent states, residuals and nested weights
 
-## 4. Theorem 1 — closure and termination
+A parent derived as the sum of its children is not an additional independent variable. To allow independent parent values P_v, use the original recursive residual construction:
 
-For any finite depth d, W∈W_d and x∈G^d, evaluation terminates and E_d(W;x)∈G.
+$$R_v=P_v-\sum_{w\text{ child of }v}P_w.$$
 
-**Proof.** At depth zero the weight belongs to G by definition. At positive depth the selector evaluation terminates and returns a member of G by induction. The exact comparative selects one payload. That evaluation has strictly smaller depth and returns a member of G by induction. Both calls terminate and the returned value is a vertex. ∎
+At leaves retain their own values, directly or through the child chart above.
 
-No additional ambient scalar or approximated normalization is required to return an admissible weight. This is recursive type closure; it does not imply closure of arbitrary real-valued network weights or infinite-depth recursion.
+**Theorem 3 — independent recursive state and selective update.** On a finite rooted tree, the map from all independent P_v to residuals and leaf values is bijective. For logical changes δ_v,
 
-## 5. Theorem 2 — phase-consistent recursive evaluation
+$$\Delta R_v=\delta_v-\sum_{w\text{ child of }v}\delta_w.$$
 
-Assign each leaf i an independently chosen integer phase p_i and encode its logical value w_i by C^{p_i}(w_i). On phase advance Δ, replace the encoded value by C^Δ of that value and increment the phase. For a matched logical read, decode by C^{-p_i}. Then evaluation of the decoded tree is equal to evaluation of the stationary logical tree for every context.
+**Proof.** Recover a parent by adding its residual to the recovered child values, beginning at the leaves. Equivalently its value is the sum of all internal residuals and all leaves in its subtree, by cancellation of intermediate values. Subtract the residual definitions before and after a change to obtain the update equation. ∎
 
-**Proof.** The base leaf read recovers w_i exactly by composition of inverse tick powers. Induction at each internal node gives identical selector outputs, hence identical exact inner-product comparisons and branch choices. The selected payload evaluations are equal by the same induction. ∎
+Consequently an isolated internal logical change affects at most its residual and its immediate parent's residual. A leaf change affects at most four child-chart coordinates plus its parent's residual. Other independent logical values remain unchanged after decoding. A parent read may need a subtree contraction. The result supplies an exact representation for values nested within values and for their independent changes. It does not say which changes a learning rule should generate.
 
-An equivalent aligned comparison can be made in any common phase p, since the inner product is preserved by C^p. The executable uses explicit inverse decoding, not a physically transported distributed gate. Cross-leaf phase metadata, context delivery and logical version matching remain necessary. Arbitrary simultaneously sampled moving values need not form a valid logical cut.
+For a full 30-direction recursive tree of depth d, independent parent-and-leaf values number Σ_(j=0)^d 30^j. If parents are only derived aggregates the number of independent leaf values is 30^d. These are representation dimensions, not physical device capacity.
 
-## 6. Definition and Theorem 3 — recursive internal adaptation
+### Native multiplicative H3 form
 
-For a context x and desired vertex y∈G, define U_d(W;x,y) by the following deterministic feedback rule. If E_d(W;x)=y, perform no write. At depth zero replace the leaf by y. At positive depth let k be the currently selected payload and j the unselected payload. If E_(d−1)(j;x')=y, adapt the selector weight g recursively at context x' to target +x₁ when j=l and −x₁ when j=r. Otherwise adapt the selected payload k recursively at x' to target y. Leave every other subtree unchanged.
+In the common oriented cyclic order-three chart H={1,h,h^-1}, define
 
-This is a counterfactual local selection rule: when the alternative payload already has the requested output, adapt the weight that selects it instead of overwriting the current payload. The alternative is evaluated as part of the update and its cost is counted in Section 9. No external correct branch label is supplied. The desired output y is supplied supervision; the algorithm does not infer goals or arbitrary tasks.
+$$R_v=P_v\left(\prod_w P_w\right)^{-1}.$$
 
-**Theorem.** U_d terminates, preserves W_d, changes at most one leaf and yields E_d(U_d(W;x,y);x)=y. If the original prediction differs from y, it changes exactly one logical leaf.
+For a logical relative change D_v=P'_vP_v^-1,
 
-**Proof.** At depth zero a mismatched vertex is replaced by another vertex, so the assertion holds. If a positive-depth weight already yields y, no write is needed. Otherwise the selected payload is wrong. If the alternative yields y, the selector correction terminates by induction and makes its output +x₁ or −x₁ as required. Since ||x₁||²=1, its new comparative is +1 or −1, strictly selecting the alternative. Payloads are disjoint and unchanged. The selector target necessarily differs from the original selector output: the original branch was the other branch. The induction hypothesis therefore changes exactly one leaf in g. If the alternative is also wrong, recurse on the selected payload with target y; the selector remains unchanged and the chosen child returns y by induction. Exactly one leaf changes there. In both cases recursion decreases depth, preserves all types and produces the desired vertex. ∎
+$$R'_v=R_vD_v\left(\prod_w D_w\right)^{-1}.$$
 
-The theorem is a one-context corrective property, not a global learning convergence theorem. It demonstrates an internal adaptive selector which may itself contain adaptive selectors. The tree does not need to allocate additional nodes during this particular update.
+**Theorem 4.** This is the multiplicative version of Theorem 3, with the same independent-state and support properties in the common cyclic chart.
 
-### Phase-equivariant adaptation
+**Proof.** H is abelian, and the isomorphism from powers h^k to exponents modulo three transports the additive theorem and its inverse. Alternatively use the defining products directly, commuting factors within H. ∎
 
-For the moving representation of Section 5, write a changed logical leaf y as C^{p_i}(y) at its current phase. The entire correction is equivalent to the stationary correction: evaluate equal logical selector and payload values, choose the same recursive update path, and decode the changed leaf to y. All other logical leaves remain the same. Induction gives equality of corresponding logical leaf states and output decisions over any common ordered sequence of corrections and phase advances.
+This formula is not generally valid for arbitrary noncommuting icosian payloads. Such a generalization requires specified factor order and transported residuals. The original group-valued benchmark explicitly restricts the chart. Identity is a retained state, not absence.
 
-## 7. Theorem 4 — contextual interaction beyond additive readout
+## 4. Native diamond comparative locality
 
-If a recursive hierarchy consists only of phase-aligned addition, it flattens to the sum of its leaves by associativity and linear phase transport. Its effective score is a single linear readout. The present recursive selector is not generally of that form.
+The original research defines a shortest-edge directed acyclic diamond between two native vertices q,r. At chronological slice k, its vertices satisfy d(q,v)=k and d(v,r)=d(q,r)−k. Edges join consecutive slices. For an independent additive directed-edge field, a path total is the sum of its edge labels; a route comparative is a difference of two such totals.
 
-For a depth-two example restrict x₁,x₂ to {+1,−1}. Construct the top selector g at depth one with selector leaf +1, left payload +1 and right payload −1. Thus E₁(g;x₂)=x₂. Make the top left payload constant +1 and top right payload constant −1. The resulting E₂ is +1 when the two input signs agree and −1 otherwise, since the top comparison is x₁x₂.
+**Theorem 5 — embedding of local contrasts.** Every difference of two subpaths with common endpoints in a shortest-path diamond is also a full route contrast after adding a common admissible prefix and suffix.
 
-**Proof that independent additive scoring cannot represent these decisions.** Suppose a scalar score D(x₁,x₂)=f(x₁)+h(x₂)+k predicts positive at nonnegative scores and negative otherwise. Then D(+,+)+D(−,−)=D(+,−)+D(−,+). Correct signs on the diagonal require the left sum nonnegative, while the off-diagonal sum must be negative. Contradiction. ∎
+**Proof.** Extend both subpaths by the same source-to-start and end-to-destination paths. Both are full shortest paths by the slice conditions. The common contributions cancel, leaving the original contrast. Conversely full route differences are included among comparisons with maximum span. ∎
 
-This establishes a concrete nonadditive interaction, not a universal depth hierarchy or an advantage over conventional decision trees, multiplexers or conditional linear models. Such models can express the same witness. The contribution is the precise recursive weight type, exact carrier-valued update and corresponding phase representation.
+The source enumerated the exact contrast spaces over GF(2) and GF(3):
 
-### Negative control — local correction can interfere
+| Branching depth | Endpoints per base | Full contrast rank | First span attaining full rank |
+|---:|---:|---:|---:|
+| 2 | 20 | 2 | 2 |
+| 3 | 30 | 7 | 2 |
+| 4 | 20 | 22 | 2 |
+| 5, antipodal | 1 | 11 | 5 |
 
-At depth one initialize the selector and both payloads to +1. Contexts x=1 and x=i both select the left payload: the former has positive comparison, the latter has zero. Correct x=1 to target −1. Neither old payload equals −1, so the rule updates the selected payload. The other context x=i now also emits −1 instead of +1. Thus a single-leaf write does not imply isolation between arbitrary contexts. This explicit counterexample is included in the executable. No claim of catastrophic-forgetting elimination or retention of all trained examples follows.
+For each rich four-step diamond, three rich suffixes have rank seven each and share a two-dimensional comparison core. The pooled suffix rank is seventeen, so after quotienting by the common core their three five-dimensional complements form a direct sum. In detail the quotient dimension is 17−2=15=3(7−2); the sum map from the three quotients is surjective onto that span and has equal source and target dimensions, hence injective. The full rank decomposes as 22=5+2+3×5. These ranks are recorded finite enumerations, not assumed to follow for every unrelated graph.
 
-## 8. Theorem 5 — causal version consistency
+The subsequent original selective-write study verifies fifteen disjoint edge supports with read/write product identity on all forty root/field schedules. If A denotes the fifteen chosen read rows and D the columns of their write increments, AD=I implies that writing Dδ changes the selected coordinates by precisely δ. Disjoint support permits the logical increments to commute. The pinned core and reference totals are preserved in this test. It does not imply that every other overlapping diamond is unchanged or that all corresponding physical contacts are simultaneously eligible.
 
-Number supplied prediction contexts by n. For fixed lag ℓ≥1, before prediction n apply all unprocessed feedback for i≤n−ℓ in increasing i, using its retained context x(i) and received target y(i). The rule U re-evaluates that context using the current logical weight state at feedback time; it does not blindly update based on the earlier emitted mistake. If a required label is not available, stall or define a different policy explicitly.
+## 5. Recorded original evidence
 
-Given the same initial state, context/target sequence and exact ordered feedback policy, logical tree states and emitted outputs agree across all completed schedules respecting that order and the matched-frame contract.
+| Dated development record | Recorded result |
+|---|---|
+| Recursive diamond locality, Dec 13 | 24,992 route-contrast reconstructions |
+| Selective recursive branch write, Dec 13 | 16,500 local trials; 40 joint schedules |
+| Gauge write optimality, Dec 13 | 2,880 alternate edge checks |
+| Native recursive prefix, Dec 14 | 32,400,000 independent explicitly stored 30-state symbols; 100,000 mixed ticks and writes; 97,200,000 full decoded-symbol comparisons |
+| H3 group-valued recursive memory, Dec 14 | 8,937,600 resident bytes; 44,688,000 full comparisons; conditional contact schedules |
+| Scale-link cascade audit, Dec 15 | 432,000 parent-gate comparisons; candidate signed-return coupling, not an established physical seam |
 
-**Proof.** At the first prediction the initial tree and context determine the output by Theorems 1 and 2. Assume equality through the previous matched cut. The due set, its order, and the retained context/target values are fixed; Theorem 3 and its phase-equivariant extension give identical logical updates, one at a time. The current evaluation then agrees. Induction completes the proof. ∎
+These are separate historical software results and were not rerun in preparing v2.0. They are not predictive learning accuracy or training time. The large prefix field explicitly stores independent coefficients; the original benchmark reports a uint8 operational array, not information manufactured by routing. The H3 source reports 60 singular configurations among 225 nonempty contact subset pairs, including four among nine antipodally closed configurations. Chronological eligibility and noninterference remain load-bearing requirements. The original record preserves these negative controls.
 
-At most ℓ feedback contexts remain after each prediction because all indices through n−ℓ are retired before emitting n. Each contains d vertices plus metadata/label information. This is a conditional bound, not physical feedback transport. The fresh executable tests immediate ordered correction and moving frames, not a delayed asynchronous event pipeline. The delayed protocol is specified and proved under the stated premises but has not been independently implemented here.
+## 6. Native boundary of the learning claim
 
-## 9. Theorem 6 — explicit recursive resource bounds
+The geometric prefix, the collective/residual representation, and the eligible local comparative are original mathematical components of the nested architecture. In particular the weight-state representation should not be replaced by a generic tree of selectors or additive bank stacking and then measured as though that were the original IAM.
 
-A complete depth-d tree has L_d=3^d leaves, and (3^d−1)/2 internal nodes. This follows from L₀=1, L_d=3L_(d−1), and the geometric sum for internal nodes. An ordinary evaluation visits exactly 2^d leaves (selector and one payload at each level), by the recurrence V₀=1,V_d=2V_(d−1).
+What is not established by these sources alone is the complete adaptive law specifying which eligible contact changes which weight-state residual, how the change is generated by its String relationship, how nested interactions are scheduled and how learning closure is recognized. The original architecture document explicitly distinguished the conserved structural kernel from a candidate learned store and left the update rule to the compiler and attribute-preservation specification. Later resident and streaming prototypes demonstrate particular update laws, not the missing original law by implication.
 
-A mismatch correction, including its preliminary evaluation, gate evaluation and unselected-payload check at each level, reads at most R_d≤2^(d+1)+R_(d−1) leaves, with R₀≤1. Therefore R_d≤2^(d+2)−3. This bound counts leaf reads in the direct recursive algorithm without caching; it excludes additional verification, frame updates, routing and integer operations. The single changed leaf is a write bound, not an overall time bound.
+The proper conclusion is an exact native representation and scoped write semantics, not a completed proof of recursive holonomic learning. No replacement learner is introduced in this version.
 
-Each leaf can be represented by eight signed three-bit numerator coefficients, yielding hypothetical packed payload 24·3^d bits. A fixed alphabet code for 120 vertices could instead use seven bits per leaf but requires an encoding/decoding mechanism not implemented. A stored phase in {0,...,29} could use five bits per leaf, separate from the value payload. Tree topology, control, feedback, oracle and temporary data are excluded. Full materialized phase motion in the reference visits all 3^d leaves; no sublinear physical carrier update is established.
+## 7. Provenance
 
-## 10. Executed publication-stage verification
+The following public copies reproduce the original dated Math repository records byte-for-byte. Their relative references to original development scripts and logs are historical; the full private execution environments have not been republished here.
 
-The standalone JavaScript reference uses exact small integer golden pairs and Hamilton multiplication, independent of the historical Python implementations. It enumerates G, verifies all 14,400 pair products remain in G, finds factors of orders five and six, checks signed and full tick closure for all 120 vertices, and tests 600 phase inversions (120 vertices × five phases). Intermediate integers in these fixed-size operations are small and exactly representable in JavaScript Number; this is not a general unbounded arithmetic implementation.
+- [Native recursive prefix and parent constraint](verification/native/recursive/IAM_RECURSIVE_NATIVE_PREFIX_AND_PARENT_CONSTRAINT.md), commit 9025e04d65c0de7b9fa7d7ad7e0f7163f651232f.
+- [H3 contact populations and group memory](verification/native/recursive/IAM_H3_NATIVE_CONTACT_POPULATION_AND_GROUP_MEMORY.md), 1949b896c708926909cb379cd554b98f5aaf3fec.
+- [Recursive diamond locality](verification/native/recursive/IAM_RECURSIVE_DIAMOND_LOCALITY.md), 4518125bf92583d451ed743e6db2de8f05bacff6.
+- [Selective recursive branch write](verification/native/recursive/IAM_SELECTIVE_RECURSIVE_BRANCH_WRITE.md), 041081155a5558ab0b60d9d8ab26f81361a826f2.
+- [Gauge write support optimality](verification/native/recursive/IAM_GAUGE_WRITE_SUPPORT_OPTIMALITY.md), eb19a73586386a514e43b43a6e38731e89114c86.
+- [H30 corpus cascade propagation audit](verification/native/recursive/IAM_H30_CORPUS_CASCADE_PROPAGATION_AUDIT.md), 9ad4745c647ac511d81f3d81ede929eeab787ab8.
 
-At each depth one through five, the program initializes a tree with seeded pseudorandom vertices, copies it for a moving-phase run, and processes 200 pseudorandom contexts and desired vertices. Each event advances all moving leaves to deterministic independent modeled phases. It compares the prediction, correction counters and every corresponding decoded logical leaf, asserts that both post-correction outputs equal the supplied target, and asserts at most one leaf write. The simple deterministic generator uses a linear congruential sequence reduced modulo 120; no independence, uniformity or statistical generalization claim is made.
+The separately published [native pentlet and recursive carrier architecture](../011_Native_Geometric_Computation_Pentlet_and_Recursive_Carrier_Architecture.md) provides the original 5×3×2 representation and independent parent theorem in their architectural context. [AI-010](010_Exact_Weight_Closure_and_Matched_AI_Benchmarks.md) supplies the native finite String comparison and closure foundation.
 
-| Depth | Leaves | Contexts | Pre-correction mistakes | Logical leaf writes | Selector redirect steps | Leaf-state comparisons |
-|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 3 | 200 | 200 | 200 | 0 | 600 |
-| 2 | 9 | 200 | 200 | 200 | 1 | 1800 |
-| 3 | 27 | 200 | 195 | 195 | 16 | 5400 |
-| 4 | 81 | 200 | 200 | 200 | 8 | 16200 |
-| 5 | 243 | 200 | 196 | 196 | 16 | 48600 |
-| Total | — | 1000 | 991 | 991 | 41 | 72600 |
-
-All assertions passed. All 1,000 supplied targets were reproduced immediately after correction in both frames; this is training-example correction, not predictive accuracy. Only nine pre-correction predictions matched the pseudorandom targets; there is no learnable target rule in this test. The counts do not support generalization or convergence. The four-case parity witness passed, an explicit depth-two selector-subtree adaptation redirected the output with one leaf write, and the interference negative control passed. The latter means the predicted interference was observed, not that interference was prevented.
-
-The reference was actually executed for this publication, not transcribed from a historical run. No physical IAM memory, M2 backend, autonomous model creation, optimized matched conventional learner, latency or power was tested.
-
-## 11. Reproduction and historical provenance
-
-Run the new public reference with Node.js (no external packages):
-
-```sh
-node verification/verify_008_nested_weights.js
-```
-
-[Exact reference source](verification/verify_008_nested_weights.js) and [executed JSON results](verification/verify_008_nested_weights_results.json).
-
-Historical adjacent work: [13 December training closure and solve-scaling record](https://github.com/KromeMint/icosian-lattice-computer/blob/0128ab4d742f9be084442d171988572ecd9600cf/MILESTONES/2026-12-13-AI-training-weight-closure-and-solve-scaling.md); [15 December complementary-bank results](https://github.com/KromeMint/icosian-lattice-computer/blob/891d6024e80edc625896374935f32c461487d561/research/streaming_substrate/V16_COMPLEMENT_RESULTS.md); [15 December differentiated retention results](https://github.com/KromeMint/icosian-lattice-computer/blob/5cd237669ed4a23caa114a310de6b7a361062dcb/research/streaming_substrate/V17_RETENTION_RESULTS.md). These private development links document lineage but may not be accessible to public reviewers. The previous historical results were not independently rerun here. Public [AI-006](006_Bounded_Orientation_and_Weight_Closure.md) provides the complementary-bank proof and source, and [AI-007](007_Resident_AI_and_Child_Model_Lifecycle.md) provides the separate bounded resident model lifecycle.
-
-## 12. Conclusion and open qualification
-
-The finite recursive weight construction establishes an explicit weight within a weight, with nested selector evaluation and internal adaptive feedback, exact golden carrier closure, matched-frame consistency and one-leaf local correction. It is nonadditive in the stated interaction example. It has exponential full-tree storage, exponential direct evaluation in depth, and demonstrable interference between contexts. Delayed-feedback confluence is conditional; the physical placement, asynchronous transport, dynamic allocation, learnable held-out tasks, retention, and matched resource comparisons remain open.
-
-The original historical nested-weight implementation has not yet been recovered from the accessible records; this paper is a new constructive reference, not a substitute for historical attribution. A later paper or revision should incorporate that source if located and compare the two definitions. No original development repository was modified.
-
-All rights reserved. Public review does not grant a license for reuse, training, or redistribution.
+All rights reserved. Public review does not grant a license for reuse, training or redistribution.
