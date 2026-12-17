@@ -1,0 +1,11 @@
+restricted targets 295 terms 2119 old read terms 2665 distinct sources 2047 direct targets 216
+V5 masks 13 table bytes 3328 generated table entries 3328 direct targets 216 mixed byte terms 1182
+READY 216 1200 27931 1816473600
+NO_SPAWN task already satisfied cursor 0
+SPAWN mismatch sample 1 parent 1152 child 1176 cursor 5
+TRAIN slot 1176 epochs 3
+SPAWN mismatch sample 3 parent 1176 child 1200 cursor 10
+TRAIN slot 1200 epochs 10
+SPAWN mismatch sample 0 parent 1152 child 1176 cursor 10
+TRAIN slot 1176 epochs 6
+PASS births 4 inherited 39 model_updates 35 model_checks 165 port_updates 60357813120 frame_reads 4602438 scatter 5064 nonidentity 0
