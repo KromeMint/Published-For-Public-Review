@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "covarianceChecks": 7200,
+    "cutChecks": 310,
+    "minCut": 4,
+    "distanceWitness": 5,
+    "rawSingle": 2610,
+    "rawDouble": 256320,
+    "liveTicks": 180,
+    "writes": 2160,
+    "comparativeUpdates": 8640,
+    "singles": 360,
+    "doubles": 360,
+    "liveChecks": 648000,
+    "readVotes": 3240000,
+    "negativeControls": 1
+  },
+  "vertices": 120,
+  "directions": 30,
+  "comparativesPerRoot": 60,
+  "payload": 3600,
+  "comparativeSymbols": 7200,
+  "retainedBytes": 10800,
+  "minDistance": 5,
+  "scope": "Native orthogonal relationships as independently retained signed difference observations, conditional logical fault domains; no external ECC, no physical port or timing assertion."
+}
