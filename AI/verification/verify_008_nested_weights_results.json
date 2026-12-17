@@ -1,0 +1,63 @@
+{
+  "closure": 14400,
+  "phaseChecks": 600,
+  "rows": [
+    {
+      "depth": 1,
+      "leaves": 3,
+      "predictions": 200,
+      "mistakes": 200,
+      "writes": 200,
+      "gateRedirects": 0,
+      "phaseStateChecks": 600
+    },
+    {
+      "depth": 2,
+      "leaves": 9,
+      "predictions": 200,
+      "mistakes": 200,
+      "writes": 200,
+      "gateRedirects": 1,
+      "phaseStateChecks": 1800
+    },
+    {
+      "depth": 3,
+      "leaves": 27,
+      "predictions": 200,
+      "mistakes": 195,
+      "writes": 195,
+      "gateRedirects": 16,
+      "phaseStateChecks": 5400
+    },
+    {
+      "depth": 4,
+      "leaves": 81,
+      "predictions": 200,
+      "mistakes": 200,
+      "writes": 200,
+      "gateRedirects": 8,
+      "phaseStateChecks": 16200
+    },
+    {
+      "depth": 5,
+      "leaves": 243,
+      "predictions": 200,
+      "mistakes": 196,
+      "writes": 196,
+      "gateRedirects": 16,
+      "phaseStateChecks": 48600
+    }
+  ],
+  "truth": [
+    1,
+    -1,
+    -1,
+    1
+  ],
+  "recursiveGateChange": {
+    "writes": 1,
+    "gate": 1
+  },
+  "interference": "PASS: different context changed after local correction",
+  "scope": "new reference only, decoded phase model; not M2 or historical nested implementation"
+}
