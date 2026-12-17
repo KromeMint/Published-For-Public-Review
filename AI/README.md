@@ -12,6 +12,7 @@ The AI research series documents the native geometric carrier, continuously evol
 | IAM-AI-001 | [Continuous causal computation on the 600-cell carrier](001_Continuous_Causal_Computation.md) | Exact signed closure, causal factorization, bounded transport; 120,000 recorded output comparisons |
 | IAM-AI-002 | [Exact moving-frame rolling context on the 600-cell](002_Moving_Frame_Rolling_Context.md) | Exact comparative recovery and phase consistency; 40,960 recorded stage events and 3,600 forward phase comparisons |
 | IAM-AI-003 | [Causally versioned online learning on the moving IAM carrier](003_Causally_Versioned_Online_Learning.md) | Exact phase-aligned scoring and update equivariance, feedback confluence and bounded queue; 40,120 recorded feature checks |
+| IAM-AI-004 | [Distributed local geometric learning and exact score propagation](004_Distributed_Local_Geometric_Learning.md) | Local score and update invariants, bounded feedback, additive interaction obstruction; 12,060 recorded feature checks and 3,000 matched predictions |
 
 The verification files are original pinned copies from the development research, not rewritten reproductions. Publication-date proofs have been assembled from the recorded constructions. The historical executable results have not been independently rerun as part of this release.
 
@@ -21,13 +22,14 @@ Titles and numbering below are working editorial assignments, not claims of comp
 
 | ID | Subject | Required content before release |
 |---|---|---|
-| 004 | Distributed local geometric learning | Local score contributions, feedback transport, bounded weights, matched categorical and suffix baselines |
 | 005 | Native interaction features and operator learning | Noncommutative product and conjugation features, two-sided operator identification, sparse baselines |
 | 006 | Bounded orientation and weight closure | Norm preservation, finite orbits, update guarantees and adverse accuracy comparisons |
 | 007 | Resident AI models and child-model lifecycle | Exact inheritance, learning, isolation, reclamation; distinguish host management from native arithmetic |
-| 008 | Recursive contextual compute and adaptive activation | Resource bounds, gating, recursive model composition and falsification controls |
+| 008 | Recursive nested weights, contextual compute and adaptive activation | Explicit weight-within-weight state at multiple recursion levels (not merely stacked layers); internal weight adaptation, causal versioning, evaluation and closure proofs, depth/resource bounds, gating, recursive model composition and falsification controls |
 | 009 | Integrated continuous AI architecture | Verified interfaces, memory/compute co-residency, full resource and latency accounting, open implementation gaps |
 | 010 | Matched AI benchmarks | Reproducible workloads, held-out data, optimized reference models, measured versus modeled costs; no extrapolation presented as measurement |
+
+Recursive weight-within-weight research is an explicit author-directed publication requirement as of 17 December 2026. It must retain the distinction between genuinely nested adaptive weights and ordinary layer stacking. The existing research lineage must be audited before drafting; no recursive result is asserted by this index. A separate numbered paper may be assigned if needed to preserve standalone proofs.
 
 New papers may be inserted or divided as evidence demands. Earlier work and negative results are to be preserved, not overwritten to fit the publication narrative.
 
@@ -39,6 +41,7 @@ Run from this directory using Python 3:
 python3 verification/iam_stream_fifo_v02.py
 python3 verification/iam_stream_context_v03.py
 python3 verification/iam_stream_integrated_v07.py
+python3 verification/iam_stream_local_v08.py
 ```
 
 No third-party package or development repository is required for these verification programs. The papers identify the source revisions and distinguish previous results from new mathematical exposition. None of these releases is a silicon AI benchmark or a claim of language-model capability.
