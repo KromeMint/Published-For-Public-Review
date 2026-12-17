@@ -1,0 +1,12 @@
+{
+  "vertices": 120,
+  "normCensus": {
+    "4,0": 120
+  },
+  "products": 14400,
+  "inverse": 14400,
+  "rawInverse": 14400,
+  "adjoints": 14400,
+  "fieldConjugationDiffersFromQuaternionConjugation": 118,
+  "scope": "exact audit of original doubled-coordinate table, not learning update or hardware"
+}
