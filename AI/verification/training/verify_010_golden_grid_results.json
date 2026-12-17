@@ -1,0 +1,73 @@
+{
+  "gram": [
+    [
+      "11",
+      "-1",
+      "1",
+      "-1"
+    ],
+    [
+      "-1",
+      "10",
+      "-1",
+      "0"
+    ],
+    [
+      "1",
+      "-1",
+      "10",
+      "4"
+    ],
+    [
+      "-1",
+      "0",
+      "4",
+      "14"
+    ]
+  ],
+  "leadingMinors": [
+    "11",
+    "109",
+    "1071",
+    "13079"
+  ],
+  "rows": [
+    {
+      "bits": 8,
+      "zero": null,
+      "matched": false,
+      "maxden": "256",
+      "maxGridNumerator": "512"
+    },
+    {
+      "bits": 12,
+      "zero": null,
+      "matched": false,
+      "maxden": "4096",
+      "maxGridNumerator": "8192"
+    },
+    {
+      "bits": 16,
+      "zero": 28,
+      "matched": true,
+      "maxden": "65536",
+      "maxGridNumerator": "131072"
+    },
+    {
+      "bits": 20,
+      "zero": 35,
+      "matched": true,
+      "maxden": "1048576",
+      "maxGridNumerator": "2097152"
+    },
+    {
+      "bits": 24,
+      "zero": 41,
+      "matched": true,
+      "maxden": "16777216",
+      "maxGridNumerator": "33554432"
+    }
+  ],
+  "exactReverseOrder": "PASS all five grids",
+  "scope": "integer reference to recorded coefficient loss and deterministic dyadic rounding, not physical training"
+}
