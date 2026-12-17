@@ -15,8 +15,9 @@ The AI research series documents the native geometric carrier, continuously evol
 | IAM-AI-004 | [Distributed local geometric learning and exact score propagation](004_Distributed_Local_Geometric_Learning.md) | Local score and update invariants, bounded feedback, additive interaction obstruction; 12,060 recorded feature checks and 3,000 matched predictions |
 | IAM-AI-005 | [Native interaction features and exact operator learning on the 600-cell](005_Native_Interaction_and_Operator_Learning.md) | Collision-fiber sufficiency, 7,200 two-sided operators, relative identification and exact sparse evidence; recorded interaction and specialist replay |
 | IAM-AI-006 | [Bounded orientation, golden weight closure and complementary adaptive banks](006_Bounded_Orientation_and_Weight_Closure.md) | Dual-embedding coefficient bounds, finite orientation orbits, additive bank collapse and matched-capacity controls; 79,872 recorded decisions |
+| IAM-AI-007 | [Resident model inheritance, adaptation and bounded child-model lifecycle](007_Resident_AI_and_Child_Model_Lifecycle.md) | Inheritance, isolation, generation safety, resident control and pool recovery; four historical acceptance logs and newly executed standalone reference |
 
-The verification files are original pinned copies from the development research, not rewritten reproductions. Publication-date proofs have been assembled from the recorded constructions. The historical executable results have not been independently rerun as part of this release.
+The verification files are original pinned copies from the development research, not rewritten reproductions. Publication-date proofs have been assembled from the recorded constructions. The historical executable results have not been independently rerun as part of this release. AI-007 additionally contains a newly executed standalone mathematical reference, distinct from the historical M2 backend tests.
 
 ## Planned publication sequence
 
@@ -24,7 +25,6 @@ Titles and numbering below are working editorial assignments, not claims of comp
 
 | ID | Subject | Required content before release |
 |---|---|---|
-| 007 | Resident AI models and child-model lifecycle | Exact inheritance, learning, isolation, reclamation; distinguish host management from native arithmetic |
 | 008 | Recursive nested weights, contextual compute and adaptive activation | Explicit weight-within-weight state at multiple recursion levels (not merely stacked layers); internal weight adaptation, causal versioning, evaluation and closure proofs, depth/resource bounds, gating, recursive model composition and falsification controls |
 | 009 | Integrated continuous AI architecture | Verified interfaces, memory/compute co-residency, full resource and latency accounting, open implementation gaps |
 | 010 | Matched AI benchmarks | Reproducible workloads, held-out data, optimized reference models, measured versus modeled costs; no extrapolation presented as measurement |
@@ -50,9 +50,11 @@ python3 verification/iam_stream_compose_v19.py
 python3 verification/iam_stream_bounded_v14.py
 python3 verification/iam_stream_rotate_v15.py
 python3 verification/iam_stream_complement_v16.py
+# AI-007 independent mathematical reference:
+node verification/resident/verify_007_reference.js
 ```
 
-AI-001 through AI-004 use the Python standard library; AI-005 and AI-006 additionally require NumPy. No development repository is required for these verification programs. The papers identify the source revisions and distinguish previous results from new mathematical exposition. None of these releases is a silicon AI benchmark or a claim of language-model capability.
+AI-001 through AI-004 use the Python standard library; AI-005 and AI-006 additionally require NumPy. The listed streaming programs and AI-007 mathematical reference need no development repository. AI-007's original resident backend fixtures additionally require the private frozen M2 checkpoint, which is not included in this release. The papers identify the source revisions and distinguish previous results from new mathematical exposition. None of these releases is a silicon AI benchmark or a claim of language-model capability.
 
 ## Review and rights
 
