@@ -20,16 +20,13 @@ The AI research series documents the native geometric carrier, continuously evol
 | IAM-AI-009 | [Continuous AI architecture: causal interfaces, recursive adaptation and resident lifecycle](009_Integrated_Continuous_AI_Architecture.md) | New exact host integration reference; 2,700 feature checks, 720 cross-schedule output comparisons, 34,560 leaf-state comparisons, and stale-generation feedback rejection; adverse predictive result preserved |
 | IAM-AI-009A | [Ordered transport residual re-audit of synthetic prediction](009A_Ordered_Transport_Residual_Reaudit.md) | Same-stream 172/180; 170/170 after identification; 720 hidden pair/factor cases and 23,040 frozen held-out predictions, within supplied noiseless family |
 | IAM-AI-009B | [Recursive operator-valued weights on signed holonomy returns](009B_Recursive_Operator_Weights_and_Signed_Holonomy.md) | Exact quotient connection, Q8 signed returns, recursive inverse-residual adaptation, 6,120 training events and 4,080 frozen paired tests; incomplete context learning disclosed |
+| IAM-AI-010 | [Exact weight closure, balance and matched AI benchmark evidence](010_Exact_Weight_Closure_and_Matched_AI_Benchmarks.md) | Independently replicated five-grid golden recovery; recorded matched-seed solve comparisons, exact residuals, native holonomic controls and explicit performance boundaries |
 
-The verification files are original pinned copies from the development research, not rewritten reproductions. Publication-date proofs have been assembled from the recorded constructions. The historical executable results have not been independently rerun as part of this release. AI-007 through AI-009 additionally contain newly executed standalone mathematical references, distinct from historical backend tests.
+The verification directory contains original pinned development sources and explicitly identified new mathematical references. Publication-date proofs are assembled from the recorded constructions. Historical backend and numerical optimization runs were not generally rerun; AI-007 through AI-010 contain newly executed standalone references, including the AI-009 original-selector rerun and AI-010 independent fixed-grid replication.
 
-## Planned publication sequence
+## Initial publication sequence complete
 
-Titles and numbering below are working editorial assignments, not claims of completed papers. Publish each only after its mathematical claims and evidence are checked against the development history.
-
-| ID | Subject | Required content before release |
-|---|---|---|
-| 010 | Matched AI benchmarks | Reproducible workloads, held-out data, optimized reference models, measured versus modeled costs; no extrapolation presented as measurement |
+All ten originally assigned numbered papers (001–010) and two corrective supplements (009A–009B) are released on 17 December 2026. This is completion of the publication sequence, not a claim that every research or engineering qualification is complete. AI-010 records the remaining matched-system benchmark, optimized baseline, and physical implementation gaps explicitly.
 
 Recursive weight-within-weight research is an explicit author-directed publication requirement as of 17 December 2026. AI-008 supplies a new finite-depth mathematical reference and executed checks, not a recovered historical nested-weight implementation or resident backend integration. The original detailed mechanism was not located in accessible records; a later paper or revision may supplement the lineage. The distinction from additive bank stacking remains essential.
 
@@ -60,9 +57,11 @@ node verification/verify_008_nested_weights.js
 node verification/verify_009_integrated_reference.js
 node verification/verify_009_holonomic_reaudit.js
 node verification/verify_009B_recursive_holonomy.js
+# AI-010 independent fixed-grid closure reference:
+node verification/training/verify_010_golden_grid.js
 ```
 
-AI-001 through AI-004 use the Python standard library; AI-005 and AI-006 additionally require NumPy. The listed streaming programs and AI-007/008/009 mathematical references need no development repository. AI-007's original resident backend fixtures additionally require the private frozen M2 checkpoint, which is not included in this release. The papers identify the source revisions and distinguish previous results from new mathematical exposition. None of these releases is a silicon AI benchmark or a claim of language-model capability.
+AI-001 through AI-004 use the Python standard library; AI-005 and AI-006 additionally require NumPy. AI-010 historical numerical controls also require NumPy; its independent fixed-grid reference requires Node.js. The listed streaming programs and AI-007/008/009/010 mathematical references need no development repository. AI-007's original resident backend fixtures additionally require the private frozen M2 checkpoint, which is not included in this release. The papers identify the source revisions and distinguish previous results from new mathematical exposition. None of these releases is a silicon AI benchmark or a claim of language-model capability.
 
 ## Review and rights
 
