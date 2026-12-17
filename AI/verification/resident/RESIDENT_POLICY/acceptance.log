@@ -1,0 +1,11 @@
+restricted targets 295 terms 2119 old read terms 2665 distinct sources 2047 direct targets 216
+V5 masks 13 table bytes 3328 generated table entries 3328 direct targets 216 mixed byte terms 1182
+READY 216 1200 27931 1816473600
+MISS task 0 count 0 cursor 0
+MISS task 1 count 2 cursor 5
+TRAIN slot 1176 epochs 3
+MISS task 2 count 1 cursor 10
+TRAIN slot 1200 epochs 10
+MISS task 3 count 4 cursor 10
+TRAIN slot 1176 epochs 6
+PASS program_words 156 fetched 37 taken 1 untaken 3 births 4 copies 39 updates 35 checks 44 ports 60357813120 frame_reads 5426982 scatter 6238 nonidentity 0
