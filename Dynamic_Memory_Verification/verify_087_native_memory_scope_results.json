@@ -1,0 +1,31 @@
+{
+  "stats": {
+    "basisChecks": 46080,
+    "ambiguousFaultTrajectories": 464,
+    "ambiguousFutureChecks": 44544
+  },
+  "st": {
+    "writes": 4320,
+    "chartUpdates": 13204,
+    "maxUpdate": 5,
+    "logicalChecks": 442368,
+    "deepWrites": 3702,
+    "hostCount": 216,
+    "geometricAddressChecks": 4320,
+    "ordinaryReads": 27648,
+    "seedReads": 27648,
+    "retainedRows": 13163,
+    "trieNodes": 19175,
+    "fieldSingles": 300,
+    "fieldDoubles": 300,
+    "scrubCodewords": 26326
+  },
+  "depth": 6,
+  "virtualPositions": "162893793096",
+  "virtualCoefficients": "2606300689536",
+  "residentProtectedBytes": 447542,
+  "rootSeedCoefficients": 3456,
+  "independentWriteCommands": 4320,
+  "geometryChecks": 3600,
+  "scope": "Generated baseline plus sparse written changes only; not arbitrary independent population, no physical capacity or native physical store asserted."
+}
