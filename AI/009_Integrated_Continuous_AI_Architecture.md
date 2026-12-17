@@ -1,7 +1,7 @@
 # IAM-AI-009 — Native co-resident pentlet computation and causal relational interfaces
 
 Robert Aaron Lee Stewart · Prime Framework / String Mathematics / IAM  
-17 December 2026 · Version 2.2 · Preprint for public review
+17 December 2026 · Version 2.3 · Preprint for public review
 
 **Scope.** This version presents the original native architectural interfaces, drawing on the dated pentlet and co-resident records and public preprint 011 of 15 December. The earlier synthetic integrated learner is preserved as an [editorial reference](verification/editorial/009_Integrated_Host_Reference_v1.md). It was not the original native adaptive architecture. AI-assisted preparation; not peer reviewed.
 
@@ -139,6 +139,35 @@ The new audit tests existing mathematical evidence, not a new learner. The sourc
 **Conjugations must remain typed.** The September narrative refers to the adjoint, the fold, Galois conjugation and the inverse plates as one architectural correspondence. At the level of mathematical maps, Hamilton conjugation bar(q), coefficient field conjugation σ(φ)=1−φ, and the clock half-return C^15(q)=−q are not identical. On the original 120-entry table, field conjugation and quaternion conjugation differ on 118 entries. For instance, σ(i)=i while bar(i)=−i; C^15(1)=−1 while both conjugations fix 1. Any physical identification of these operations must include the actual chart, seam or realization map establishing that correspondence. No such equivalence is assumed in the proof.
 
 The reciprocal transport result is an important native architectural foundation, but it does not specify what comparative residual is written into a protected recursive weight, which contact authorizes it, or how a subsequent forward history expresses the changed relationship. These are the remaining adaptive-law questions, not an invitation to insert external optimization. The September record itself describes discrete-icosian weights and complete carrier training as a subsequent qualification.
+
+## 4B. Protected kernel: exact identity and the necessary adaptive contact
+
+The original [kernel identity record](verification/native/kernel/kernel_original.py), from development commit [8d4ce73](https://github.com/KromeMint/icosian-pf2/commit/8d4ce732681060a33e64a1237b887f1c2c2f30b8), distinguishes the twelve-neighbor walk from the signed clock permutation. Let A be the adjacency operator on functions on G, with A[x,y]=1 when Re(x^-1 y)=φ/2, and zero otherwise. Let K be the dimension-five isotypic projector, acting on the 120-dimensional regular representation. The original record establishes rank A=95, rank K=25 and AK=0 over the rationals. Its phrase "kernel of the tick" must be read as the walk operator, not the invertible clock C.
+
+The character formula for K is
+
+$K[x,y]=\frac{1}{24}\left(t^4-3t^2+1\right),\qquad t=2\operatorname{Re}(x^{-1}y).$
+
+Indeed the symmetric fourth power of the fundamental unit-quaternion representation has character λ^4+λ²+1+λ^-2+λ^-4=t^4−3t²+1, where λ+λ^-1=t. The coefficient 5/120=1/24 is the regular-representation projector factor. The fresh verifier additionally establishes the projector identity directly, so the kernel conclusion does not rely on recognizing the representation by name.
+
+**Theorem 6 — protected walk kernel and clock covariance.** K²=K, K^T=K, im K=ker A, dim ker A=25, and K commutes with the permutation induced by every C^p. Every field in im K is antipodally even.
+
+**Proof.** The integer matrix H=24K satisfies H²=24H, H^T=H, AH=0 and tr H=600, by the exhaustive exact coefficient verifier. An idempotent over Q has eigenvalues 0 and 1, so rank K=tr K=25. Reduction of the integer adjacency modulo prime 101 has rank 95; a nonzero minor modulo 101 remains nonzero over Q, giving rank A≥95. Since AK=0, rank A≤120−25=95. This proves equality and the kernel identity. For common transport x↦a^pxb^p and y↦a^pyb^p, the relative quaternion becomes b^-p(x^-1y)b^p. Its real part is unchanged under conjugation; therefore both A and K are unchanged under simultaneous clock permutation of their indices. Finally the character is even in t, so K[x,−y]=K[x,y]; symmetry gives the corresponding row identity. Consequently every field Kf is antipodally even. ∎
+
+**Corollary — transport protection is not adaptation.** Decompose a field f into k=Kf and r=(I−K)f. The walk cannot observe k: Af=Ar. Since A is symmetric, KA=(AK)^T=0. Thus any change f↦f+Ag preserves Kf exactly. A clock permutation T commuting with K only transports k by T; expressed back in the original clock frame, the kernel content is unchanged. Neither mechanism alone can create a changed kernel weight in that frame. A permitted native contact must have a nonzero kernel-projected change, KΔf≠0, after accounting for the clock frame. A read derived solely from A cannot distinguish two fields differing by a kernel element. These are necessary conditions, not a proposed update algorithm or a derivation of contact eligibility. In particular, a protected weight store and a reciprocal channel do not on their own prove learning.
+
+The fresh independent host audit computes exact golden relative quaternions, all integer projector entries, and a modular rank witness. It confirms the original kernel record without importing any numerical optimizer:
+
+| Check | Result |
+|---|---:|
+| Integer annihilation AH=0 | 14,400/14,400 |
+| Scaled idempotence H²=24H | 14,400/14,400 |
+| Symmetry | 14,400/14,400 |
+| Antipodal column identity | 14,400/14,400 |
+| Joint A/K clock covariance over 30 phases | 432,000/432,000 index pairs |
+| Rational ranks A and K (proof above) | 95 and 25 |
+
+The original Python source is archived for provenance (it imports its historical development modules, not included in this directory). The standalone [exact verifier](verification/native/kernel/verify_kernel.js) and [executed results](verification/native/kernel/kernel_results.json) require no private repository. Run node verification/native/kernel/verify_kernel.js from the AI directory. No adaptive learning, H-theorem, silicon, or physical mass claim is tested here.
 
 ## 5. Co-resident implementation evidence
 
