@@ -1,0 +1,7 @@
+restricted targets 295 terms 2119 old read terms 2665 distinct sources 2047 direct targets 216
+V5 masks 13 table bytes 3328 generated table entries 3328 direct targets 216 mixed byte terms 1182
+READY 216 1200 27931 1816473600
+FULL returned status 1 at cursor 5
+SUCCESS returned status 0 at cursor 5
+RECOVERY full 1 success 1 nonmutation_checks 99
+PASS program_words 92 fetched 22 taken 1 untaken 1 births 5 copies 52 updates 0 checks 32 ports 30192333120 frame_reads 2390304 scatter 1828 nonidentity 0
