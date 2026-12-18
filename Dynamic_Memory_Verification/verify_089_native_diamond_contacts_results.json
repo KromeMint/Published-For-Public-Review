@@ -1,0 +1,108 @@
+{
+  "vertices": 120,
+  "directedEdges": 1440,
+  "comparisonsInAtlas": 7200,
+  "contactsPerEdge": 20,
+  "fullAtlasDisjointVotesPerEdge": 10,
+  "atlasDisjointVerified": 1440,
+  "tiers": [
+    {
+      "contacts": 2,
+      "templates": [
+        1,
+        6,
+        16,
+        21,
+        40,
+        43
+      ],
+      "comparativeSymbols": 720,
+      "readFootprint": 9,
+      "minDistance": 3,
+      "correctable": 1
+    },
+    {
+      "contacts": 3,
+      "templates": [
+        1,
+        6,
+        12,
+        17,
+        23,
+        26,
+        39,
+        43,
+        53
+      ],
+      "comparativeSymbols": 1080,
+      "readFootprint": 13,
+      "minDistance": 4,
+      "correctable": 1
+    },
+    {
+      "contacts": 4,
+      "templates": [
+        0,
+        7,
+        11,
+        13,
+        17,
+        23,
+        25,
+        34,
+        39,
+        44,
+        51,
+        56
+      ],
+      "comparativeSymbols": 1440,
+      "readFootprint": 17,
+      "minDistance": 5,
+      "correctable": 2
+    }
+  ],
+  "selectedTemplates": [
+    0,
+    7,
+    11,
+    13,
+    17,
+    23,
+    25,
+    34,
+    39,
+    44,
+    51,
+    56
+  ],
+  "retainedComparativeSymbols": 1440,
+  "independentPayloadSymbols": 1440,
+  "contactsRetainedPerEdge": 4,
+  "readFootprint": 17,
+  "maxRepairFootprint": 136,
+  "leftChecks": 172800,
+  "rootPeriods": {
+    "30": 4
+  },
+  "edgePeriods": {
+    "30": 48
+  },
+  "checkPeriods": {
+    "30": 48
+  },
+  "oneFault": 24480,
+  "exhaustivePairs": 195840,
+  "ticks": 180,
+  "writes": 2160,
+  "observed": 259200,
+  "liveFaultPairs": 1440,
+  "liveRepairs": 1440,
+  "unrelatedFaults": 711,
+  "coldTicks": 360,
+  "coldDemandReads": 4320,
+  "coldWrites": 720,
+  "coldRepairs": 24,
+  "minDistance": 5,
+  "negativeControls": 1,
+  "scope": "Exact Z[phi] ordered pairs; independent comparative retention required; software fault domains, selected clock chart; fault trials on copies plus separately persistent 30-tick faults; audit not operational sweep."
+}
