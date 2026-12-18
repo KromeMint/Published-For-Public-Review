@@ -1,0 +1,297 @@
+{
+  "carrier": {
+    "SL25_elements": [
+      [
+        4,
+        3,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        3,
+        3,
+        4,
+        1
+      ]
+    ],
+    "SL25_sorted_indices": [
+      113,
+      21,
+      89
+    ],
+    "golden_sorted_vertex_indices": [
+      9,
+      43,
+      18
+    ],
+    "index5_subgroup_generators": [
+      [
+        0,
+        1,
+        4,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        3
+      ]
+    ],
+    "index5_subgroup_order": 24
+  },
+  "counts": {
+    "direct_regular_pencil_and_determinant_checks": 10,
+    "five_point_direct_integer_smith_checks": 165,
+    "five_point_pencil_exact_certificates": 1,
+    "golden_direct_local_smith_checks": 32,
+    "golden_universal_prime_rank_checks": 32,
+    "matrix_coefficient_equivariance_checks": 240,
+    "matrix_coefficient_retraction_checks": 1,
+    "regular_direct_local_smith_checks": 240,
+    "regular_pencil_exact_certificates": 5,
+    "targeted_prime_power_direct_regular_smith_checks": 16,
+    "universal_prime_direct_regular_rank_checks": 472
+  },
+  "max_tested_prime": 1499,
+  "number_of_distinct_tested_primes": 236,
+  "pencil_certificate": {
+    "K_charpoly_factor_degrees": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "K_charpoly_multiplicities": [
+      4,
+      4,
+      4,
+      32
+    ],
+    "det_T2_factorization": {
+      "2": 12,
+      "3": 14,
+      "5": 72
+    },
+    "det_X_factorization": {
+      "3": 14,
+      "5": 28,
+      "7": 4
+    },
+    "quadratic_discriminants": [
+      -25200,
+      72000
+    ],
+    "resultant_factorizations": {
+      "0,1": {
+        "2": 1,
+        "3": 1,
+        "5": 1
+      },
+      "0,2": {
+        "2": 6,
+        "3": 2,
+        "5": 2
+      },
+      "0,3": {
+        "2": 6,
+        "3": 2,
+        "5": 2
+      },
+      "1,2": {
+        "11": 1,
+        "2": 2,
+        "3": 2,
+        "5": 2
+      },
+      "1,3": {
+        "2": 2,
+        "3": 2,
+        "5": 3
+      },
+      "2,3": {
+        "2": 10,
+        "3": 6,
+        "5": 4
+      }
+    },
+    "squarefree_product_annihilates_K": true
+  },
+  "prime_target_examples": {
+    "1009": {
+      "adaptive_middle_depth": 2016,
+      "fixed_middle_depth": 10080,
+      "n": 1008,
+      "rank_mod_p": 76
+    },
+    "101": {
+      "adaptive_middle_depth": 200,
+      "fixed_middle_depth": 1000,
+      "n": 100,
+      "rank_mod_p": 76
+    },
+    "13": {
+      "adaptive_middle_depth": 28,
+      "fixed_middle_depth": 140,
+      "n": 14,
+      "rank_mod_p": 76
+    },
+    "7": {
+      "adaptive_middle_depth": 16,
+      "fixed_middle_depth": 80,
+      "n": 8,
+      "rank_mod_p": 76
+    }
+  },
+  "regular_local_examples_vZ_vH": {
+    "n=1,p=7": [
+      0,
+      1
+    ],
+    "n=3,p=11": [
+      0,
+      1
+    ],
+    "n=4,p=11": [
+      1,
+      1
+    ]
+  },
+  "scope": "Exact proof for all n and p>5; finite pencil certificates; tests only exercise listed samples. Individual small-prime Smith exponents not classified.",
+  "targeted_prime_powers": [
+    {
+      "middle_depth": 560,
+      "n": 280,
+      "p": 7,
+      "target": 2,
+      "vH": 0,
+      "vZ": 2
+    },
+    {
+      "middle_depth": 3920,
+      "n": 1960,
+      "p": 7,
+      "target": 3,
+      "vH": 0,
+      "vZ": 3
+    },
+    {
+      "middle_depth": 1100,
+      "n": 550,
+      "p": 11,
+      "target": 2,
+      "vH": 0,
+      "vZ": 2
+    },
+    {
+      "middle_depth": 12100,
+      "n": 6050,
+      "p": 11,
+      "target": 3,
+      "vH": 0,
+      "vZ": 3
+    },
+    {
+      "middle_depth": 1820,
+      "n": 910,
+      "p": 13,
+      "target": 2,
+      "vH": 0,
+      "vZ": 2
+    },
+    {
+      "middle_depth": 23660,
+      "n": 11830,
+      "p": 13,
+      "target": 3,
+      "vH": 0,
+      "vZ": 3
+    },
+    {
+      "middle_depth": 3060,
+      "n": 1530,
+      "p": 17,
+      "target": 2,
+      "vH": 0,
+      "vZ": 2
+    },
+    {
+      "middle_depth": 52020,
+      "n": 26010,
+      "p": 17,
+      "target": 3,
+      "vH": 0,
+      "vZ": 3
+    },
+    {
+      "middle_depth": 3420,
+      "n": 1710,
+      "p": 19,
+      "target": 2,
+      "vH": 0,
+      "vZ": 2
+    },
+    {
+      "middle_depth": 64980,
+      "n": 32490,
+      "p": 19,
+      "target": 3,
+      "vH": 0,
+      "vZ": 3
+    },
+    {
+      "middle_depth": 5520,
+      "n": 2760,
+      "p": 23,
+      "target": 2,
+      "vH": 0,
+      "vZ": 2
+    },
+    {
+      "middle_depth": 126960,
+      "n": 63480,
+      "p": 23,
+      "target": 3,
+      "vH": 0,
+      "vZ": 3
+    },
+    {
+      "middle_depth": 8120,
+      "n": 4060,
+      "p": 29,
+      "target": 2,
+      "vH": 0,
+      "vZ": 2
+    },
+    {
+      "middle_depth": 235480,
+      "n": 117740,
+      "p": 29,
+      "target": 3,
+      "vH": 0,
+      "vZ": 3
+    },
+    {
+      "middle_depth": 9300,
+      "n": 4650,
+      "p": 31,
+      "target": 2,
+      "vH": 0,
+      "vZ": 2
+    },
+    {
+      "middle_depth": 288300,
+      "n": 144150,
+      "p": 31,
+      "target": 3,
+      "vH": 0,
+      "vZ": 3
+    }
+  ]
+}
