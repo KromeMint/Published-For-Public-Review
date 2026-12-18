@@ -1,0 +1,221 @@
+{
+  "arithmetic": "integer arithmetic, polynomial colon peeling and independent stacked DVR elimination",
+  "counts": {
+    "exhaustive_two_block_cases": 1947,
+    "full_stack_prime_component_checks": 10353,
+    "independent_integer_smith_cases": 180,
+    "native_b\u00e9zout_inconsistent_data_rejected": 160,
+    "native_b\u00e9zout_recurrence_round_trips": 160,
+    "prime_power_anchored_round_trips": 160,
+    "prime_power_inconsistent_data_rejected": 160,
+    "random_multiblock_cases": 270,
+    "targeted_prime_power_cases": 72
+  },
+  "examples": {
+    "120:[(5, 3), (6, 5), (10, 2)]": {
+      "cycle_length": 120,
+      "g": 1,
+      "local_profiles": {
+        "2": {
+          "peeling_counts": [
+            2,
+            2,
+            1
+          ],
+          "positive_exponents_per_cycle": [
+            2,
+            3
+          ],
+          "window": 2
+        },
+        "3": {
+          "peeling_counts": [
+            1
+          ],
+          "positive_exponents_per_cycle": [
+            1
+          ],
+          "window": 1
+        },
+        "5": {
+          "peeling_counts": [
+            4
+          ],
+          "positive_exponents_per_cycle": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "window": 4
+        }
+      },
+      "smith_histogram": {
+        "0": 1,
+        "1": 115,
+        "120": 1,
+        "20": 1,
+        "5": 2
+      },
+      "stride_order_ladder": [
+        [
+          10,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    "30:[(6, 1), (5, 2)]": {
+      "cycle_length": 30,
+      "g": 1,
+      "local_profiles": {
+        "2": {
+          "peeling_counts": [
+            1
+          ],
+          "positive_exponents_per_cycle": [
+            1
+          ],
+          "window": 1
+        },
+        "3": {
+          "peeling_counts": [
+            1
+          ],
+          "positive_exponents_per_cycle": [
+            1
+          ],
+          "window": 1
+        },
+        "5": {
+          "peeling_counts": [],
+          "positive_exponents_per_cycle": [],
+          "window": 0
+        }
+      },
+      "smith_histogram": {
+        "0": 1,
+        "1": 28,
+        "6": 1
+      },
+      "stride_order_ladder": [
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "32:[(2, 2), (1, 12)]": {
+      "cycle_length": 32,
+      "g": 1,
+      "local_profiles": {
+        "2": {
+          "peeling_counts": [
+            3,
+            3,
+            3,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "positive_exponents_per_cycle": [
+            4,
+            4,
+            11
+          ],
+          "window": 11
+        }
+      },
+      "smith_histogram": {
+        "0": 1,
+        "1": 28,
+        "16": 2,
+        "2048": 1
+      },
+      "stride_order_ladder": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          12
+        ]
+      ]
+    },
+    "60:[(6, 2), (5, 5)]": {
+      "cycle_length": 60,
+      "g": 1,
+      "local_profiles": {
+        "2": {
+          "peeling_counts": [
+            3,
+            1,
+            1,
+            1
+          ],
+          "positive_exponents_per_cycle": [
+            1,
+            1,
+            4
+          ],
+          "window": 4
+        },
+        "3": {
+          "peeling_counts": [
+            2,
+            2
+          ],
+          "positive_exponents_per_cycle": [
+            2,
+            2
+          ],
+          "window": 4
+        },
+        "5": {
+          "peeling_counts": [
+            1
+          ],
+          "positive_exponents_per_cycle": [
+            1
+          ],
+          "window": 1
+        }
+      },
+      "smith_histogram": {
+        "0": 1,
+        "1": 56,
+        "18": 1,
+        "2": 1,
+        "720": 1
+      },
+      "stride_order_ladder": [
+        [
+          6,
+          2
+        ],
+        [
+          1,
+          5
+        ]
+      ]
+    }
+  },
+  "scope": "Finite audit; analytic theorems supply arbitrary-period and arbitrary-order validity."
+}
