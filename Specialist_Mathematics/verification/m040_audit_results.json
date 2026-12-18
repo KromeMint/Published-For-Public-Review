@@ -1,0 +1,158 @@
+{
+  "counts": {
+    "exhaustive_mixed_pair_residual_rank_checks": 4320,
+    "general_squarefree_permutation_prime_components": 720,
+    "higher_depth_native_pair_prime_components": 2304,
+    "independent_integer_smith_cases": 99,
+    "native_multichannel_prime_components": 540
+  },
+  "examples": {
+    "15": {
+      "local": {
+        "3": {
+          "forest_weights": {
+            "3": 2
+          },
+          "good_orbits": 3,
+          "joint_orbits": 1,
+          "positive_exponents": {
+            "3": 2
+          },
+          "residue_rank": 2
+        },
+        "5": {
+          "forest_weights": {
+            "2": 4
+          },
+          "good_orbits": 5,
+          "joint_orbits": 1,
+          "positive_exponents": {
+            "2": 4
+          },
+          "residue_rank": 4
+        }
+      },
+      "orders": [
+        7,
+        10
+      ],
+      "smith_histogram": {
+        "0": 1,
+        "1": 10,
+        "25": 2,
+        "675": 2
+      }
+    },
+    "30": {
+      "local": {
+        "3": {
+          "forest_weights": {
+            "3": 5
+          },
+          "good_orbits": 6,
+          "joint_orbits": 1,
+          "positive_exponents": {
+            "3": 5
+          },
+          "residue_rank": 5
+        },
+        "5": {
+          "forest_weights": {
+            "2": 9
+          },
+          "good_orbits": 10,
+          "joint_orbits": 1,
+          "positive_exponents": {
+            "2": 9
+          },
+          "residue_rank": 9
+        }
+      },
+      "orders": [
+        7,
+        10
+      ],
+      "smith_histogram": {
+        "0": 1,
+        "1": 20,
+        "25": 4,
+        "675": 5
+      }
+    },
+    "60": {
+      "local": {
+        "3": {
+          "forest_weights": {
+            "3": 11
+          },
+          "good_orbits": 12,
+          "joint_orbits": 1,
+          "positive_exponents": {
+            "3": 11
+          },
+          "residue_rank": 11
+        },
+        "5": {
+          "forest_weights": {
+            "2": 19
+          },
+          "good_orbits": 20,
+          "joint_orbits": 1,
+          "positive_exponents": {
+            "2": 19
+          },
+          "residue_rank": 19
+        }
+      },
+      "orders": [
+        7,
+        10
+      ],
+      "smith_histogram": {
+        "0": 1,
+        "1": 40,
+        "25": 8,
+        "675": 11
+      }
+    }
+  },
+  "general_permutation_order_census": {
+    "1": 14,
+    "2": 82,
+    "3": 80,
+    "5": 36,
+    "6": 135,
+    "7": 38,
+    "10": 36,
+    "14": 19,
+    "15": 17,
+    "21": 4
+  },
+  "mixed_pair_base_residue_defects": {
+    "15": {
+      "p=3,b=1": 0,
+      "p=3,b=2": 0,
+      "p=5,b=1": 0,
+      "p=5,b=2": 0,
+      "p=5,b=3": 0,
+      "p=5,b=4": 1
+    },
+    "30": {
+      "p=3,b=1": 0,
+      "p=3,b=2": 0,
+      "p=5,b=1": 0,
+      "p=5,b=2": 0,
+      "p=5,b=3": 1,
+      "p=5,b=4": 3
+    },
+    "60": {
+      "p=3,b=1": 0,
+      "p=3,b=2": 0,
+      "p=5,b=1": 0,
+      "p=5,b=2": 0,
+      "p=5,b=3": 3,
+      "p=5,b=4": 7
+    }
+  },
+  "scope": "Exact finite audit; weighted-forest theorem proves arbitrary depths for order-prime valuation at most one at the chosen prime."
+}
