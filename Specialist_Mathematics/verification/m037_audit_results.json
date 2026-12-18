@@ -1,0 +1,30 @@
+{
+  "arithmetic": "Exact rational coefficient pairs in Q(phi); phi^2=phi+1",
+  "direct_commutator_metric_checks": 144,
+  "directions": 12,
+  "exact_commutator_power_checks": 1440,
+  "fixed_spatial_normal_checks": 120,
+  "generator_metric_inverse_determinant_checks": 12,
+  "max_power_audited": 12,
+  "nontrivial_commutator_characteristic_polynomials": 120,
+  "ordered_dot_census": {
+    "+sqrt(5)/5": 60,
+    "-1": 12,
+    "-sqrt(5)/5": 60,
+    "1": 12
+  },
+  "scope": "Finite exact audit of algebraic certificates. Topological density and all-power denominator growth follow from the proofs, not extrapolation.",
+  "spin_trace_in_1_phi_basis": [
+    "-3/5",
+    "8/5"
+  ],
+  "trace_denominator_at_max_power": "59604644775390625",
+  "unordered_direction_triples": {
+    "independent_lie_rank_six": 160,
+    "opposite_pair": 60
+  },
+  "vector_nontrivial_eigenvalue_sum_in_1_phi_basis": [
+    "23/25",
+    "16/25"
+  ]
+}
