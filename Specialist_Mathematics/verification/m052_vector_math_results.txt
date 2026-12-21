@@ -1,0 +1,52 @@
+M052 exact audit
+nearest-neighbor chart choices at each vertex: {'phi^-2': 30, 'phi^-3': 180, 'phi^-4': 180, 'phi^-5': 30, 'singular': 75}
+nonzero determinant norm of doubled row matrix: {-16: 210, 16: 210}
+chart census by multiplicity pattern:
+(2, 1, 1) phi^-2 24
+(2, 1, 1) phi^-3 96
+(2, 1, 1) phi^-4 96
+(2, 1, 1) phi^-5 24
+(2, 1, 1) singular 48
+(2, 2) phi^-2 6
+(2, 2) phi^-3 36
+(2, 2) phi^-4 36
+(2, 2) phi^-5 6
+(2, 2) singular 24
+(3, 1) phi^-3 48
+(3, 1) phi^-4 48
+(4,) singular 3
+valid charts across 120 signed anchors (by left transport): 50400
+integer inverse entries certified: 6720
+antipodal_clock 120
+basis_census 1
+carrier 1
+chord_norm 14400
+clock_chord_norm 3600
+clock_generators 1
+clock_norm 3600
+clock_vector_comparative 120
+det_norm_census 1
+dot_leibniz 4750
+explicit_chart 1
+global_center 4
+global_tight_frame 16
+golden_inverse 13440
+gram_identity 4750
+hamilton_closure 14400
+left_relative_chord 14400
+local_chart_reconstruction 2400
+local_tangent_gram 9
+local_tangent_sum 3
+nearest_count 1
+periodic_sum 120
+pure_quaternion_product 4750
+relative_chord 14400
+signed_clock 120
+terminator 250
+transported_neighborhood 120
+unit_norm 120
+vector_boundary 3826
+vector_reversal 3826
+wedge_leibniz 4750
+world_chart_reconstruction 2400
+total assertion calls: 110700
